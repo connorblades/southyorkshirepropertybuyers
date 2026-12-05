@@ -67,6 +67,12 @@
     var submitBtn = form.querySelector('.form-submit');
     var current = 0;
 
+    /* Callback-first forms (data-submit-from-step). Step 1 holds everything
+       needed to ring the seller back, so the submit button is there from the
+       start and the later step is an optional extra. A seller who stops after
+       step 1 is still an enquiry instead of a lost visitor. */
+    var submitEarly = !!(form.dataset && form.dataset.submitFromStep);
+
     var nav = document.createElement('div');
     nav.className = 'form-nav';
     var back = document.createElement('button');
@@ -75,10 +81,25 @@
     back.textContent = 'Back';
     var next = document.createElement('button');
     next.type = 'button';
-    next.className = 'form-next';
+    /* Not .form-next on a callback-first form: an older cached site.js clicks
+       .form-next after a hero postcode hand-off, which here would raise a
+       validation message on the empty name field. */
+    next.className = submitEarly ? 'form-more' : 'form-next';
     nav.appendChild(back);
     nav.appendChild(next);
-    form.insertBefore(nav, submitBtn);
+    form.insertBefore(nav, submitEarly ? submitBtn.nextSibling : submitBtn);
+
+    if (submitEarly) {
+      /* Email is only needed when a written offer is asked for. */
+      var emailField = form.querySelector('#email');
+      var writtenField = form.querySelector('#writtenOfferRequested');
+      if (emailField && writtenField) {
+        var syncEmail = function () { emailField.required = writtenField.checked; };
+        writtenField.addEventListener('change', syncEmail);
+        window.addEventListener('pageshow', syncEmail);
+        syncEmail();
+      }
+    }
 
     var progress = document.createElement('p');
     progress.className = 'form-progress';
@@ -95,9 +116,11 @@
       back.hidden = i === 0;
       next.hidden = last;
       nav.hidden = last && i === 0;
-      submitBtn.hidden = !last;
-      next.textContent = LABELS[i] || 'Continue';
-      progress.textContent = 'Step ' + (i + 1) + ' of ' + steps.length;
+      submitBtn.hidden = submitEarly ? false : !last;
+      next.textContent = submitEarly ? 'Add property details first (optional)' : (LABELS[i] || 'Continue');
+      progress.textContent = submitEarly
+        ? (i === 0 ? 'Request a callback' : 'Optional property details')
+        : 'Step ' + (i + 1) + ' of ' + steps.length;
       if (focus) {
         var f = steps[i].querySelector('input, select, textarea');
         if (f) f.focus({ preventScroll: true });
@@ -129,6 +152,7 @@
     form.addEventListener('keydown', function (e) {
       if (e.key !== 'Enter') return;
       if (e.target.tagName === 'TEXTAREA') return;
+      if (submitEarly) return;   /* Enter sends the callback request */
       if (current < steps.length - 1) {
         e.preventDefault();
         next.click();

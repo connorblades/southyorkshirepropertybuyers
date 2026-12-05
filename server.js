@@ -229,6 +229,11 @@ function looksLikePerson(body) {
       return 'email required for this enquiry';
     }
   }
+  // Callback-first offer form: a phone number alone is a complete callback
+  // request, but a written offer still needs somewhere to send it.
+  if (body.sourcePage === 'get-offer' && body.writtenOfferRequested === true && !gotEmail) {
+    return 'email required for a written offer';
+  }
   if (!gotPhone && !gotEmail) return 'no usable phone or email';
   if (String(body.phone || '').trim() && !gotPhone) return 'phone not a real number';
   if (String(body.email || '').trim() && !gotEmail) return 'email not usable';

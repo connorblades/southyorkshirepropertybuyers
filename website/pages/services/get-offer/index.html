@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/styles.css?v=46" />
+  <link rel="stylesheet" href="/css/styles.css?v=47" />
   <link rel="stylesheet" href="/css/offer-page.css?v=20261110" />
   <style>
     #offerForm .offer-choice { display: flex; align-items: flex-start; gap: .6rem; margin: 0; cursor: pointer; }
@@ -211,7 +211,7 @@
 
     <p class="enquiry-reassurance">A conversation with our local team. No pressure to decide today.</p>
 
-    <form id="offerForm" data-callback-email-test="v1">
+    <form id="offerForm" data-submit-from-step="1">
         <div class="hp-field" aria-hidden="true">
           <label for="website-url">Leave this field empty</label>
           <input type="text" id="website-url" name="website-url" tabindex="-1" autocomplete="off">
@@ -223,12 +223,41 @@
             <label for="postcode">Property Postcode <span class="req" aria-hidden="true">*</span></label>
             <input type="text" id="postcode" placeholder="S1 2AB" required autocomplete="postal-code" spellcheck="false" pattern="\s*(?:[A-Za-z]{1,2}[0-9][A-Za-z0-9]?|[Gg][Ii][Rr])\s*[0-9][A-Za-z]{2}\s*" title="Enter a full UK postcode, for example S1 2AB." autocapitalize="characters" />
           </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="name" placeholder="John Smith" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number <span class="req" aria-hidden="true">*</span></label>
+              <input type="tel" id="phone" placeholder="07700 000000" required autocomplete="tel" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="situation">Your Situation <span class="req" aria-hidden="true">*</span></label>
+            <select id="situation" required>
+            <option value="">Select the closest fit..</option>
+            <option>Facing repossession</option>
+            <option>Divorce / separation</option>
+            <option>Probate / inherited property</option>
+            <option>Title / legal issues</option>
+            <option>Financial difficulties</option>
+            <option>Problem property</option>
+            <option>Sale fallen through / broken chain</option>
+            <option>Uninhabitable / major repairs</option>
+            <option>Modern auction unsold / buyer withdrew</option>
+            <option>Landlord / portfolio exit</option>
+            <option>Tenanted property</option>
+            <option>Relocation</option>
+            <option>Other</option>
+            </select>
+          </div>
         </div>
 
         <div class="form-step" data-step="2">
           <div class="form-group">
-            <label for="address">Property Address <span class="req" aria-hidden="true">*</span></label>
-            <input type="text" id="address" placeholder="Street and house number" required autocomplete="street-address" />
+            <label for="address">Property Address</label>
+            <input type="text" id="address" placeholder="Street and house number" autocomplete="street-address" />
           </div>
           <div class="form-row">
             <div class="form-group">
@@ -255,55 +284,23 @@
             </div>
           </div>
           <div class="form-group">
-            <label for="situation">Your Situation (optional)</label>
-            <select id="situation">
-            <option value="">Select if applicable..</option>
-            <option>Facing repossession</option>
-            <option>Divorce / separation</option>
-            <option>Probate / inherited property</option>
-            <option>Title / legal issues</option>
-            <option>Financial difficulties</option>
-            <option>Problem property</option>
-            <option>Sale fallen through / broken chain</option>
-            <option>Uninhabitable / major repairs</option>
-            <option>Modern auction unsold / buyer withdrew</option>
-            <option>Landlord / portfolio exit</option>
-            <option>Tenanted property</option>
-            <option>Relocation</option>
-            <option>Other</option>
-            </select>
-          </div>
-        </div>
-
-        <div class="form-step" data-step="3">
-          <div class="form-row">
-            <div class="form-group">
-              <label for="name">Your Name <span class="req" aria-hidden="true">*</span></label>
-              <input type="text" id="name" placeholder="John Smith" required autocomplete="name" />
-            </div>
-            <div class="form-group">
-              <label for="phone">Phone Number <span class="req" aria-hidden="true">*</span></label>
-              <input type="tel" id="phone" placeholder="07700 000000" required autocomplete="tel" />
-            </div>
-          </div>
-          <div class="form-group">
-            <label for="email">Email Address <span id="emailRequirement" class="req" aria-hidden="true">*</span></label>
-            <input type="email" id="email" placeholder="john@example.com" required autocomplete="email" />
-          </div>
-          <div class="form-group">
-            <label for="message">Anything else we should know?</label>
-            <textarea id="message" placeholder="Tell us a little more about your situation.."></textarea>
-          </div>
-          <div class="form-group">
             <label class="offer-choice" for="writtenOfferRequested">
               <input type="checkbox" id="writtenOfferRequested" name="writtenOfferRequested" />
               <span>I would like you to assess my property for a written offer (optional).</span>
             </label>
           </div>
+          <div class="form-group">
+            <label for="email">Email Address <span id="emailRequirement">(optional, needed for a written offer)</span></label>
+            <input type="email" id="email" placeholder="john@example.com" autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="message">Anything else we should know?</label>
+            <textarea id="message" placeholder="Tell us a little more about your situation.."></textarea>
+          </div>
         </div>
 
         
-        <button type="submit" class="form-submit">Send my enquiry &#8594;</button>
+        <button type="submit" class="form-submit">Request my callback &#8594;</button>
         <p class="form-note">No obligation to accept an offer. We use your details to respond to your enquiry. We can cover legal fees if you use our panel solicitor. By submitting this form you agree to our <a href="/privacy-policy/" style="color:inherit;text-decoration:underline;">Privacy Policy</a>.</p>
       </form>
 
@@ -457,9 +454,9 @@
   </div>
 </div>
 
-<script defer src="/js/site.js?v=20261126a"></script>
+<script defer src="/js/site.js?v=20261205a"></script>
 <script defer src="/js/helper.js?v=45"></script>
-<script defer src="/js/form-steps.js?v=20261126a"></script>
+<script defer src="/js/form-steps.js?v=20261205a"></script>
 <script defer src="/js/auction-form-context.js?v=20261119"></script>
 <script defer src="/js/popup.js?v=45"></script>
 <script defer src="/js/animations.js?v=45"></script>
