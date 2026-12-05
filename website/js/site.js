@@ -195,7 +195,7 @@
       };
       // A phone-only callback must not send a blank email to a CRM upsert.
       var callbackEmailArm = form.dataset && form.dataset.callbackEmailArm;
-      if (callbackEmailArm === 'optional' && !data.email.trim()) delete data.email;
+      if ((callbackEmailArm === 'optional' || (form.dataset && form.dataset.submitFromStep)) && !data.email.trim()) delete data.email;
       var writtenOfferChoice = form.querySelector('#writtenOfferRequested');
       if (writtenOfferChoice && writtenOfferChoice.checked) {
         data.writtenOfferRequested = true;
@@ -367,6 +367,15 @@
        runs first is not guaranteed. Waiting for the button rather than assuming
        it exists is the difference between landing on step 2 and being bounced
        back to step 1 by form-steps' own initial show(0). */
+    /* Callback-first form: the postcode sits beside the name and phone, so there
+       is no step to advance to. Put the cursor in the next empty field. */
+    if (form && form.dataset && form.dataset.submitFromStep) {
+      var nameField = document.getElementById('name');
+      if (nameField) nameField.focus({ preventScroll: true });
+      reveal();
+      return;
+    }
+
     var tries = 0;
     (function advance() {
       var next = form && form.querySelector('.form-next');
