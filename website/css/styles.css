@@ -4043,23 +4043,7 @@ html[data-theme="dark"] .nav-phone:hover { color: #ffffff; }
   transition: border-color 0.2s, color 0.2s;
 }
 .form-back:hover { border-color: var(--green); color: var(--green); }
-.form-more {
-  flex: 1 1 auto;
-  background: transparent;
-  color: var(--label-col);
-  border: none;
-  padding: 0.6rem 0.25rem;
-  font-size: 0.95rem;
-  font-weight: 600;
-  font-family: inherit;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  cursor: pointer;
-  text-align: left;
-}
-.form-more:hover { color: var(--green); }
-.form-more:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
-.form-back[hidden], .form-next[hidden], .form-more[hidden], .form-submit[hidden] { display: none; }
+.form-back[hidden], .form-next[hidden], .form-submit[hidden] { display: none; }
 .form-next:focus-visible, .form-back:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
 
 /* ---- MOBILE HEADER CONTROLS ----
