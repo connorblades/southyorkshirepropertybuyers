@@ -103,6 +103,7 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
 <style id="auction-guide-styles">
 .auction-guide{border:1px solid var(--border);border-radius:16px;padding:clamp(20px,4vw,36px);margin:0 0 56px;background:var(--surface-alt);scroll-margin-top:100px}.auction-guide>p{max-width:760px}.auction-guide fieldset{border:0;padding:0;margin:22px 0}.auction-guide legend{font-size:1.2rem;font-weight:700;color:var(--heading);margin-bottom:16px}.auction-choices{display:grid;grid-template-columns:1fr 1fr;gap:12px}.auction-choice{display:flex;align-items:flex-start;gap:10px;border:1px solid var(--border);border-radius:10px;padding:16px;background:var(--bg);cursor:pointer;font-weight:500}.auction-choice input{width:18px;height:18px;margin:4px 0 0;flex:0 0 18px;accent-color:var(--green)}.auction-choice:has(input:checked){outline:2px solid var(--green);outline-offset:-2px}.auction-guide button{font:inherit;cursor:pointer}.auction-guide .guide-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:22px}.guide-secondary{border:1px solid var(--border);padding:12px 18px;background:transparent;color:var(--heading);border-radius:8px}.guide-progress{font-size:.9rem;color:var(--muted);font-weight:600}.guide-result{padding-top:12px}.guide-result h3{font-size:1.4rem}.guide-result p{max-width:800px}.guide-result-note{font-size:.95rem;color:var(--muted)}.auction-guide [hidden]{display:none!important}.guide-skip{display:inline-block;margin-top:18px}.guide-form-note{font-size:.95rem;color:var(--muted)}@media(max-width:650px){.auction-choices{grid-template-columns:1fr}.auction-guide{margin-bottom:36px}.auction-guide .guide-actions>*{width:100%;text-align:center}}
 </style>
+<link rel="stylesheet" href="/css/auction-landing-refresh.css?v=20261211">
 </head>
 <body class="sl-page">
 
@@ -171,7 +172,7 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
       </ul>
     </li>
     <li class="nav-item"><a href="/about/">About</a></li>
-    <li class="nav-item"><a href="/get-offer/" class="nav-cta">Get a Cash Offer</a></li>
+    <li class="nav-item"><a href="/get-offer/" class="nav-cta">Request a callback</a></li>
   </ul>
   <a class="nav-phone" href="tel:+447445629113" data-track="phone-tap" aria-label="Call South Yorkshire Property Buyers now" title="Call us now"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
   <button class="hamburger" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
@@ -227,17 +228,64 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
   <a href="/reviews/">Reviews</a>
   <a href="/cash-buyer-vs-estate-agent/">Cash Buyer vs Estate Agent</a>
   <a href="/about/">About</a>
-  <a href="/get-offer/" class="mobile-cta">Get a Cash Offer</a>
+  <a href="/get-offer/" class="mobile-cta">Request a callback</a>
 </div>
 
 
-<main class="simple-landing sl-layout-direct"><div class="sl-wrap">
-<section class="sl-hero" aria-labelledby="landing-title"><div><span class="sl-label">An alternative after an unsuccessful auction</span><h1 id="landing-title">Auction fallen through, or house still unsold?</h1><p>If your property has not sold, the buyer has pulled out or the listing is taking too long, tell us what happened. We consider homes after traditional and modern-method auctions, including live and timed online bidding. You do not need to know the auction type to enquire.</p>
-<form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required pattern="\s*(?:[A-Za-z]{1,2}[0-9][A-Za-z0-9]?|[Gg][Ii][Rr])\s*[0-9][A-Za-z]{2}\s*" title="Enter a full UK postcode, for example S1 2AB." autocapitalize="characters"><button class="btn-primary" type="submit">Get my cash offer</button></form>
-<p class="sl-note">Free to enquire. No obligation to accept.</p><p><a href="#auction-guide">Not sure where you stand? Find my next steps</a></p><a class="sl-call" href="tel:+447445629113">Prefer to talk? Call 07445 629113</a></div>
-<figure class="sl-photo"><img src="/images/real-properties/terrace-02.webp" alt="Stone fronted end terrace house" width="1200" height="1600" fetchpriority="high" decoding="async"></figure></section>
-<ul class="sl-benefits" aria-label="How we can help"><li><span class="sl-tick" aria-hidden="true">✓</span><span>Understand an offer before committing</span></li><li><span class="sl-tick" aria-hidden="true">✓</span><span>Discuss the property as it stands</span></li><li><span class="sl-tick" aria-hidden="true">✓</span><span>Decide with no pressure to accept</span></li></ul>
-<section class="auction-guide" id="auction-guide" aria-labelledby="auction-guide-title">
+<main class="simple-landing auction-page"><div class="sl-wrap">
+<section class="sl-hero auction-hero" aria-labelledby="landing-title">
+  <div>
+    <span class="sl-label">Selling after an auction setback</span>
+    <h1 id="landing-title">House not sold at auction?</h1>
+    <p>Still listed, no winning bid or a buyer who pulled out? Check what’s still in place, then compare waiting, relisting and a direct sale.</p>
+    <div class="auction-hero-actions"><a class="btn-primary auction-main-cta" href="/get-offer/">Discuss a direct cash offer</a><a href="#auction-next-steps">See what to check first</a></div>
+  </div>
+  <figure class="sl-photo"><img src="/images/real-properties/terrace-02.webp" alt="Stone-fronted end-terrace house with a front garden gate" width="1200" height="1600" fetchpriority="high" decoding="async"><figcaption>An end-terrace from our local property photos</figcaption></figure>
+</section>
+
+<section class="auction-band" id="auction-next-steps" aria-labelledby="auction-next-steps-title">
+  <span class="sl-label">Before you change route</span>
+  <h2 id="auction-next-steps-title">What happened at the auction?</h2>
+  <p>Ask the auctioneer to put the status of your listing and any agreement in writing. Not meeting the reserve is different from a buyer withdrawing after accepting terms.</p>
+  <div class="auction-stage-grid">
+    <article><h3>It’s still listed</h3><p>Ask when the agreement ends, what interest you’ve had and what the auctioneer would change. If they suggest lowering the reserve, ask what you’d take home after fees. If you’re thinking of switching, check for withdrawal fees or commission.</p></article>
+    <article><h3>It ended unsold</h3><p>Ask which costs are still due and when you’re free to remarket. Find out whether the reserve, the marketing or something in the legal pack put people off before paying for another listing.</p></article>
+    <article><h3>The buyer pulled out</h3><p>Ask whether the buyer reserved the home or exchanged contracts. Your auctioneer and solicitor can confirm any deadlines or obligations that still apply before you agree another sale.</p></article>
+  </div>
+  <p class="auction-links"><a href="/guides/sell-house-at-auction/">Read the guide to auction terms and fees</a></p>
+</section>
+<section class="auction-band" id="auction-options" aria-labelledby="auction-options-title">
+  <span class="sl-label">Compare your options</span>
+  <h2 id="auction-options-title">Three ways forward</h2>
+  <p>Compare what you would keep after fees, how long you can wait and when you would be committed. Include any costs still due under the auction agreement.</p>
+  <div class="auction-route-grid">
+    <article><h3>Stay with the auction</h3><p>If there’s genuine interest and time to wait, ask for the next date and what would change about the reserve or marketing. A new reserve may attract bids, but it doesn’t guarantee a sale.</p></article>
+    <article><h3>Relist with an estate agent</h3><p>If you’re free to relist and have time for viewings, ask for evidence of nearby sales, the agent’s fee and a realistic timetable. Allow for buyer finance, surveys and any chain.</p></article>
+    <article><h3>Ask for a direct offer</h3><p>If timing matters or the house needs work, ask what a buyer could offer for the home as it stands. A direct offer may be below an open-market estimate. Compare the written terms and the proposed completion date.</p></article>
+  </div>
+</section>
+
+<section class="auction-band auction-story" id="auction-about" aria-labelledby="auction-about-title">
+  <span class="sl-label">A bit about us</span>
+  <h2 id="auction-about-title">We’re South Yorkshire Property Buyers</h2>
+  <p>We started South Yorkshire Property Buyers to give local homeowners another way to sell when the usual routes weren’t working. A buyer might have pulled out, or a house that needs work might have sat at auction without a bid. We’re a small, independent house-buying company and we look at homes as they stand.</p>
+  <p>We buy with our own cash, so there’s no mortgage lender and we don’t require our own searches or surveys. The usual legal work still applies, and you can take your own solicitor’s advice. If we make an offer, we set out the price and any conditions in writing before you commit. We don’t use surveys to bargain down the agreed price later.</p>
+  <p class="auction-links"><a href="/about/">More about our team and how we buy</a><a href="/reviews/">Read what sellers have said</a></p>
+</section>
+
+<section class="auction-band auction-callback" id="auction-callback" aria-labelledby="auction-callback-title">
+  <div>
+    <span class="sl-label">If you’d like another option to compare</span>
+    <h2 id="auction-callback-title">Talk to us about a direct cash offer</h2>
+    <p>On the call we’ll ask about the property, what happened at auction and when you need to sell. If we can buy it, we’ll explain any offer in writing. In straightforward cases, we may be able to make an offer the same day once we have the details.</p>
+  </div>
+  <div class="auction-callback-card">
+    <p><strong>Start with the property postcode.</strong> Then tell us about the property and how to contact you.</p>
+    <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required pattern="\s*(?:[A-Za-z]{1,2}[0-9][A-Za-z0-9]?|[Gg][Ii][Rr])\s*[0-9][A-Za-z]{2}\s*" title="Enter a full UK postcode, for example S1 2AB." autocapitalize="characters"><button class="btn-primary" type="submit">Continue to request a callback</button></form>
+    <p class="sl-note">It’s free to ask and there’s no obligation to accept an offer.</p>
+  </div>
+</section>
+<details class="auction-guide-wrap"><summary>Use the optional two-question auction checklist</summary><section class="auction-guide" id="auction-guide" aria-labelledby="auction-guide-title">
 <h2 id="auction-guide-title">Find the next steps for your situation</h2>
 <p>Two optional questions can help you find the relevant guidance. You can choose “not sure” or go straight to an enquiry at any point.</p>
 <p class="guide-form-note">These answers describe what you have told us. They do not confirm your legal position or whether an existing agreement has ended.</p>
@@ -258,55 +306,12 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
 </form>
 <div class="guide-result" id="guideResult" hidden aria-live="polite"><h3 id="guideResultTitle"></h3><p id="guideResultBody"></p><p id="guideResultTerms"></p><p class="guide-result-note">Any continuing agreement, fees and contract position need checking with your auctioneer and solicitor before changing selling route.</p><div class="guide-actions"><a class="btn-primary" id="guideEnquiry" href="/get-offer/">Talk to us about my property</a><a id="guideModern" href="/house-not-sold-modern-auction/" hidden>Read the modern-method guidance</a><button class="guide-secondary" id="guideEdit" type="button">Change my answers</button></div><p class="guide-form-note">Your answers will be selected in the existing enquiry form. Add your property and contact details there so our team can respond.</p></div>
 <a class="guide-skip" href="/get-offer/">Go straight to the enquiry form</a>
-</section>
-<section class="sl-section sl-intro"><h2>An unsuccessful auction can leave more than one question open.</h2><p>You may have prepared the property, waited through the auction and started planning what would happen afterwards. If there was no suitable bid, or a buyer did not proceed, it can be hard to know whether another attempt will change anything. It is reasonable to explore a different route.</p><p class="sl-context">We can look at the home as it stands and discuss a direct offer, taking account of your actual deadline. You can compare that option with further marketing. Before changing direction, ask your solicitor to check the auction agreement, any continuing obligations and the costs that could still apply.</p></section>
-<section class="how-section sl-process" id="how">
-  <div class="sl-process-inner">
-    <div class="section-header">
-      <span class="section-label">Simple Process</span>
-      <h2 class="section-title">How it works</h2>
-      <p class="section-sub">We are completely transparent throughout the process of buying your property.</p>
-    </div>
-    <div class="how-steps">
-      <a class="how-step" href="/get-offer/">
-        <div class="how-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="13" y2="16"/></svg>
-        </div>
-        <div class="step-arrow">&#9658;</div>
-        <h3>Step 1</h3>
-        <strong>Fill in the online form</strong>
-        <p>Tell us about your property using our simple online form. No obligation, no pressure.</p>
-      </a>
-      <a class="how-step" href="/get-offer/">
-        <div class="how-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.37 2 2 0 0 1 3.64 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.75a16 16 0 0 0 6.29 6.29l.97-.97a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        </div>
-        <div class="step-arrow">&#9658;</div>
-        <h3>Step 2</h3>
-        <strong>Receive your offer</strong>
-        <p>Once we have your property details we will make you a cash offer the same day.</p>
-      </a>
-      <a class="how-step" href="/get-offer/">
-        <div class="how-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-        </div>
-        <div class="step-arrow">&#9658;</div>
-        <h3>Step 3</h3>
-        <strong>Sale agreed</strong>
-        <p>We work with your solicitor towards an agreed completion date, with the necessary legal checks.</p>
-      </a>
-    </div>
-  </div>
-</section>
-<section class="sl-section sl-understanding" aria-labelledby="understanding-title"><h2 id="understanding-title">Explain what happened, rather than starting the story again.</h2><div class="sl-understanding-copy"><p>It helps to know whether the reserve was not met, a buyer withdrew or the transaction stalled during the paperwork. Share the information you already have, including concerns raised about the property. We can focus on the obstacle in front of you, rather than assume that another listing is the answer.</p><p>A new conversation should give you clearer choices, not another promise to depend on. We will explain the proposed offer and what needs checking before a sale could proceed. You remain free to compare the routes, ask the auction provider questions and take advice before deciding what to do next.</p></div></section>
-<aside class="sl-fair"><p><strong>A clear choice, without pressure.</strong> We explain our written offer, its conditions and the steps needed to proceed. Take the time you need to ask questions and decide whether the route suits your situation.</p></aside>
-<section class="sl-section sl-faq"><h2>A few things you may be wondering.</h2><details><summary>Can you help after different types of property auction?</summary><p>We can discuss a direct purchase after traditional or modern-method auctions. That includes live room or livestream auctions and timed online bidding. Tell us what happened to your property and when you need to sell.</p></details><details><summary>I do not know which auction type I used. Can I still enquire?</summary><p>Yes. You can choose “not sure” in the guide or go straight to the enquiry form. Explain what your agent or auctioneer told you. If you have the agreement, it may help when we speak, but you do not need to identify the type before contacting us.</p></details><details><summary>Is a timed online auction always the modern method?</summary><p>No. Live and timed describe how the bidding happens. Traditional or unconditional and modern method or conditional describe different sale terms. Check the wording of the agreement rather than relying on a countdown, the location of the auction or who was described as paying the fees.</p></details><details><summary>What if a buyer agreed and then pulled out?</summary><p>A buyer withdrawing can leave different obligations depending on the agreement and whether contracts have been exchanged. Ask your auctioneer and solicitor to confirm the position. We can discuss your property without assuming you are already free to agree another sale.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask us for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead. Your existing auction agreement may have separate charges.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing.</p></details><div class="sl-guides"><p><strong>More that may help</strong></p><ul><li><a href="/house-not-sold-modern-auction/">Modern-method auction not sold or buyer withdrew</a></li><li><a href="/sell-house-at-auction/">Compare auction with a direct cash offer</a></li><li><a href="/sell-house-chain-fell-through/">A house sale or chain fell through</a></li></ul></div></section>
-<aside class="sl-guide-link"><h2>Prefer to understand the terms first?</h2><p>The auction agreement matters more than whether bidding happened online or in a room.</p><a class="btn-primary" href="/guides/sell-house-at-auction/">Read the property auction guide</a></aside>
-<section class="sl-last"><div><h2>Could we help with your home?</h2><p>Start with your postcode. We will talk through the rest.</p></div><a class="btn-primary" href="/get-offer/">Get my cash offer</a></section>
+</section></details>
+<section class="sl-section sl-faq"><h2>Questions homeowners ask</h2><details><summary>Can you help after different types of property auction?</summary><p>We can discuss a direct purchase after traditional or modern-method auctions. That includes live room or livestream auctions and timed online bidding. Tell us what happened to your property and when you need to sell.</p></details><details><summary>I do not know which auction type I used. Can I still enquire?</summary><p>Yes. You can choose “not sure” in the guide or go straight to the enquiry form. Explain what your agent or auctioneer told you. If you have the agreement, it may help when we speak, but you do not need to identify the type before contacting us.</p></details><details><summary>Is a timed online auction always the modern method?</summary><p>No. Live and timed describe how the bidding happens. Traditional or unconditional and modern method or conditional describe different sale terms. Check the wording of the agreement rather than relying on a countdown, the location of the auction or who was described as paying the fees.</p></details><details><summary>What if a buyer agreed and then pulled out?</summary><p>A buyer withdrawing can leave different obligations depending on the agreement and whether contracts have been exchanged. Ask your auctioneer and solicitor to confirm the position. We can discuss your property without assuming you are already free to agree another sale.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask us for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead. Your existing auction agreement may have separate charges.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing.</p></details><div class="sl-guides"><p><strong>More that may help</strong></p><ul><li><a href="/house-not-sold-modern-auction/">Modern-method auction not sold or buyer withdrew</a></li><li><a href="/sell-house-at-auction/">Compare auction with a direct cash offer</a></li><li><a href="/sell-house-chain-fell-through/">A house sale or chain fell through</a></li></ul></div></section>
 </div></main>
 <footer class="sypb-site-footer">
   <div class="footer-logo"><img src="/images/logo-dark.png" alt="South Yorkshire Property Buyers" style="height:40px;width:auto;display:block;margin:0 auto 0.5rem;" decoding="async" loading="lazy" width="400" height="200"></div>
-  <p class="footer-cta"><a href="/get-offer/">Get a cash offer</a></p>
+  <p class="footer-cta"><a href="/get-offer/">Request a callback</a></p>
   <p class="footer-phone"><a href="tel:+447445629113" data-track="phone-tap" aria-label="Call South Yorkshire Property Buyers now" title="Call us now"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></p>
   <div class="footer-social">
     <a href="https://www.facebook.com/profile.php?id=61584749047268" target="_blank" rel="noopener noreferrer" aria-label="South Yorkshire Property Buyers on Facebook">
@@ -340,7 +345,7 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
     <a href="/contact/">Contact</a> &nbsp;&middot;&nbsp;
     <a href="/blog/">Blog</a> &nbsp;&middot;&nbsp;
     <a href="/guides/">Guides</a> &nbsp;&middot;&nbsp;
-    <a href="/get-offer/">Get a Cash Offer</a>
+    <a href="/get-offer/">Request a callback</a>
   </p>
   <p class="footer-legal" style="margin-top:1rem;">South Yorkshire Property Buyers &nbsp;&middot;&nbsp; 30 Carlton Road, Worksop, Nottinghamshire, S80 1PH &nbsp;&middot;&nbsp; <a href="tel:+447445629113">07445 629113</a> &nbsp;&middot;&nbsp; <a href="mailto:hello@southyorkshirepropertybuyers.com">hello@southyorkshirepropertybuyers.com</a></p>
   <p class="footer-legal" style="margin-top:0.5rem;">South Yorkshire Property Buyers is a trading name used by <strong>Bullseye Properties Ltd</strong> (registered in England and Wales, company no. 14869608, registered office 30 Carlton Road, Worksop, Nottinghamshire, S80 1PH), which handles all seller-facing enquiries, offers and paperwork. <a href="/about/#company-details">Company and purchasing details</a>. ICO registration ZB599054. Member of The Property Ombudsman, membership no. T10815.</p>
@@ -366,7 +371,7 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
 <script defer src="/js/animations.js?v=45"></script>
 
 
-<div id="sypb-sticky-cta" role="region" aria-label="Get a cash offer">
+<div id="sypb-sticky-cta" role="region" aria-label="Request a callback">
   <a class="sticky-cta-primary" href="/get-offer/">
     <span class="sticky-cta-icon"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
     Get a Cash Offer

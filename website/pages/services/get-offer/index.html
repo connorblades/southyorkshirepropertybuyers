@@ -257,7 +257,7 @@
           <div class="form-group">
             <label for="situation">Your Situation (optional)</label>
             <select id="situation">
-            <option value="">Select if applicable..</option>
+            <option value="">You can leave this blank</option>
             <option>Facing repossession</option>
             <option>Divorce / separation</option>
             <option>Probate / inherited property</option>
@@ -272,6 +272,11 @@
             <option>Relocation</option>
             <option>Other</option>
             </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Anything else you'd like us to know? (optional)</label>
+            <p id="offer-notes-hint" class="form-req-note">Share only what you're comfortable sharing. Details about the property and your plans help us assess it and make a better-informed offer.</p>
+            <textarea id="message" aria-describedby="offer-notes-hint" maxlength="2000"></textarea>
           </div>
         </div>
 
@@ -289,10 +294,6 @@
           <div class="form-group">
             <label for="email">Email Address <span class="req" aria-hidden="true">*</span></label>
             <input type="email" id="email" placeholder="john@example.com" required autocomplete="email" />
-          </div>
-          <div class="form-group">
-            <label for="message">Anything else we should know?</label>
-            <textarea id="message" placeholder="Tell us a little more about your situation.."></textarea>
           </div>
           <div class="form-group">
             <label class="offer-choice" for="writtenOfferRequested">
