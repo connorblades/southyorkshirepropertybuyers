@@ -108,7 +108,7 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
 @media(max-width:600px){.seller-footer__top{justify-content:center}.seller-footer__links{column-gap:20px}}
 </style>
 <link rel="stylesheet" href="/css/auction-landing-refresh.css?v=20261211">
-<link rel="stylesheet" href="/css/auction-desktop-revision.css?v=20261212b">
+<link rel="stylesheet" href="/css/auction-desktop-revision.css?v=20261212d">
 </head>
 <body class="sl-page">
 
@@ -247,30 +247,41 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
 </section>
 <div class="auction-proof"><div class="auction-proof-inner"><ul aria-label="About South Yorkshire Property Buyers"><li>Independent house buyers</li><li>Our own funds</li><li>No obligation to accept</li></ul><a href="/reviews/">Read seller reviews</a></div></div>
 <div class="sl-wrap">
+<div class="auction-section-nav" role="navigation" aria-label="On this page"><ul><li><a href="#auction-options">Compare the routes</a></li><li><a href="#auction-listed">Already listed?</a></li><li><a href="#auction-about">How we buy</a></li><li><a href="#auction-faq">Common questions</a></li><li><a href="#auction-callback">Request a callback</a></li></ul></div>
 
 <section class="auction-band" id="auction-options" aria-labelledby="auction-options-title">
   <span class="sl-label">Before you sign with an auctioneer</span>
-  <h2 id="auction-options-title">Compare the price you could keep, the timetable and when you commit</h2>
+  <h2 id="auction-options-title">Compare your three selling options</h2>
   <div class="auction-seller-answer"><h3>What should I check before putting my house into auction?</h3><p>Ask for the reserve, the lowest price you’d agree to accept, and a written breakdown of the fees. Check which costs are due even if the house doesn’t sell or you change your mind. The guide price is there to attract bids. It doesn’t tell you how much you’ll receive.</p><p>Find out when both sides are committed and when completion is due. If you’re also considering a direct sale, compare the amount you’d actually keep and the date you could move, rather than just the headline price.</p></div>
 <div class="auction-route-grid">
-    <article><h3>Traditional auction</h3><p>If the reserve is met, the winning bid normally commits both sides under the auction conditions. Ask for the completion deadline, seller charges and what happens if there’s no sale.</p></article>
-    <article><h3>Modern method of auction</h3><p>The buyer usually signs a reservation before contracts exchange. Check the reservation deadline, who pays the fee and what happens if the buyer withdraws. A reservation is not a completed sale.</p></article>
-    <article><h3>Direct cash sale</h3><p>Get a written price, conditions and proposed timing to compare. A direct offer may be below an open-market estimate, so weigh what you would receive against the time and uncertainty of further marketing.</p></article>
+    <article class="auction-tile"><span class="auction-tile-index" aria-hidden="true">01</span><h3>Traditional auction</h3><p>If the reserve is met, the winning bid normally commits both sides under the auction conditions. Ask for the completion deadline, seller charges and what happens if there’s no sale.</p></article>
+    <article class="auction-tile"><span class="auction-tile-index" aria-hidden="true">02</span><h3>Modern method of auction</h3><p>The buyer usually signs a reservation before contracts exchange. Check the reservation deadline, who pays the fee and what happens if the buyer withdraws. A reservation is not a completed sale.</p></article>
+    <article class="auction-tile"><span class="auction-tile-index" aria-hidden="true">03</span><h3>Direct cash sale</h3><p>Get a written price, conditions and proposed timing to compare. A direct offer may be below an open-market estimate, so weigh what you would receive against the time and uncertainty of further marketing.</p></article>
   </div>
   <p class="auction-links"><a href="/guides/sell-house-chain-fell-through/#compare-sale-options">Compare your own figures without sharing your details</a></p>
 </section>
-<section class="auction-band auction-stage-callout" aria-labelledby="auction-listed-title">
-  <h2 id="auction-listed-title">Already listed or waiting on a buyer?</h2>
-  <p>Ask for the current agreement, any exclusivity or withdrawal fee, and where the buyer is in the process. Before you agree another sale, ask your auctioneer or solicitor to confirm what still applies.</p>
-  <p class="auction-links"><a href="/house-not-sold-at-auction/#auction-next-steps">See what to do if your auction has stalled or ended</a></p>
+<section class="auction-band auction-stage-callout" id="auction-listed" aria-labelledby="auction-listed-title">
+  <div>
+    <span class="sl-label">If your property is already listed</span>
+    <h2 id="auction-listed-title">Has your auction or sale stalled?</h2>
+    <p>Ask your auctioneer or solicitor to confirm what still applies before you agree another sale. If your auction has ended or a buyer has pulled out, the next step depends on where the sale got to.</p>
+  </div>
+  <div class="auction-stage-check">
+    <h3>Three things to ask for</h3>
+    <ul><li>A copy of your current agreement</li><li>Any exclusivity terms or withdrawal fee</li><li>Confirmation of where the buyer is in the process</li></ul>
+    <p class="auction-links"><a href="/house-not-sold-at-auction/#auction-next-steps">See what to do if your auction has stalled or ended</a></p>
+  </div>
 </section>
 
 <section class="auction-band auction-story" id="auction-about" aria-labelledby="auction-about-title">
+  <div class="auction-story-photo"><img src="/images/real-properties/three-bedroom-semi-01.webp" alt="A semi-detached home from our local property photos" loading="lazy" decoding="async"></div>
+  <div class="auction-story-copy">
   <span class="sl-label">A bit about us</span>
   <h2 id="auction-about-title">We’re South Yorkshire Property Buyers</h2>
   <p>We started South Yorkshire Property Buyers to give local homeowners another way to sell when the usual routes weren’t working. A buyer might have pulled out, or a house that needs work might have sat at auction without a bid. We’re a small, independent house-buying company and we look at homes as they stand.</p>
   <p>We buy with our own cash, so there’s no mortgage lender and we don’t require our own searches or surveys. The usual legal work still applies, and you can take your own solicitor’s advice. If we make an offer, we set out the price and any conditions in writing before you commit. We don’t use surveys to bargain down the agreed price later.</p>
   <p class="auction-links"><a href="/about/">More about our team and how we buy</a><a href="/reviews/">Read what sellers have said</a></p>
+  </div>
 </section>
 
 <section class="auction-band auction-callback" id="auction-callback" aria-labelledby="auction-callback-title">
@@ -286,7 +297,7 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
   </div>
 </section>
 
-<section class="sl-section sl-faq"><h2>Questions homeowners ask</h2><details><summary>Should I take a cash offer or go to auction?</summary><p>It depends on the property and your priorities. Compare fees, reserve and sale conditions, expected timing and the possibility of not selling. A direct offer is a figure to assess alongside those options.</p></details><details><summary>What fees should I check before selling at auction?</summary><p>Ask for written marketing or entry charges, commission, VAT, legal pack costs and any fees if you withdraw or the property does not sell. Keep charges payable by you separate from a buyer's reservation fee. <a href="/guides/sell-house-at-auction/#guide-which-costs-should-a-seller-compare">Read the seller fee checklist</a> before agreeing to an auction.</p></details><details><summary>How is the modern method of auction different?</summary><p>A modern auction usually starts with a reservation agreement before the property sale contract is exchanged. That reservation can create binding obligations of its own. Check the fees, deadlines and terms with your solicitor. Our <a href="/guides/modern-method-of-auction/">modern method of auction guide</a> explains the process.</p></details><details><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details><div class="sl-guides"><p><strong>More that may help</strong></p><p>If the auction has already ended without a sale, see <a href="/house-not-sold-modern-auction/">what to do when a modern auction has not sold your house</a>.</p><p><a href="/guides/modern-method-of-auction/">Understand the modern method of auction</a></p><ul><li><a href="/how-it-works/">How our purchase process works</a></li><li><a href="/sell-my-house-quickly/">Explore a direct sale</a></li></ul></div></section>
+<section class="sl-section sl-faq auction-faq" id="auction-faq" aria-labelledby="auction-faq-title"><div class="auction-faq-heading"><span class="sl-label">Useful before you decide</span><h2 id="auction-faq-title">Questions homeowners ask</h2></div><div class="auction-faq-grid"><details><summary>Should I take a cash offer or go to auction?</summary><p>It depends on the property and your priorities. Compare fees, reserve and sale conditions, expected timing and the possibility of not selling. A direct offer is a figure to assess alongside those options.</p></details><details><summary>What fees should I check before selling at auction?</summary><p>Ask for written marketing or entry charges, commission, VAT, legal pack costs and any fees if you withdraw or the property does not sell. Keep charges payable by you separate from a buyer's reservation fee. <a href="/guides/sell-house-at-auction/#guide-which-costs-should-a-seller-compare">Read the seller fee checklist</a> before agreeing to an auction.</p></details><details><summary>How is the modern method of auction different?</summary><p>A modern auction usually starts with a reservation agreement before the property sale contract is exchanged. That reservation can create binding obligations of its own. Check the fees, deadlines and terms with your solicitor. Our <a href="/guides/modern-method-of-auction/">modern method of auction guide</a> explains the process.</p></details><details><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details></div><div class="sl-guides"><p><strong>More that may help</strong></p><p>If the auction has already ended without a sale, see <a href="/house-not-sold-modern-auction/">what to do when a modern auction has not sold your house</a>.</p><p><a href="/guides/modern-method-of-auction/">Understand the modern method of auction</a></p><ul><li><a href="/how-it-works/">How our purchase process works</a></li><li><a href="/sell-my-house-quickly/">Explore a direct sale</a></li></ul></div></section>
 </div></main>
 
 <footer class="sypb-site-footer">
