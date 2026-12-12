@@ -36,7 +36,7 @@
 .auction-section-nav li{flex:1 1 8.7rem}
 .auction-section-nav a{min-height:44px;padding:.6rem .85rem;display:flex;align-items:center;justify-content:center;text-align:center;border:1px solid var(--border);border-radius:var(--r-sm);color:var(--auction-link);font-weight:650;text-decoration:none;background:var(--surface)}
 .auction-section-nav a:is(:hover,:focus-visible){background:var(--surface-alt);text-decoration:underline;text-underline-offset:.2em}
-.auction-page.auction-desktop-revision .auction-band h2,.auction-faq h2{font-size:clamp(1.6rem,2.65vw,2.45rem);line-height:1.16;letter-spacing:-.035em}
+.auction-page.auction-desktop-revision .auction-band h2{font-size:clamp(1.6rem,2.65vw,2.45rem);line-height:1.16;letter-spacing:-.035em}
 .auction-page.auction-desktop-revision .auction-band p{line-height:1.65}
 .auction-page .auction-seller-answer{margin-block:1.2rem 1.6rem}
 .auction-page .auction-seller-answer h3{color:var(--auction-link)}
@@ -53,15 +53,10 @@
 .auction-page .auction-story-copy>p{max-width:none}
 .auction-page .auction-callback>div:first-child{align-self:center}
 .auction-page.auction-desktop-revision .auction-guide-wrap>summary{width:auto;padding:1rem 1.2rem;background:var(--surface-alt);border:1px solid var(--border);border-radius:10px}
-.auction-page.auction-desktop-revision .auction-faq{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.25fr);gap:1rem clamp(1.4rem,4vw,3.5rem);border-top:1px solid var(--border)}
-.auction-faq-heading h2{margin-top:.5rem}
-.auction-faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;align-items:start}
-.auction-page .auction-faq-grid>details{padding:.95rem 1rem;border:1px solid var(--border);border-radius:10px;background:var(--surface-alt)}
-.auction-page .auction-faq-grid>details[open]{border-color:var(--auction-link)}
 @keyframes auction-card-enter{from{transform:translateY(16px);opacity:.72}to{transform:translateY(0);opacity:1}}
 @media(prefers-reduced-motion:no-preference){
   @supports(animation-timeline:view()){
-    .auction-page :is(.auction-tile,.auction-stage-check,.auction-story-photo,.auction-faq-grid>details){
+    .auction-page :is(.auction-tile,.auction-stage-check,.auction-story-photo){
       animation:auction-card-enter linear both;
       animation-timeline:view();
       animation-range:entry 5% cover 27%;
@@ -69,11 +64,10 @@
   }
 }
 @media(max-width:800px){
-  .auction-page.auction-desktop-revision :is(.auction-stage-callout,.auction-story,.auction-faq){grid-template-columns:1fr}
+  .auction-page.auction-desktop-revision :is(.auction-stage-callout,.auction-story){grid-template-columns:1fr}
   .auction-story-photo{aspect-ratio:1.8;max-height:310px}
   .auction-page.auction-desktop-revision :is(.auction-band,.auction-faq){scroll-margin-top:5.5rem}
 }
-@media(max-width:520px){.auction-faq-grid{grid-template-columns:1fr}}
 .auction-section-nav,.auction-section-nav ul{width:100%}
 .auction-section-nav a{height:100%}
 .auction-page.auction-desktop-revision .auction-band p.auction-links{margin-top:1.15rem}
@@ -84,7 +78,7 @@
 }
 
 /* Same related-link component as the homepage, contained in the auction page. */
-.auction-page .auction-faq{padding-bottom:clamp(1.5rem,3vw,2.75rem)}
+.auction-page .auction-faq{border-top:1px solid var(--border);padding-bottom:clamp(1.5rem,3vw,2.75rem)}
 .auction-page .auction-related{border:1px solid var(--border);border-radius:12px;margin:0 0 clamp(2rem,4vw,3.5rem);padding:clamp(1.05rem,3vw,2.15rem)}
 .auction-page .auction-related .section-inner{width:100%;max-width:none;margin:0;padding:0;gap:.65rem clamp(1.25rem,3vw,2.75rem);grid-template-columns:minmax(0,1fr) minmax(0,3fr)}
 .auction-page .auction-related h2{margin:0}
