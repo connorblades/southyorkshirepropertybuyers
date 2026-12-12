@@ -23,3 +23,14 @@
 .auction-page.auction-desktop-revision .auction-hero .sl-photo{aspect-ratio:1.67;min-height:226px}
 .auction-page.auction-desktop-revision .auction-proof li+li::before{display:none}
 }
+/* Use the desktop width for seller answers. */
+@media(min-width:981px){
+  .auction-page.auction-desktop-revision .auction-hero{grid-template-columns:minmax(0,64%) minmax(0,36%);min-height:390px}
+  .auction-page.auction-desktop-revision .auction-hero>div:first-child{padding-block:clamp(35px,3.1vw,57px);padding-right:clamp(28px,4vw,72px)}
+  .auction-page.auction-desktop-revision .auction-hero h1{max-width:24ch;font-size:clamp(2.35rem,3.25vw,3.75rem);text-wrap:balance}
+  .auction-page.auction-desktop-revision .auction-hero p{max-width:62ch}
+  .auction-page.auction-desktop-revision .auction-seller-answer{max-width:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,4vw,64px);row-gap:.55rem;align-items:start}
+  .auction-page.auction-desktop-revision .auction-seller-answer h3{grid-column:1/-1;margin-bottom:0}
+  .auction-page.auction-desktop-revision .auction-seller-answer p,
+  .auction-page.auction-desktop-revision .auction-seller-answer p+p{max-width:none;margin:0}
+}
