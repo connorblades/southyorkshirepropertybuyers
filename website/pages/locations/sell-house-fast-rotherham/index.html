@@ -190,6 +190,29 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
 .seller-editorial .path-number,.seller-editorial .path-card {transition:none!important;transform:none!important;}
 }
 </style>
+<style id="quick-mobile-enquiry">
+.quick-mobile-enquiry {display:none;}
+@media(max-width:900px){
+nav:not([class]):has(.quick-mobile-enquiry) {padding:0 clamp(.52rem,2vw,.95rem);gap:clamp(.24rem,1.4vw,.65rem);}
+nav:has(.quick-mobile-enquiry) .nav-logo .logo-img {max-width:clamp(5.8rem,31vw,10.6rem);height:auto;max-height:3.7rem;}
+nav:has(.quick-mobile-enquiry) .nav-phone {margin-left:0;}
+.quick-mobile-enquiry {display:inline-flex;align-items:center;justify-content:center;margin-left:auto;min-height:40px;border-radius:99px;padding:.22rem .58rem;color:#fff;background:#205e3c;font-size:.8rem;font-weight:700;text-decoration:none;white-space:nowrap;}
+.quick-mobile-enquiry:focus-visible {outline:2px solid #77a986;outline-offset:3px;}
+}
+@media(max-width:355px){
+nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hamburger,nav:has(.quick-mobile-enquiry) .theme-toggle {width:34px;flex-basis:34px;}
+}
+</style>
+<style id="town-practical-example">
+.seller-editorial .town-example{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,4vw,3.4rem);margin:clamp(2rem,5vw,4rem) 0}
+.seller-editorial .town-example figure{margin:0}
+.seller-editorial .town-example img{display:block;width:100%;aspect-ratio:16/10;height:auto;object-fit:cover;border-radius:12px}
+.seller-editorial .town-example figcaption{padding-top:.45rem;font-size:.82rem;opacity:.82}
+@media(max-width:700px){.seller-editorial .town-example{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.seller-editorial .town-example.town-in-view img{animation:town-photo-in 550ms ease-out both}}
+@keyframes town-photo-in{from{transform:translateY(8px)}to{transform:translateY(0)}}
+</style>
+<style id="paid-guide-helper-position">@media(max-width:768px){body:has(main.seller-editorial) .sypb-helper{bottom:calc(.75rem + env(safe-area-inset-bottom,0px));}}</style>
 </head>
 <body class="sl-page">
 
@@ -254,6 +277,7 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
     <li class="nav-item"><a href="/about/">About</a></li>
     <li class="nav-item"><a href="/get-offer/" class="nav-cta">Request a callback</a></li>
   </ul>
+  <a class="quick-mobile-enquiry" href="/get-offer/" aria-label="Enquire about selling your property">Enquire</a>
   <a class="nav-phone" href="tel:+447445629113" data-track="phone-tap" aria-label="Call South Yorkshire Property Buyers now" title="Call us now"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
   <button class="hamburger" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
     <span></span><span></span><span></span>
@@ -318,27 +342,27 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
   <div class="blog-hero-content">
    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Property guides</a></div>
    <h1 id="landing-title">How do I compare offers for my Rotherham house?</h1>
-   <p class="hero-intro">Compare what you’ll actually keep and what still has to happen.</p>
+   <p class="hero-intro">Look at what you’d keep, what the buyer still needs to do, and which date they actually mean.</p>
   </div>
  </div>
  <div class="page-body">
-  <div class="quick-answer"><p>Put the price, the fees you pay and the conditions on one page. Compare similar completed sales, not just current listings. Ask how the buyer is funding it and what needs to happen first.</p></div>
+  <div class="quick-answer"><p>Put the price, your fees, the buyer’s conditions and the proposed completion date side by side. An offer you can complete on may suit you better than a higher number that depends on another sale.</p></div>
   <div class="editorial-contents" role="navigation" aria-label="In this guide"><a href="#understanding-title">What to check</a><a href="#common-questions">Common questions</a><a href="#seller-callback">Discuss your situation</a></div>
   <section class="editorial-section" id="auction-options" aria-labelledby="understanding-title">
-   <h2 id="understanding-title" class="editorial-anchor">What makes two offers comparable?</h2>
-   <div class="editorial-split"><div><h3>Use a sale you can actually compare</h3><p>Look for similar type and condition in the same part of Rotherham, not the highest price in the borough. Check when it sold. Registered figures can take time to show up.</p><h3>Explain what a buyer has queried before</h3><p>If an earlier buyer raised an extension, road or restriction, share the paperwork with your solicitor. Rotherham’s council sets out what its local search covers.</p><h3>Put the dates beside the numbers</h3><p>Ask what needs to happen before exchange, whether there’s a chain and when the buyer proposes to complete. Include costs you still owe an agent.</p></div>
-   <aside class="editorial-checks" aria-label="Things to check"><h3>Have this to hand</h3><ol><li>Offer less the fees you pay</li><li>How the buyer plans to fund it</li><li>Conditions and proposed completion date</li></ol><p><a href="https://www.rotherham.gov.uk/property-searches">Rotherham Council: property searches</a></p></aside></div>
+   <h2 id="understanding-title" class="editorial-anchor">Look past the headline figure</h2>
+   <div class="editorial-split"><div><p>Use HM Land Registry to find completed sales and ask about condition, tenure and when each sold. Then ask what the buyer still needs: a mortgage, another sale, a survey or further approval.</p></div>
+   <aside class="editorial-checks" aria-label="Things to check"><h3>Put these on the same sheet</h3><ol><li>Price less the fees you’d pay</li><li>How the buyer expects to fund it</li><li>Conditions and proposed completion date</li></ol><p><a href="https://www.gov.uk/search-house-prices">HM Land Registry: search sold property prices</a></p></aside></div>
   </section>
 <span id="how" class="editorial-anchor"></span>
-  <div class="editorial-worked" id="auction-about"><p>For example, £162,000 less £3,000 in seller fees is £159,000 before other costs. This illustrates the calculation; it isn’t a valuation.</p></div>
-  <section id="common-questions" class="sl-section sl-faq plr-faq"><h2>Questions you may have</h2><details><summary>Do you cover my property?</summary><p>Share the postcode and a little about the house. We’ll confirm on the call whether it’s a fit.</p></details><details><summary>Do I need to repair it first?</summary><p>No. Tell us which work you know is needed. You can compare what the property might sell for as it stands before paying for repairs.</p></details><details><summary>How do I decide between you and an estate agent?</summary><p>Compare the proposed price after costs, timing and what each sale depends on. There is no obligation to accept an offer.</p></details><details><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details><div class="sl-guides"><p><strong>More that may help</strong></p><ul><li><a href="/how-it-works/">See how a direct sale works</a></li><li><a href="/cash-buyer-vs-estate-agent/">Compare a cash buyer with an estate agent</a></li></ul></div></section>
+  <section class="town-example" id="auction-about" aria-labelledby="town-context"><div><h2 id="town-context">What this looks like in Rotherham</h2><p>If you’re selling a terrace in Wath upon Dearne, start with completed sales of similar terraces nearby. A semi in Maltby may have a different local market, even though both are in the same borough. Ask the person giving you a figure which completed sales they actually used.</p></div><figure><img src="/images/real-properties/terrace-01.webp" alt="" width="640" height="400" loading="lazy" decoding="async"><figcaption>Illustrative terraced home, not a Rotherham listing.</figcaption></figure></section>
+  <section id="common-questions" class="sl-section sl-faq plr-faq"><h2>Questions you may have</h2><details><summary>How do I compare a direct buyer with my estate agent’s estimate?</summary><p>One is a proposed deal and the other is usually an estimate of what the market might pay. Ask the agent for likely costs and timing; ask the buyer for written terms. Compare the two after costs.</p></details><details><summary>Do I need to repair it first?</summary><p>No. Tell us which work you know is needed. You can compare what the property might sell for as it stands before paying for repairs.</p></details><details><summary>How do I decide between you and an estate agent?</summary><p>Compare the proposed price after costs, timing and what each sale depends on. There is no obligation to accept an offer.</p></details><details><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details><div class="sl-guides"><p><strong>More that may help</strong></p><ul><li><a href="/how-it-works/">See how a direct sale works</a></li><li><a href="/cash-buyer-vs-estate-agent/">Compare a cash buyer with an estate agent</a></li></ul></div></section>
   <div class="related-links" aria-labelledby="auction-related-title">
    <h3 id="auction-related-title">Further reading</h3>
    <ul><li><a href="/cash-buyer-vs-estate-agent/">Compare an agent and a direct buyer</a></li><li><a href="/blog/">More property guides</a></li></ul>
   </div>
   <section class="auction-band auction-callback" id="seller-callback" aria-labelledby="callback-title">
    <h2 id="callback-title">Would a direct offer help you decide?</h2>
-   <p>Tell us about the property and the date you’re working to. We’ll review the details first. If we can buy it, we’ll put the offer and proposed completion date in writing so you can compare it.</p>
+   <p>Share your postcode, the state of the house and the date you’re working towards. If we can make an offer after reviewing the details, we’ll send the proposed price, terms and timing in writing for you to compare.</p>
    <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required><button class="btn-primary" type="submit">Continue to callback form</button></form>
    <p class="sl-note">There’s no charge to enquire and no obligation to accept an offer.</p>
   </section>
@@ -419,5 +443,6 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
   <button class="sticky-cta-close" type="button" aria-label="Dismiss this bar">&#215;</button>
 </div>
 <script defer src="/js/seller-journey.js?v=20261110"></script>
+<script>(()=>{if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;const n=document.querySelector(".town-example");if(!n)return;const io=new IntersectionObserver(entries=>{for(const x of entries)if(x.isIntersecting){n.classList.add("town-in-view");io.disconnect();}},{threshold:.25});io.observe(n);})();</script>
 </body>
 </html>

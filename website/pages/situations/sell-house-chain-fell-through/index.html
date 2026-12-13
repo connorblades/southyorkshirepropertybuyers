@@ -190,6 +190,21 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
 .seller-editorial .path-number,.seller-editorial .path-card {transition:none!important;transform:none!important;}
 }
 </style>
+<link rel="stylesheet" href="/css/seller-decision-path.css?v=20261213a">
+<style id="quick-mobile-enquiry">
+.quick-mobile-enquiry {display:none;}
+@media(max-width:900px){
+nav:not([class]):has(.quick-mobile-enquiry) {padding:0 clamp(.52rem,2vw,.95rem);gap:clamp(.24rem,1.4vw,.65rem);}
+nav:has(.quick-mobile-enquiry) .nav-logo .logo-img {max-width:clamp(5.8rem,31vw,10.6rem);height:auto;max-height:3.7rem;}
+nav:has(.quick-mobile-enquiry) .nav-phone {margin-left:0;}
+.quick-mobile-enquiry {display:inline-flex;align-items:center;justify-content:center;margin-left:auto;min-height:40px;border-radius:99px;padding:.22rem .58rem;color:#fff;background:#205e3c;font-size:.8rem;font-weight:700;text-decoration:none;white-space:nowrap;}
+.quick-mobile-enquiry:focus-visible {outline:2px solid #77a986;outline-offset:3px;}
+}
+@media(max-width:355px){
+nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hamburger,nav:has(.quick-mobile-enquiry) .theme-toggle {width:34px;flex-basis:34px;}
+}
+</style>
+<style id="paid-guide-helper-position">@media(max-width:768px){body:has(main.seller-editorial) .sypb-helper{bottom:calc(.75rem + env(safe-area-inset-bottom,0px));}}</style>
 </head>
 <body class="sl-page">
 
@@ -259,6 +274,7 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
     <li class="nav-item"><a href="/about/">About</a></li>
     <li class="nav-item"><a href="/get-offer/" class="nav-cta">Request a callback</a></li>
   </ul>
+  <a class="quick-mobile-enquiry" href="/get-offer/" aria-label="Enquire about selling your property">Enquire</a>
   <a class="nav-phone" href="tel:+447445629113" data-track="phone-tap" aria-label="Call South Yorkshire Property Buyers now" title="Call us now"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
   <button class="hamburger" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
     <span></span><span></span><span></span>
@@ -326,13 +342,31 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
  </div>
  <div class="page-body">
   <div class="quick-answer"><p>Find out whether contracts were exchanged. If they were, speak to your solicitor before remarketing. If not, ask what stopped the buyer before choosing between another bidder, relisting or getting a direct offer.</p></div>
-  <div class="editorial-contents" role="navigation" aria-label="In this guide"><a href="#understanding-title">What to check</a><a href="#common-questions">Common questions</a><a href="#seller-callback">Discuss your situation</a></div>
+  <div class="editorial-contents" role="navigation" aria-label="In this guide"><a href="#seller-next-steps">Four next steps</a><a href="#common-questions">Common questions</a><a href="#seller-callback">Discuss your situation</a></div>
+<section class="decision-path" id="seller-next-steps" aria-labelledby="seller-next-steps-title" data-sypb-decision-path>
+ <h2 id="seller-next-steps-title">Four steps after a buyer pulls out</h2>
+ <ol role="list">
+  <li class="decision-step"><span aria-hidden="true" class="decision-number">1</span><div class="decision-card"><h3><span class="decision-sr">Step 1: </span>Confirm where the sale stopped</h3><p>Ask your conveyancer whether contracts had been exchanged. If they had, let them check the existing contract before you sell to anyone else. If not, ask the agent to confirm why the buyer withdrew.</p></div></li>
+  <li class="decision-step"><span aria-hidden="true" class="decision-number">2</span><div class="decision-card"><h3><span class="decision-sr">Step 2: </span>Find out whether it could happen again</h3><p>A broken chain or change in the buyer’s plans may be specific to that buyer. If a survey, title or mortgage valuation stopped the sale, ask what was actually raised and what you’re allowed to share with another buyer.</p></div><figure class="decision-photo"><img src="/images/real-properties/terrace-01.webp" alt="A stone terrace with a small front garden" loading="lazy" decoding="async" width="1200" height="1600"></figure></li>
+  <li class="decision-step"><span aria-hidden="true" class="decision-number">3</span><div class="decision-card"><h3><span class="decision-sr">Step 3: </span>Work out how much time you have</h3><p>If you’re buying somewhere else, ask your agent to find out whether the seller can wait. Ask your conveyancer what information can be reused. Don’t book a move on the strength of a new offer alone.</p></div></li>
+  <li class="decision-step"><span aria-hidden="true" class="decision-number">4</span><div class="decision-card"><h3><span class="decision-sr">Step 4: </span>Compare the next buyer with other routes</h3><p>Ask whether a previous bidder is still interested and in a position to proceed. Compare a credible new offer, more marketing or a direct sale on the price you’d keep, the timing and what still has to happen.</p></div></li>
+ </ol>
+</section>
   <section class="editorial-section" id="auction-options" aria-labelledby="understanding-title">
    <h2 id="understanding-title" class="editorial-anchor">Separate the reason from the disappointment</h2>
    <div class="editorial-split"><div><h3>Was the problem with their plans or the house?</h3><p>If their chain broke, another buyer may not have the same issue. If it was a survey, title or valuation, find out what might come up with someone else.</p><h3>Ask who else was interested</h3><p>If your agent knows another bidder, ask when they last spoke and whether that buyer has finance or a chain. If you’re buying somewhere else, ask how much time you actually have.</p><h3>Check which costs could apply again</h3><p>Look at the agent’s agreement and ask your solicitor what can be reused. Compare the money and time for another listing with the terms of a direct offer.</p></div>
    <aside class="editorial-checks" aria-label="Things to check"><h3>Have this to hand</h3><ol><li>Did we exchange contracts?</li><li>What precisely stopped this buyer?</li><li>What has to happen before someone else can buy?</li></ol><p><a href="https://www.gov.uk/selling-a-home/offers-negotiations">GOV.UK: when a home sale becomes binding</a></p></aside></div>
   </section>
 <span id="how" class="editorial-anchor"></span>
+<section class="editorial-section decision-extra" aria-labelledby="chain-route-title">
+ <h2 id="chain-route-title">Do you need to start again?</h2>
+ <p>You may be able to keep the work you’ve already done. Ask your agent about earlier bidders and your conveyancer which title documents or answers are still useful. If the old buyer’s lender commissioned a valuation, don’t assume the next buyer can rely on it.</p>
+ <dl class="decision-options">
+  <div><dt>Talk to an earlier bidder</dt><dd>Ask if they’re still looking and whether their finance and chain position have changed. It may save marketing time, but the new buyer still has to do their own checks.</dd></div>
+  <div><dt>Relist with a clearer plan</dt><dd>If the same problem could recur, find out what you can clarify up front. Give the agent an honest steer on timing and ask how they’ll check the next buyer can proceed.</dd></div>
+  <div><dt>Get a direct offer to compare</dt><dd>It’s worth comparing if another chain could put your onward move at risk. A direct offer can be lower. Use the written price, any terms and proposed date to compare it with what’s realistic on the market.</dd></div>
+ </dl>
+</section>
   <div class="editorial-worked" id="auction-about"><p>A direct buyer is one option if you can’t risk another chain. Compare the written price, conditions and proposed date before choosing.</p></div>
   <section id="common-questions" class="sl-section sl-faq plr-faq"><h2>Questions you may have</h2><details><summary>What if the buyer pulled out after a survey?</summary><p>Ask for the specific concern and tell us about any report you’re allowed to share. You do not need to pay for repairs before asking about a sale.</p></details><details><summary>What if we had already exchanged?</summary><p>Speak to your conveyancer before agreeing anything with a new buyer. Ask them what the existing contract means for your next step.</p></details><details><summary>Could you work around my original moving date?</summary><p>Tell us what depends on the date and what legal work has already been done. We’ll explain what looks workable; your solicitor can confirm when it’s safe to commit to a move.</p></details><details><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details><div class="sl-guides"><p><strong>More that may help</strong></p><ul><li><a href="/blog/house-sale-fallen-through-what-to-do/">What to do after a sale falls through</a></li><li><a href="/how-it-works/">See how a direct sale works</a></li><li><a href="/guides/sell-house-chain-fell-through/#compare-sale-options">Compare relisting, auction and a direct offer</a></li></ul></div></section>
   <div class="related-links" aria-labelledby="auction-related-title">
@@ -420,5 +454,6 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
   <button class="sticky-cta-close" type="button" aria-label="Dismiss this bar">&#215;</button>
 </div>
 <script defer src="/js/seller-journey.js?v=20261110"></script>
+<script defer src="/js/seller-decision-path.js?v=20261213a"></script>
 </body>
 </html>

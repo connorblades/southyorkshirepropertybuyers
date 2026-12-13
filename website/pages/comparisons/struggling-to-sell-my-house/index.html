@@ -192,6 +192,21 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
 .seller-editorial .path-number,.seller-editorial .path-card {transition:none!important;transform:none!important;}
 }
 </style>
+<link rel="stylesheet" href="/css/seller-decision-path.css?v=20261213a">
+<style id="quick-mobile-enquiry">
+.quick-mobile-enquiry {display:none;}
+@media(max-width:900px){
+nav:not([class]):has(.quick-mobile-enquiry) {padding:0 clamp(.52rem,2vw,.95rem);gap:clamp(.24rem,1.4vw,.65rem);}
+nav:has(.quick-mobile-enquiry) .nav-logo .logo-img {max-width:clamp(5.8rem,31vw,10.6rem);height:auto;max-height:3.7rem;}
+nav:has(.quick-mobile-enquiry) .nav-phone {margin-left:0;}
+.quick-mobile-enquiry {display:inline-flex;align-items:center;justify-content:center;margin-left:auto;min-height:40px;border-radius:99px;padding:.22rem .58rem;color:#fff;background:#205e3c;font-size:.8rem;font-weight:700;text-decoration:none;white-space:nowrap;}
+.quick-mobile-enquiry:focus-visible {outline:2px solid #77a986;outline-offset:3px;}
+}
+@media(max-width:355px){
+nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hamburger,nav:has(.quick-mobile-enquiry) .theme-toggle {width:34px;flex-basis:34px;}
+}
+</style>
+<style id="paid-guide-helper-position">@media(max-width:768px){body:has(main.seller-editorial) .sypb-helper{bottom:calc(.75rem + env(safe-area-inset-bottom,0px));}}</style>
 </head>
 <body class="sl-page">
 
@@ -261,6 +276,7 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
     <li class="nav-item"><a href="/about/">About</a></li>
     <li class="nav-item"><a href="/get-offer/" class="nav-cta">Request a callback</a></li>
   </ul>
+  <a class="quick-mobile-enquiry" href="/get-offer/" aria-label="Enquire about selling your property">Enquire</a>
   <a class="nav-phone" href="tel:+447445629113" data-track="phone-tap" aria-label="Call South Yorkshire Property Buyers now" title="Call us now"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
   <button class="hamburger" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
     <span></span><span></span><span></span>
@@ -323,19 +339,37 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
   <div class="blog-hero-overlay"></div>
   <div class="blog-hero-content">
    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Property guides</a></div>
-   <h1 id="landing-title">Why hasn’t my house sold after a price cut?</h1>
-   <p class="hero-intro">Find out what’s stopping the sale before reducing the price again.</p>
+   <h1 id="landing-title">Why isn’t my house selling?</h1>
+   <p class="hero-intro">Still waiting, or cut the price without getting an offer? Start by finding out what’s stopping the sale.</p>
   </div>
  </div>
  <div class="page-body">
   <div class="quick-answer"><p>Ask what changed after the cut. If viewings didn’t pick up, check how the listing is being seen. If people viewed but didn’t offer, look for repeated feedback. If buyers offered then pulled out, find out what stopped them.</p></div>
-  <div class="editorial-contents" role="navigation" aria-label="In this guide"><a href="#understanding-title">What to check</a><a href="#common-questions">Common questions</a><a href="#seller-callback">Discuss your situation</a></div>
+  <div class="editorial-contents" role="navigation" aria-label="In this guide"><a href="#seller-next-steps">Four next steps</a><a href="#common-questions">Common questions</a><a href="#seller-callback">Discuss your situation</a></div>
+<section class="decision-path" id="seller-next-steps" aria-labelledby="seller-next-steps-title" data-sypb-decision-path>
+ <h2 id="seller-next-steps-title">Four checks before you reduce the price again</h2>
+ <ol role="list">
+  <li class="decision-step"><span aria-hidden="true" class="decision-number">1</span><div class="decision-card"><h3><span class="decision-sr">Step 1: </span>Find where the interest drops off</h3><p>Ask the agent for listing views, enquiries, viewings and offers by week. Compare similar periods before and after a cut. A listing people aren’t opening is a different problem from a house buyers visit but don’t offer on.</p></div></li>
+  <li class="decision-step"><span aria-hidden="true" class="decision-number">2</span><div class="decision-card"><h3><span class="decision-sr">Step 2: </span>Look for a pattern in the feedback</h3><p>Ask what buyers said in their own words. If the same thing came up several times, find out whether the photos or description set the wrong expectation or a cost is putting people off.</p></div><figure class="decision-photo"><img src="/images/real-properties/property-needing-repairs.webp" alt="An exterior from the South Yorkshire Property Buyers property photos" loading="lazy" decoding="async" width="1600" height="1200"></figure></li>
+  <li class="decision-step"><span aria-hidden="true" class="decision-number">3</span><div class="decision-card"><h3><span class="decision-sr">Step 3: </span>Get evidence for the next change</h3><p>Compare nearby completed sales of homes in similar condition as well as current asking prices. If legal or survey issues kept coming back, ask your solicitor what you can clarify instead of assuming a lower price will fix it.</p></div></li>
+  <li class="decision-step"><span aria-hidden="true" class="decision-number">4</span><div class="decision-card"><h3><span class="decision-sr">Step 4: </span>Set a point to review your options</h3><p>Agree one change and a review date with the agent. If you can’t wait, ask what you’d keep from each realistic route after seller costs, how long it could take, and what must happen before you can move.</p></div></li>
+ </ol>
+</section>
   <section class="editorial-section" id="auction-options" aria-labelledby="understanding-title">
    <h2 id="understanding-title" class="editorial-anchor">Work out where interest drops off</h2>
    <div class="editorial-split"><div><h3>Few enquiries or viewings</h3><p>Ask for the enquiries and viewings before and after the cut, not one number across the whole listing. Check how the photos and first lines look next to alternatives.</p><h3>Viewings but no offers</h3><p>Look for repeated concerns. Compare recent completed sales of similar homes, not just what others are asking. Ask what work viewers are allowing for.</p><h3>Offers that don’t get through conveyancing</h3><p>If the buyer raised a title, survey or finance issue, ask for the available detail and show it to your solicitor. A lower price doesn’t fix everything.</p></div>
    <aside class="editorial-checks" aria-label="Things to check"><h3>Have this to hand</h3><ol><li>Enquiries and viewings by week</li><li>Most common feedback</li><li>One change to try before the next cut</li></ol><p><a href="https://www.gov.uk/guidance/about-the-price-paid-data">HM Land Registry: recorded sale prices and their limits</a></p></aside></div>
   </section>
 <span id="how" class="editorial-anchor"></span>
+<section class="editorial-section decision-extra" aria-labelledby="stalled-route-title">
+ <h2 id="stalled-route-title">Should you change the listing, the price or the way you sell?</h2>
+ <p>If a cut brings more viewings without more offers, ask what those viewers raised afterwards. That tells you more than the total number of clicks. If the listing is barely being seen, ask the agent how they’ll improve the photographs, opening description or viewing availability and how you’ll know it worked.</p>
+ <dl class="decision-options">
+  <div><dt>Keep marketing with a review date</dt><dd>Useful if you can wait and the agent can explain what they’ll change. Agree what an improvement would look like in enquiries, viewings or serious offers.</dd></div>
+  <div><dt>Revisit price with evidence</dt><dd>Ask what comparable homes actually sold for and how the condition differs. A reduction might help when several buyers say the same thing; it won’t fix an unclear title or another problem stopping the sale.</dd></div>
+  <div><dt>Compare auction or a direct offer</dt><dd>If timing has become more important than testing the market, ask what each would cost if a sale didn’t happen. Look at the price you’d keep after fees and any costs you still owe under your agency agreement.</dd></div>
+ </dl>
+</section>
   <div class="editorial-worked" id="auction-about"><p>Compare a written offer with what you could realistically keep after fees and work. Your current asking price isn’t a sale.</p></div>
   <section id="common-questions" class="sl-section sl-faq plr-faq"><h2>Questions you may have</h2><details><summary>Should I reduce the price again?</summary><p>Ask your agent what buyers said and what similar houses actually sold for. Compare that with the costs of waiting versus accepting an offer sooner.</p></details><details><summary>Can I ask for an offer while the house is listed?</summary><p>Yes. Check your current agreement and take advice on any fees or notice before committing to another route.</p></details><details><summary>What will I get from the callback?</summary><p>We’ll explain whether a direct sale looks suitable and, where we can make an offer, set out price, terms and proposed timing in writing.</p></details><details><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details><div class="sl-guides"><p><strong>More that may help</strong></p><ul><li><a href="/how-it-works/">How our purchase process works</a></li><li><a href="/sell-my-house-quickly/">Explore a direct sale</a></li><li><a href="/sell-house-at-auction/">Compare selling at auction</a></li></ul></div></section>
   <div class="related-links" aria-labelledby="auction-related-title">
@@ -420,5 +454,6 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
   <button class="sticky-cta-close" type="button" aria-label="Dismiss this bar">&#215;</button>
 </div>
 <script defer src="/js/seller-journey.js?v=20261110"></script>
+<script defer src="/js/seller-decision-path.js?v=20261213a"></script>
 </body>
 </html>

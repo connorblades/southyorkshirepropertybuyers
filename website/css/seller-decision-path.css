@@ -1,0 +1,36 @@
+/* Seller guidance: the unsold-auction four-step pattern, scoped to marked pages. */
+.seller-editorial .decision-path{margin:clamp(2.4rem,6vw,4.6rem) 0;scroll-margin-top:6rem}
+.seller-editorial .decision-path h2{margin:0 0 1.4rem;font-size:clamp(1.65rem,3.2vw,2.5rem);line-height:1.16;letter-spacing:-.035em}
+.decision-path ol{padding:0;margin:0;list-style:none;position:relative;display:grid;gap:clamp(1rem,3vw,2rem)}
+.decision-path ol::before{content:"";position:absolute;left:50%;top:1.65rem;bottom:2.6rem;width:2px;transform:translateX(-50%);background:var(--border,#cfddd2)}
+.decision-step{display:grid;grid-template-columns:minmax(0,1fr) 3.25rem minmax(0,1fr);gap:clamp(.65rem,3vw,2.2rem);position:relative;align-items:start}
+.decision-card{grid-column:1;grid-row:1;background:var(--surface-card,#f6f7f6);border:1px solid var(--border,#cfddd2);padding:1.12rem 1.24rem;border-radius:18px}
+.decision-step:nth-child(even) .decision-card{grid-column:3}
+.seller-editorial .decision-card h3{margin:0 0 .42rem;font-size:1.11rem;line-height:1.32}
+.seller-editorial .decision-card p:last-child{margin:0}
+.decision-number{grid-column:2;grid-row:1;z-index:1;display:grid;place-items:center;width:2.6rem;height:2.6rem;justify-self:center;margin-top:.65rem;border:1px solid #548569;border-radius:50%;background:#e1efe4;color:#173c28;font-weight:720}
+.decision-step.is-reading .decision-number{background:#20603b;color:#fff}
+.decision-step.is-reading .decision-card{border-color:#689e76;box-shadow:0 8px 22px rgba(24,73,42,.10)}
+.decision-photo{grid-column:3;grid-row:1;margin:0;align-self:center;border-radius:18px;overflow:hidden}
+.decision-step:nth-child(even) .decision-photo{grid-column:1}
+.decision-photo img{width:100%;height:clamp(8rem,14vw,12.5rem);object-fit:cover;object-position:center 46%;display:block}
+.decision-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);white-space:nowrap}
+.seller-editorial .decision-extra{margin:0 0 clamp(1.2rem,4vw,2.6rem)}
+.decision-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.8rem,2vw,1.35rem);margin:1.25rem 0 0}
+.decision-options>div{padding:1rem 1.05rem;background:var(--surface-card,#f6f7f6);border:1px solid var(--border,#cfddd2);border-radius:10px}
+.decision-options dt{font-weight:720;margin:0 0 .4rem;line-height:1.32;color:var(--heading,#173c28)}
+.decision-options dd{margin:0}
+.seller-editorial p.decision-note{margin:1rem 0 0}
+@media(prefers-reduced-motion:no-preference){
+ .decision-number{transition:transform .22s ease-out,background-color .22s,color .22s}
+ .decision-card{transition:border-color .22s,box-shadow .22s}
+ .decision-step.is-reading .decision-number{transform:scale(1.12)}
+}
+@media(max-width:680px){
+ .decision-path ol::before{left:1.1rem}
+ .decision-step{grid-template-columns:2.2rem minmax(0,1fr);gap:.75rem}
+ .decision-step .decision-card,.decision-step:nth-child(even) .decision-card{grid-column:2}
+ .decision-number{grid-column:1;width:2.05rem;height:2.05rem}
+ .decision-step .decision-photo,.decision-step:nth-child(even) .decision-photo{grid-column:2;grid-row:2}
+ .decision-options{grid-template-columns:1fr}
+}

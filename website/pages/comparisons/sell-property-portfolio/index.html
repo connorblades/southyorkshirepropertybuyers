@@ -191,6 +191,36 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
 .seller-editorial .path-number,.seller-editorial .path-card {transition:none!important;transform:none!important;}
 }
 </style>
+
+<style id="seller-situation-depth">
+.seller-editorial .sp-steps{list-style:none;padding:0;margin:0;display:grid;gap:1.05rem;counter-reset:sellerstep}
+.seller-editorial .sp-steps li{counter-increment:sellerstep;display:grid;grid-template-columns:2.55rem minmax(0,1fr);column-gap:.85rem;align-items:start}
+.seller-editorial .sp-steps li::before{content:counter(sellerstep,decimal-leading-zero);display:grid;place-items:center;width:2.55rem;height:2.55rem;border-radius:50%;background:#e3efe5;color:#19452b;font-weight:750;transition:background .3s,color .3s,transform .3s}
+.seller-editorial .sp-steps li.sp-on::before{background:#205e3c;color:#fff;transform:scale(1.06)}
+.seller-editorial .sp-steps h3{margin:0 0 .35rem}.seller-editorial .sp-steps p{margin:0}
+.seller-editorial .sp-support{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,3vw,2.2rem);margin:clamp(1.8rem,4vw,3.2rem) 0}
+.seller-editorial .sp-support h2{font-size:clamp(1.42rem,2.8vw,2rem);line-height:1.19;margin:0 0 .45rem}
+.seller-editorial .sp-support figure{margin:0;min-width:0}
+.seller-editorial .sp-support img{display:block;width:100%;height:clamp(11rem,23vw,15rem);object-fit:cover;object-position:center 41%;border-radius:.9rem}
+.seller-editorial .sp-support figcaption{font-size:.83rem;margin-top:.4rem}
+.seller-editorial .sp-hero-caption{margin:.5rem 0 1.1rem;font-size:.79rem;color:var(--text-muted,#55635a)}
+@media(max-width:700px){.seller-editorial .sp-support{grid-template-columns:1fr}.seller-editorial .sp-support img{height:clamp(10rem,50vw,15rem)}}
+@media(prefers-reduced-motion:reduce){.seller-editorial .sp-steps li::before{transition:none!important;transform:none!important}}
+</style>
+<style id="quick-mobile-enquiry">
+.quick-mobile-enquiry {display:none;}
+@media(max-width:900px){
+nav:not([class]):has(.quick-mobile-enquiry) {padding:0 clamp(.52rem,2vw,.95rem);gap:clamp(.24rem,1.4vw,.65rem);}
+nav:has(.quick-mobile-enquiry) .nav-logo .logo-img {max-width:clamp(5.8rem,31vw,10.6rem);height:auto;max-height:3.7rem;}
+nav:has(.quick-mobile-enquiry) .nav-phone {margin-left:0;}
+.quick-mobile-enquiry {display:inline-flex;align-items:center;justify-content:center;margin-left:auto;min-height:40px;border-radius:99px;padding:.22rem .58rem;color:#fff;background:#205e3c;font-size:.8rem;font-weight:700;text-decoration:none;white-space:nowrap;}
+.quick-mobile-enquiry:focus-visible {outline:2px solid #77a986;outline-offset:3px;}
+}
+@media(max-width:355px){
+nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hamburger,nav:has(.quick-mobile-enquiry) .theme-toggle {width:34px;flex-basis:34px;}
+}
+</style>
+<style id="paid-guide-helper-position">@media(max-width:768px){body:has(main.seller-editorial) .sypb-helper{bottom:calc(.75rem + env(safe-area-inset-bottom,0px));}}</style>
 </head>
 <body class="sl-page">
 
@@ -260,6 +290,7 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
     <li class="nav-item"><a href="/about/">About</a></li>
     <li class="nav-item"><a href="/get-offer/" class="nav-cta">Request a callback</a></li>
   </ul>
+  <a class="quick-mobile-enquiry" href="/get-offer/" aria-label="Enquire about selling your property">Enquire</a>
   <a class="nav-phone" href="tel:+447445629113" data-track="phone-tap" aria-label="Call South Yorkshire Property Buyers now" title="Call us now"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
   <button class="hamburger" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
     <span></span><span></span><span></span>
@@ -329,23 +360,25 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
   </div>
  </div>
  <div class="page-body">
+  <p class="sp-hero-caption">Illustrative property photograph, not a seller case study.</p>
   <div class="quick-answer"><p>Make a list of the properties you actually want to sell. Compare a written price for the group with realistic individual net prices, and check whether one house could delay the others.</p></div>
-  <div class="editorial-contents" role="navigation" aria-label="In this guide"><a href="#understanding-title">What to check</a><a href="#common-questions">Common questions</a><a href="#seller-callback">Discuss your situation</a></div>
+  <div class="editorial-contents" role="navigation" aria-label="In this guide"><a href="#understanding-title">Compare the sale options</a><a href="#common-questions">Common questions</a><a href="#seller-callback">Discuss your situation</a></div>
   <section class="editorial-section" id="auction-options" aria-labelledby="understanding-title">
-   <h2 id="understanding-title" class="editorial-anchor">What can make a group sale work?</h2>
-   <div class="editorial-split"><div><h3>Price each house separately first</h3><p>Ask for a breakdown rather than just a total. It’s easier to spot where a group offer saves work and where an individual sale might be worth more.</p><h3>Find out which dates depend on each other</h3><p>Ask your lender and solicitor whether any loans or title issues link the properties. Decide whether you need all completions together.</p><h3>Decide what you want to keep</h3><p>Mark the ones you’re not sure about. You can compare an offer on some of the homes, not just all or nothing.</p></div>
-   <aside class="editorial-checks" aria-label="Things to check"><h3>Have this to hand</h3><ol><li>Address and tenure</li><li>Mortgages or title questions</li><li>Which properties have to be part of the sale</li></ol><p><a href="https://www.gov.uk/search-property-information-land-registry">HM Land Registry: search for property information</a></p></aside></div>
+   <h2 id="understanding-title" class="editorial-anchor">What changes if you sell as a group?</h2>
+   <div class="editorial-split"><ol class="sp-steps"><li><div><h3>One buyer, one agreed package</h3><p>Fewer negotiations can help, but ask for a price per property, material conditions and what happens if one house cannot complete. A single headline figure can mask a lower price on your strongest property.</p></div></li><li><div><h3>Sell individually</h3><p>You can choose the best route for each home, with potentially different buyers and dates. Allow for repeated access, fees and holding costs. Compare credible net figures rather than adding asking prices together.</p></div></li><li><div><h3>Sell in stages or keep some</h3><p>Mark which homes you want to keep. Ask your lender and solicitor whether loans, security or title issues link them, and which sales could proceed independently. Give buyers the same list when comparing offers.</p></div></li></ol>
+    <aside class="editorial-checks" aria-label="Make a one-line record per home"><h3>Make a one-line record per home</h3><ul><li>Address, tenure, occupancy and approximate condition.</li><li>Indicative price, secured lending and likely costs.</li><li>Earliest realistic completion date and anything it depends on.</li></ul><p><a href="https://www.gov.uk/search-property-information-land-registry">HM Land Registry: check property information</a></p></aside>
+   </div>
   </section>
 <span id="how" class="editorial-anchor"></span>
-  <div class="editorial-worked" id="auction-about"><p>One buyer can mean fewer negotiations. A separate sale may pay more on an individual home. Ask for the price per property and proposed dates so you can judge the trade-off.</p></div>
-  <section id="common-questions" class="sl-section sl-faq plr-faq"><h2>Questions you may have</h2><details><summary>Do I have to sell every property together?</summary><p>No. We can discuss part or all of a portfolio, subject to the properties and the proposed terms.</p></details><details><summary>What do I need to prepare for the call?</summary><p>Postcodes or a broad area, approximate condition, occupancy and your plans are enough to begin.</p></details><details><summary>What if some properties are currently let?</summary><p>Tell us which ones are occupied. Your solicitor can explain the tenancy position and your obligations before any sale.</p></details><details><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details><div class="sl-guides"><p><strong>More that may help</strong></p><ul><li><a href="/how-it-works/">How our purchase process works</a></li><li><a href="/sell-my-house-quickly/">Explore a direct sale</a></li><li><a href="/guides/sell-property-portfolio/">Read the portfolio-selling guide</a></li></ul></div></section>
-  <div class="related-links" aria-labelledby="auction-related-title">
-   <h3 id="auction-related-title">Further reading</h3>
-   <ul><li><a href="/how-it-works/">How a purchase works</a></li><li><a href="/blog/">More property guides</a></li></ul>
-  </div>
+  <section class="sp-support editorial-worked" id="auction-about" aria-labelledby="sp-support-title">
+   <div><h2 id="sp-support-title">Compare the same properties and costs</h2><p>For each option, start with the written price, then subtract the fees and costs you expect to pay before completion. Ask your accountant to deal with tax separately. If any homes are occupied, tell the solicitor and buyer early, but don’t assume you need to obtain vacant possession to start a discussion.</p></div>
+   <figure><img src="/images/real-properties/three-bedroom-semi-02.webp" alt="" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>Illustrative property photograph.</figcaption></figure>
+  </section>
+  <section id="common-questions" class="sl-section sl-faq plr-faq"><h2>Questions you may have</h2><details><summary>Do I have to sell every property together?</summary><p>No. We can discuss part or all of a portfolio, subject to the properties and the proposed terms.</p></details><details><summary>What do I need to prepare for the call?</summary><p>Postcodes or a broad area, approximate condition, occupancy and your plans are enough to begin.</p></details><details><summary>What if some properties are currently let?</summary><p>Tell us which ones are occupied. Your solicitor can explain the tenancy position and your obligations before any sale.</p></details><details><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details></section>
+  <p class="related-links"><a href="/how-it-works/">How the property review works</a></p>
   <section class="auction-band auction-callback" id="seller-callback" aria-labelledby="callback-title">
    <h2 id="callback-title">Would a direct offer help you decide?</h2>
-   <p>Tell us about the property and the date you’re working to. We’ll review the details first. If we can buy it, we’ll put the offer and proposed completion date in writing so you can compare it.</p>
+   <p>Tell us which properties you’d consider selling, their condition and your preferred timing. We’ll review each property before confirming whether we can put anything in writing.</p>
    <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required><button class="btn-primary" type="submit">Continue to callback form</button></form>
    <p class="sl-note">There’s no charge to enquire and no obligation to accept an offer.</p>
   </section>
@@ -423,5 +456,6 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
   <button class="sticky-cta-close" type="button" aria-label="Dismiss this bar">&#215;</button>
 </div>
 <script defer src="/js/seller-journey.js?v=20261110"></script>
+<script>(()=>{if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('sp-on');observer.unobserve(entry.target)}}),{threshold:.3});document.querySelectorAll('.sp-steps li').forEach(item=>observer.observe(item));})();</script>
 </body>
 </html>

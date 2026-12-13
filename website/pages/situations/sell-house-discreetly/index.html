@@ -72,7 +72,7 @@ html[data-theme="dark"] .simple-landing .sl-label,html[data-theme="dark"] .simpl
 .sl-deep{margin:0 0 40px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:20px 0}.sl-deep>summary{cursor:pointer;color:var(--heading);font-weight:700}.sl-deep-body{max-width:75ch;padding-top:24px;overflow-wrap:anywhere}.sl-deep-body h2{margin:36px 0 16px;font-size:1.6rem}.sl-deep-body h3{margin-top:24px}.sl-deep-body p,.sl-deep-body li{line-height:1.75}.sl-deep-body ul,.sl-deep-body ol{padding-left:24px}
 @media(max-width:760px){.simple-landing{padding-top:72px}.sl-wrap{width:calc(100% - 36px)}.sl-hero{grid-template-columns:1fr;gap:28px;padding:32px 0}.sl-photo img{height:320px;object-position:center 55%}.sl-benefits{grid-template-columns:1fr;gap:14px}.sl-section{padding:40px 0}.sl-intro{grid-template-columns:minmax(0,1fr)}.sl-intro>h2,.sl-intro>p:first-of-type,.sl-intro>.sl-context,.sl-intro>.sl-routes{grid-column:1;grid-row:auto}.sl-steps{grid-template-columns:1fr;gap:14px}.sl-step{padding:22px}.sl-last{flex-direction:column;align-items:flex-start;padding:26px}.sl-last .btn-primary{width:100%;text-align:center}.sl-form button{flex-basis:100%}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Will you put my home on the market?", "acceptedAnswer": {"@type": "Answer", "text": "A sale directly to us does not require a public estate-agent listing. We’ll tell you if we need to see the property and agree access with you."}}, {"@type": "Question", "name": "Will anyone else see my information?", "acceptedAnswer": {"@type": "Answer", "text": "The people involved in assessing and legally completing a sale, including solicitors, still need certain details. You don’t have to share your reasons for selling in the form."}}, {"@type": "Question", "name": "Can I ask about selling privately while listed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but check any existing agency terms before committing to a direct purchase."}}, {"@type": "Question", "name": "How will you assess my property?", "acceptedAnswer": {"@type": "Answer", "text": "We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept."}}, {"@type": "Question", "name": "Are there fees or any obligation?", "acceptedAnswer": {"@type": "Answer", "text": "There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead."}}, {"@type": "Question", "name": "Can the offer change?", "acceptedAnswer": {"@type": "Answer", "text": "We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Will you put my home on the market?", "acceptedAnswer": {"@type": "Answer", "text": "A sale directly to us does not require putting your home on a property portal or having a for-sale board. If we need to see it, we’ll discuss access with you first."}}, {"@type": "Question", "name": "Will anyone else see my information?", "acceptedAnswer": {"@type": "Answer", "text": "Some details must be shared with people assessing or legally completing a sale, including solicitors. You don’t need to tell us why you want to avoid a public listing, and a qualifying sale price can still appear in public records."}}, {"@type": "Question", "name": "Can I ask about selling privately while listed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Check the agent’s fee, notice and introduction clauses before agreeing to another sale. An agent or conveyancer can help clarify what you may owe."}}, {"@type": "Question", "name": "How will you assess my property?", "acceptedAnswer": {"@type": "Answer", "text": "We’ll look at the property, condition and any relevant legal details. If we can buy it, we’ll explain the offer and its conditions in writing. There is no obligation to accept."}}, {"@type": "Question", "name": "Are there fees or any obligation?", "acceptedAnswer": {"@type": "Answer", "text": "There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead."}}, {"@type": "Question", "name": "Can the offer change?", "acceptedAnswer": {"@type": "Answer", "text": "We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them."}}]}</script>
 
 <style id="seller-context-styles">
 .simple-landing .sl-understanding{padding:42px 0;border-top:1px solid var(--border)}
@@ -189,6 +189,45 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
 .seller-editorial .path-number,.seller-editorial .path-card {transition:none!important;transform:none!important;}
 }
 </style>
+
+<style id="condition-route-depth">
+.seller-editorial .condition-case { margin-top:clamp(1.55rem,4vw,3.3rem); border-radius:18px; padding:clamp(1rem,3vw,1.65rem); border:1px solid var(--border);background:var(--surface-alt,#edf2ec); scroll-margin-top:6rem; }
+.seller-editorial .condition-case h2 {font-size:clamp(1.2rem,2.6vw,1.65rem);letter-spacing:-.018em;line-height:1.22;margin:0 0 .45rem;}
+.seller-editorial .condition-case p {margin:0;}
+.seller-editorial .condition-flow {display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(1rem,5vw,3.25rem);align-items:center;}
+.seller-editorial .condition-steps {margin:0;padding:0;list-style:none;position:relative;display:grid;gap:1.14rem;}
+.seller-editorial .condition-steps::before {content:"";position:absolute;left:1.05rem;top:1.2rem;bottom:1.9rem;width:1px;background:var(--border,#c6d3c8);}
+.seller-editorial .condition-steps li {display:grid;grid-template-columns:2.1rem minmax(0,1fr);gap:clamp(.7rem,2vw,1rem);align-items:start;}
+.seller-editorial .condition-steps h3 {margin:0 0 .3rem;font-size:1.12rem;line-height:1.3;}
+.seller-editorial .condition-steps p {margin:0;}
+.seller-editorial .condition-dot {position:relative;display:grid;place-items:center;width:2.1rem;height:2.1rem;border:1px solid #43765a;border-radius:50%;background:#e1efe4;color:#173c28;font-weight:700;line-height:1;transition:background .24s ease,color .24s ease,transform .24s ease;}
+.seller-editorial .condition-steps li.is-near .condition-dot {color:#fff;background:#20603b;transform:scale(1.08);}
+.seller-editorial .condition-photo {min-width:0;margin:0;overflow:hidden;}
+.seller-editorial .condition-photo img {display:block;width:100%;height:clamp(13rem,30vw,20rem);object-fit:cover;object-position:center 45%;border-radius:18px;}
+.seller-editorial .condition-photo figcaption {margin-top:.46rem;color:var(--body-text);font-size:.82rem;line-height:1.5;}
+.seller-editorial .condition-faq .sl-guides,.seller-editorial .condition-links {margin:0;}
+.seller-editorial .condition-links {margin-top:clamp(1.5rem,4vw,2.6rem);}
+.seller-editorial .condition-links ul {display:flex;gap:.45rem 1.3rem;flex-wrap:wrap;}
+@media(max-width:680px){
+ .seller-editorial .condition-flow {grid-template-columns:1fr;gap:1.1rem;}
+ .seller-editorial .condition-photo img {height:clamp(10rem,56vw,15rem);}
+}
+@media(prefers-reduced-motion:reduce){.seller-editorial .condition-dot{transition:none!important;transform:none!important;}}
+</style>
+<style id="quick-mobile-enquiry">
+.quick-mobile-enquiry {display:none;}
+@media(max-width:900px){
+nav:not([class]):has(.quick-mobile-enquiry) {padding:0 clamp(.52rem,2vw,.95rem);gap:clamp(.24rem,1.4vw,.65rem);}
+nav:has(.quick-mobile-enquiry) .nav-logo .logo-img {max-width:clamp(5.8rem,31vw,10.6rem);height:auto;max-height:3.7rem;}
+nav:has(.quick-mobile-enquiry) .nav-phone {margin-left:0;}
+.quick-mobile-enquiry {display:inline-flex;align-items:center;justify-content:center;margin-left:auto;min-height:40px;border-radius:99px;padding:.22rem .58rem;color:#fff;background:#205e3c;font-size:.8rem;font-weight:700;text-decoration:none;white-space:nowrap;}
+.quick-mobile-enquiry:focus-visible {outline:2px solid #77a986;outline-offset:3px;}
+}
+@media(max-width:355px){
+nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hamburger,nav:has(.quick-mobile-enquiry) .theme-toggle {width:34px;flex-basis:34px;}
+}
+</style>
+<style id="paid-guide-helper-position">@media(max-width:768px){body:has(main.seller-editorial) .sypb-helper{bottom:calc(.75rem + env(safe-area-inset-bottom,0px));}}</style>
 </head>
 <body class="sl-page">
 
@@ -258,6 +297,7 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
     <li class="nav-item"><a href="/about/">About</a></li>
     <li class="nav-item"><a href="/get-offer/" class="nav-cta">Request a callback</a></li>
   </ul>
+  <a class="quick-mobile-enquiry" href="/get-offer/" aria-label="Enquire about selling your property">Enquire</a>
   <a class="nav-phone" href="tel:+447445629113" data-track="phone-tap" aria-label="Call South Yorkshire Property Buyers now" title="Call us now"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
   <button class="hamburger" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
     <span></span><span></span><span></span>
@@ -323,27 +363,43 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
   <div class="blog-hero-content">
    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Property guides</a></div>
    <h1 id="landing-title">Can I sell my house without putting it on the market?</h1>
-   <p class="hero-intro">What an off-market sale changes, and what it doesn’t.</p>
+   <p class="hero-intro">You can sell without a board, portal photos or an open day. Work out who needs to see the property details, whether you owe any agency fees, and how you’ll tell if the price is fair.</p>
   </div>
  </div>
  <div class="page-body">
-  <div class="quick-answer"><p>You can speak to a buyer without advertising the house publicly. Check if you’re already tied to an agent, then compare the written offer with what you might achieve on the open market.</p></div>
-  <div class="editorial-contents" role="navigation" aria-label="In this guide"><a href="#understanding-title">What to check</a><a href="#common-questions">Common questions</a><a href="#seller-callback">Discuss your situation</a></div>
+  <div class="quick-answer"><p>A sale can be arranged privately without an open-market listing. That limits who sees your home during marketing, not what a buyer and solicitors need to know. Check any agent agreement you’ve already signed and set a price benchmark before you agree anything.</p></div>
+  <div class="editorial-contents" role="navigation" aria-label="In this guide">
+   <a href="#understanding-title">What to check</a><a href="#seller-options-title">Compare your options</a><a href="#common-questions">Questions</a><a href="#seller-callback">Request a callback</a>
+  </div>
   <section class="editorial-section" id="auction-options" aria-labelledby="understanding-title">
-   <h2 id="understanding-title" class="editorial-anchor">What do you want to keep private?</h2>
-   <div class="editorial-split"><div><h3>Skip the public listing, not the legal checks</h3><p>You may not want a board, portal photos or repeated viewings. The buyer and solicitor will still need information about the home, ownership and known issues.</p><h3>Check the agreement you already signed</h3><p>If an agent has sole selling rights, fees can depend on the wording even if you find your own buyer. Check the end date and notice requirements.</p><h3>Give yourself a benchmark</h3><p>Without open competition it’s harder to know what you could get. Look at comparable completed sales or seek an independent valuation, then decide what privacy is worth to you.</p></div>
-   <aside class="editorial-checks" aria-label="Things to check"><h3>Have this to hand</h3><ol><li>Ask who will receive the details</li><li>Check whether the home will be advertised</li><li>Find out who would actually buy it</li></ol><p><a href="https://www.gov.uk/selling-a-home/estate-agents">GOV.UK: estate agent agreements</a></p></aside></div>
+   <h2 id="understanding-title" class="editorial-anchor">Decide what you want to keep private</h2>
+   <div class="editorial-split">
+    <div><h3>The listing, the viewings or both?</h3><p>You may be happy with one arranged visit but not photos online. Say what you’re comfortable with early. Ask who will see the details, whether they’ll be shared with other buyers, and how any visit would be arranged.</p><h3>An existing agency agreement</h3><p>Read the notice period, fee wording and any terms covering buyers the agent previously introduced. An agreement granting sole selling rights can mean a fee even when you find the buyer yourself. Ask the agent to confirm the position in writing and get legal advice if it’s unclear.</p><h3>The right price benchmark</h3><p>Look at <a href="https://www.gov.uk/search-house-prices">completed sales recorded by HM Land Registry</a>, not just asking prices, and adjust your expectations for real differences in condition or size. An independent valuation may help if there aren’t many close comparisons.</p></div>
+    <aside class="editorial-checks" aria-labelledby="condition-checklist-title"><h3 id="condition-checklist-title">Three questions to ask a buyer</h3><ul><li>Are you buying it yourselves or passing it to someone else?</li><li>Who will see the details and photos?</li><li>What does the written price depend on?</li></ul><p><a href="https://www.gov.uk/selling-a-home/estate-agents">GOV.UK: getting an estate agent</a></p></aside>
+   </div>
   </section>
-<span id="how" class="editorial-anchor"></span>
-  <div class="editorial-worked" id="auction-about"><p>We’re a small independent buyer. Ask us what information we need for assessment and what your solicitor would share if you decided to proceed.</p></div>
-  <section id="common-questions" class="sl-section sl-faq plr-faq"><h2>Questions you may have</h2><details><summary>Will you put my home on the market?</summary><p>A sale directly to us does not require a public estate-agent listing. We’ll tell you if we need to see the property and agree access with you.</p></details><details><summary>Will anyone else see my information?</summary><p>The people involved in assessing and legally completing a sale, including solicitors, still need certain details. You don’t have to share your reasons for selling in the form.</p></details><details><summary>Can I ask about selling privately while listed?</summary><p>Yes, but check any existing agency terms before committing to a direct purchase.</p></details><details><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details><div class="sl-guides"><p><strong>More that may help</strong></p><ul><li><a href="/how-it-works/">How a direct purchase works</a></li><li><a href="/cash-buyer-vs-estate-agent/">Compare your selling options</a></li></ul></div></section>
-  <div class="related-links" aria-labelledby="auction-related-title">
+  <span id="how" class="editorial-anchor"></span>
+  <section class="editorial-section" aria-labelledby="condition-steps-title">
+   <h2 id="condition-steps-title" class="editorial-anchor">What an off-market sale looks like</h2>
+   <div class="condition-flow"><ol class="condition-steps" role="list"><li><span class="condition-dot" aria-hidden="true">1</span><div><h3>Set the limits upfront</h3><p>Say whether you’re comfortable with sharing photos privately or having one visit. If you’re already listed, check the contract before agreeing to a sale.</p></div></li><li><span class="condition-dot" aria-hidden="true">2</span><div><h3>Get the offer in writing</h3><p>Confirm who would buy, how they intend to fund it, any costs you’d cover and what still needs checking. Compare what you would actually keep with your other choices.</p></div></li><li><span class="condition-dot" aria-hidden="true">3</span><div><h3>Use the normal legal process</h3><p>Your solicitor or conveyancer will still need to confirm ownership and handle the sale. A private route doesn’t skip those checks or prevent a qualifying sale price appearing in public records.</p></div></li></ol>
+    <figure class="condition-photo"><img src="/images/real-properties/three-bedroom-semi-02.webp" alt="" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>A property from our photo library. You can agree separately how your own photos and viewing arrangements are handled.</figcaption></figure>
+   </div>
+  </section>
+  <section class="editorial-section" aria-labelledby="seller-options-title">
+   <h2 id="seller-options-title" class="editorial-anchor">Three ways to handle marketing</h2>
+   <dl class="editorial-options"><div><dt>Speak to one buyer directly</dt><dd>No public listing is needed for a direct sale. It gives you tighter control over visits and photos, but no open competition to test the price.</dd></div><div><dt>Ask an agent to market it privately</dt><dd>If the agent offers this, ask which buyers will be told, how they are vetted and what you’ll owe even if they don’t find the buyer. It can be a middle ground.</dd></div><div><dt>List on the open market</dt><dd>A fit if you want the widest pool of buyers and are comfortable with public advertising and more viewings. Compare the expected price after fees, not only the headline figure.</dd></div></dl>
+  </section>
+  <aside class="condition-case" id="auction-about" aria-labelledby="condition-case-title">
+   <h2 id="condition-case-title">Private isn’t the same as secret</h2><p>You don’t need to explain to us why you prefer not to advertise. If you proceed, both sides will still need accurate information about the property and the usual conveyancing checks. See <a href="https://www.gov.uk/selling-a-home/transferring-ownership-conveyancing">GOV.UK’s guide to transferring ownership</a>.</p>
+  </aside>
+  <section id="common-questions" class="sl-section sl-faq plr-faq condition-faq"><h2>Questions you may have</h2><details><summary>Will you put my home on the market?</summary><p>A sale directly to us does not require putting your home on a property portal or having a for-sale board. If we need to see it, we’ll discuss access with you first.</p></details><details><summary>Will anyone else see my information?</summary><p>Some details must be shared with people assessing or legally completing a sale, including solicitors. You don’t need to tell us why you want to avoid a public listing, and a qualifying sale price can still appear in public records.</p></details><details><summary>Can I ask about selling privately while listed?</summary><p>Yes. Check the agent’s fee, notice and introduction clauses before agreeing to another sale. An agent or conveyancer can help clarify what you may owe.</p></details><details><summary>How will you assess my property?</summary><p>We’ll look at the property, condition and any relevant legal details. If we can buy it, we’ll explain the offer and its conditions in writing. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details></section>
+  <div class="related-links condition-links" aria-labelledby="auction-related-title">
    <h3 id="auction-related-title">Further reading</h3>
-   <ul><li><a href="/cash-buyer-vs-estate-agent/">Compare a direct buyer and an agent</a></li><li><a href="/blog/">More property guides</a></li></ul>
+   <ul><li><a href="/cash-buyer-vs-estate-agent/">Compare a direct buyer and an agent</a></li><li><a href="/how-it-works/">See how a direct enquiry works</a></li></ul>
   </div>
   <section class="auction-band auction-callback" id="seller-callback" aria-labelledby="callback-title">
-   <h2 id="callback-title">Would a direct offer help you decide?</h2>
-   <p>Tell us about the property and the date you’re working to. We’ll review the details first. If we can buy it, we’ll put the offer and proposed completion date in writing so you can compare it.</p>
+   <h2 id="callback-title">Discuss selling without a public listing</h2>
+   <p>Start with the property postcode. Tell us what you’d prefer to keep private when we speak. We’ll assess the house first; if we can buy it, you can compare the written offer and proposed dates before deciding.</p>
    <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required><button class="btn-primary" type="submit">Continue to callback form</button></form>
    <p class="sl-note">There’s no charge to enquire and no obligation to accept an offer.</p>
   </section>
@@ -413,7 +469,7 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
 <script defer src="/js/animations.js?v=45"></script>
 
 
-<div id="sypb-sticky-cta" role="region" aria-label="Get a cash offer">
+<div id="sypb-sticky-cta" role="region" aria-label="Request a callback">
   <a class="sticky-cta-primary" href="/get-offer/">
     <span class="sticky-cta-icon"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
     Request a callback
@@ -421,5 +477,15 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
   <button class="sticky-cta-close" type="button" aria-label="Dismiss this bar">&#215;</button>
 </div>
 <script defer src="/js/seller-journey.js?v=20261110"></script>
+
+<script id="condition-route-motion">
+(()=>{
+ if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+ const steps=document.querySelectorAll(".condition-steps li");
+ const observer=new IntersectionObserver(entries=>entries.forEach(e=>e.target.classList.toggle("is-near",e.isIntersecting)),{rootMargin:"-15% 0px -30% 0px",threshold:.32});
+ steps.forEach(step=>observer.observe(step));
+})();
+</script>
+
 </body>
 </html>

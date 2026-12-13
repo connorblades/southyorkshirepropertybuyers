@@ -188,6 +188,29 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
 .seller-editorial .path-number,.seller-editorial .path-card {transition:none!important;transform:none!important;}
 }
 </style>
+<style id="quick-mobile-enquiry">
+.quick-mobile-enquiry {display:none;}
+@media(max-width:900px){
+nav:not([class]):has(.quick-mobile-enquiry) {padding:0 clamp(.52rem,2vw,.95rem);gap:clamp(.24rem,1.4vw,.65rem);}
+nav:has(.quick-mobile-enquiry) .nav-logo .logo-img {max-width:clamp(5.8rem,31vw,10.6rem);height:auto;max-height:3.7rem;}
+nav:has(.quick-mobile-enquiry) .nav-phone {margin-left:0;}
+.quick-mobile-enquiry {display:inline-flex;align-items:center;justify-content:center;margin-left:auto;min-height:40px;border-radius:99px;padding:.22rem .58rem;color:#fff;background:#205e3c;font-size:.8rem;font-weight:700;text-decoration:none;white-space:nowrap;}
+.quick-mobile-enquiry:focus-visible {outline:2px solid #77a986;outline-offset:3px;}
+}
+@media(max-width:355px){
+nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hamburger,nav:has(.quick-mobile-enquiry) .theme-toggle {width:34px;flex-basis:34px;}
+}
+</style>
+<style id="town-practical-example">
+.seller-editorial .town-example{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:center;gap:clamp(1rem,4vw,3.4rem);margin:clamp(2rem,5vw,4rem) 0}
+.seller-editorial .town-example figure{margin:0}
+.seller-editorial .town-example img{display:block;width:100%;aspect-ratio:16/10;height:auto;object-fit:cover;border-radius:12px}
+.seller-editorial .town-example figcaption{padding-top:.45rem;font-size:.82rem;opacity:.82}
+@media(max-width:700px){.seller-editorial .town-example{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.seller-editorial .town-example.town-in-view img{animation:town-photo-in 550ms ease-out both}}
+@keyframes town-photo-in{from{transform:translateY(8px)}to{transform:translateY(0)}}
+</style>
+<style id="paid-guide-helper-position">@media(max-width:768px){body:has(main.seller-editorial) .sypb-helper{bottom:calc(.75rem + env(safe-area-inset-bottom,0px));}}</style>
 </head>
 <body class="sl-page">
 
@@ -257,6 +280,7 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
     <li class="nav-item"><a href="/about/">About</a></li>
     <li class="nav-item"><a href="/get-offer/" class="nav-cta">Request a callback</a></li>
   </ul>
+  <a class="quick-mobile-enquiry" href="/get-offer/" aria-label="Enquire about selling your property">Enquire</a>
   <a class="nav-phone" href="tel:+447445629113" data-track="phone-tap" aria-label="Call South Yorkshire Property Buyers now" title="Call us now"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
   <button class="hamburger" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
     <span></span><span></span><span></span>
@@ -319,28 +343,28 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
   <div class="blog-hero-overlay"></div>
   <div class="blog-hero-content">
    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Property guides</a></div>
-   <h1 id="landing-title">What could slow down my house sale in Chesterfield?</h1>
-   <p class="hero-intro">Check the paperwork that could hold things up before choosing a buyer.</p>
+   <h1 id="landing-title">What could hold up my Chesterfield house sale?</h1>
+   <p class="hero-intro">If an alteration, a survey or missing paperwork caused a delay before, find out which record the buyer actually needs.</p>
   </div>
  </div>
  <div class="page-body">
-  <div class="quick-answer"><p>Start with the deadline and the paperwork. If the house has had an extension, a change of use or work in a conservation area, find anything you already have and show your solicitor.</p></div>
+  <div class="quick-answer"><p>Before agreeing a date, show your conveyancer anything you have about past work and any questions raised by a previous buyer. Get clear on whether it’s a missing document or an issue that still needs checking.</p></div>
   <div class="editorial-contents" role="navigation" aria-label="In this guide"><a href="#understanding-title">What to check</a><a href="#common-questions">Common questions</a><a href="#seller-callback">Discuss your situation</a></div>
   <section class="editorial-section" id="auction-options" aria-labelledby="understanding-title">
-   <h2 id="understanding-title" class="editorial-anchor">Which checks are worth doing early?</h2>
-   <div class="editorial-split"><div><h3>Gather documents for work already done</h3><p>Look for building control paperwork, planning decisions and guarantees. If you don’t know what applies, tell your solicitor what changed.</p><h3>Know who holds the search information</h3><p>Chesterfield Borough Council says its local land charges register moved to HM Land Registry. Ask your conveyancer which other enquiries they still need for your address.</p><h3>Tell the buyer the date that matters</h3><p>Ask whether their target is for an offer, exchange or completion. Give each buyer the same property details so you can compare their dates fairly.</p></div>
-   <aside class="editorial-checks" aria-label="Things to check"><h3>Have this to hand</h3><ol><li>Planning and building control records</li><li>Questions from a previous buyer or solicitor</li><li>The date you need to complete and why</li></ol><p><a href="https://www.chesterfield.gov.uk/planning-and-building-control/local-land-charges-and-searches/">Chesterfield Borough Council: land charges and searches</a></p></aside></div>
+   <h2 id="understanding-title" class="editorial-anchor">Know which record you’re looking for</h2>
+   <div class="editorial-split"><div><p>A planning decision, a building control completion certificate and a land charges search answer different questions. Chesterfield Borough Council says its local land charges register moved to HM Land Registry; ask your conveyancer what else they need for your property.</p></div>
+   <aside class="editorial-checks" aria-label="Things to check"><h3>Have these ready</h3><ol><li>Approximate date and description of the work</li><li>Any planning, building control or survey records</li><li>The last buyer’s exact question, if you have it</li></ol><p><a href="https://www.chesterfield.gov.uk/planning-and-building-control/conservation-and-heritage/conservation-areas/">Chesterfield Borough Council: conservation area maps</a></p></aside></div>
   </section>
 <span id="how" class="editorial-anchor"></span>
-  <div class="editorial-worked" id="auction-about"><p>Ask for the conditions in writing before moving plans around a proposed date. A buyer can’t make a title or planning issue disappear.</p></div>
-  <section id="common-questions" class="sl-section sl-faq plr-faq"><h2>Questions you may have</h2><details><summary>Do you buy in my part of Chesterfield?</summary><p>Send the postcode and condition of the house. We’ll confirm whether we can consider it.</p></details><details><summary>A survey or mining concern held up a sale. Can I still enquire?</summary><p>Yes. Explain what was found and what paperwork you have. Normal legal work still applies.</p></details><details><summary>Is a callback a commitment?</summary><p>No. You can compare a written offer, its conditions and timings with other options before deciding.</p></details><details><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details><div class="sl-guides"><p><strong>More that may help</strong></p><ul><li><a href="/how-it-works/">See how a direct sale works</a></li><li><a href="/cash-buyer-vs-estate-agent/">Compare a cash buyer with an estate agent</a></li></ul></div></section>
+  <section class="town-example" id="auction-about" aria-labelledby="town-context"><div><h2 id="town-context">What this looks like in Chesterfield</h2><p>For a house near Chatsworth Road in Brampton or in Staveley, Chesterfield Borough Council publishes maps of its conservation areas. Check the exact address rather than assuming a whole neighbourhood is covered. If past work was queried, note what was done and roughly when.</p></div><figure><img src="/images/real-properties/three-bedroom-semi-01.webp" alt="" width="640" height="400" loading="lazy" decoding="async"><figcaption>Illustrative home, not a Chesterfield listing.</figcaption></figure></section>
+  <section id="common-questions" class="sl-section sl-faq plr-faq"><h2>Questions you may have</h2><details><summary>Can a buyer promise to finish by my date if paperwork is missing?</summary><p>Ask which checks still need doing before treating a date as firm. A direct buyer still needs the title and other legal work checked, and a proposed date can move.</p></details><details><summary>A survey or mining concern held up a sale. Can I still enquire?</summary><p>Yes. Explain what was found and what paperwork you have. Normal legal work still applies.</p></details><details><summary>Is a callback a commitment?</summary><p>No. You can compare a written offer, its conditions and timings with other options before deciding.</p></details><details><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details><div class="sl-guides"><p><strong>More that may help</strong></p><ul><li><a href="/how-it-works/">See how a direct sale works</a></li><li><a href="/cash-buyer-vs-estate-agent/">Compare a cash buyer with an estate agent</a></li></ul></div></section>
   <div class="related-links" aria-labelledby="auction-related-title">
    <h3 id="auction-related-title">Further reading</h3>
    <ul><li><a href="/sell-my-house-quickly/">How to compare selling timescales</a></li><li><a href="/blog/">More property guides</a></li></ul>
   </div>
   <section class="auction-band auction-callback" id="seller-callback" aria-labelledby="callback-title">
    <h2 id="callback-title">Would a direct offer help you decide?</h2>
-   <p>Tell us about the property and the date you’re working to. We’ll review the details first. If we can buy it, we’ll put the offer and proposed completion date in writing so you can compare it.</p>
+   <p>Give us the postcode, your deadline and any question a buyer or solicitor has raised. We’ll review the details before saying whether we can make an offer and what timing we could propose.</p>
    <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required><button class="btn-primary" type="submit">Continue to callback form</button></form>
    <p class="sl-note">There’s no charge to enquire and no obligation to accept an offer.</p>
   </section>
@@ -420,5 +444,6 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
   <button class="sticky-cta-close" type="button" aria-label="Dismiss this bar">&#215;</button>
 </div>
 <script defer src="/js/seller-journey.js?v=20261110"></script>
+<script>(()=>{if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;const n=document.querySelector(".town-example");if(!n)return;const io=new IntersectionObserver(entries=>{for(const x of entries)if(x.isIntersecting){n.classList.add("town-in-view");io.disconnect();}},{threshold:.25});io.observe(n);})();</script>
 </body>
 </html>

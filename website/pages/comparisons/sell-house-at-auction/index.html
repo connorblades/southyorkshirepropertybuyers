@@ -202,6 +202,22 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
 .seller-editorial .path-number,.seller-editorial .path-card {transition:none!important;transform:none!important;}
 }
 </style>
+<style id="callback-postcode-label">.seller-editorial .auction-callback .sl-form label{flex:0 0 100%;margin:0;color:inherit;font-weight:650;}</style>
+<link rel="stylesheet" href="/css/seller-decision-path.css?v=20261213a">
+<style id="quick-mobile-enquiry">
+.quick-mobile-enquiry {display:none;}
+@media(max-width:900px){
+nav:not([class]):has(.quick-mobile-enquiry) {padding:0 clamp(.52rem,2vw,.95rem);gap:clamp(.24rem,1.4vw,.65rem);}
+nav:has(.quick-mobile-enquiry) .nav-logo .logo-img {max-width:clamp(5.8rem,31vw,10.6rem);height:auto;max-height:3.7rem;}
+nav:has(.quick-mobile-enquiry) .nav-phone {margin-left:0;}
+.quick-mobile-enquiry {display:inline-flex;align-items:center;justify-content:center;margin-left:auto;min-height:40px;border-radius:99px;padding:.22rem .58rem;color:#fff;background:#205e3c;font-size:.8rem;font-weight:700;text-decoration:none;white-space:nowrap;}
+.quick-mobile-enquiry:focus-visible {outline:2px solid #77a986;outline-offset:3px;}
+}
+@media(max-width:355px){
+nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hamburger,nav:has(.quick-mobile-enquiry) .theme-toggle {width:34px;flex-basis:34px;}
+}
+</style>
+<style id="paid-guide-helper-position">@media(max-width:768px){body:has(main.seller-editorial) .sypb-helper{bottom:calc(.75rem + env(safe-area-inset-bottom,0px));}}</style>
 </head>
 <body class="sl-page">
 
@@ -271,6 +287,7 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
     <li class="nav-item"><a href="/about/">About</a></li>
     <li class="nav-item"><a href="/get-offer/" class="nav-cta">Request a callback</a></li>
   </ul>
+  <a class="quick-mobile-enquiry" href="/get-offer/" aria-label="Enquire about selling your property">Enquire</a>
   <a class="nav-phone" href="tel:+447445629113" data-track="phone-tap" aria-label="Call South Yorkshire Property Buyers now" title="Call us now"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
   <button class="hamburger" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
     <span></span><span></span><span></span>
@@ -341,12 +358,30 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
  </div>
  <div class="page-body">
   <div class="quick-answer"><p>Auction can work if there are buyers for the house as it stands and you’re happy with the reserve. Before you sign, get the fees, unsold charges and contract terms in writing. Compare them with an estate agent or a direct offer.</p></div>
-  <div class="editorial-contents" role="navigation" aria-label="In this guide"><a href="#understanding-title">What to check</a><a href="#auction-faq">Common questions</a><a href="#auction-callback">Discuss your situation</a></div>
+  <div class="editorial-contents" role="navigation" aria-label="In this guide"><a href="#seller-next-steps">Four next steps</a><a href="#auction-faq">Common questions</a><a href="#auction-callback">Discuss your situation</a></div>
+<section class="decision-path" id="seller-next-steps" aria-labelledby="seller-next-steps-title" data-sypb-decision-path>
+ <h2 id="seller-next-steps-title">Four checks before you sign with an auctioneer</h2>
+ <ol role="list">
+  <li class="decision-step"><span aria-hidden="true" class="decision-number">1</span><div class="decision-card"><h3><span class="decision-sr">Step 1: </span>Agree what you’d accept</h3><p>Ask what recent local sales support the reserve. If bidding only reaches that number, would you still be happy with what’s left after seller charges?</p></div></li>
+  <li class="decision-step"><span aria-hidden="true" class="decision-number">2</span><div class="decision-card"><h3><span class="decision-sr">Step 2: </span>Find out what you’d pay if it doesn’t sell</h3><p>Ask for the total fee including VAT, the legal pack, any marketing costs and what you’d owe if nobody buys or you withdraw. Keep the seller’s costs separate from fees paid by the buyer.</p></div><figure class="decision-photo"><img src="/images/real-properties/three-bedroom-semi-01.webp" alt="Brick semi-detached home with a front garden" loading="lazy" decoding="async" width="1200" height="1600"></figure></li>
+  <li class="decision-step"><span aria-hidden="true" class="decision-number">3</span><div class="decision-card"><h3><span class="decision-sr">Step 3: </span>Check when both sides are committed</h3><p>Ask what a winning bid does under your actual terms. It may create a binding sale immediately or start a reservation period before exchange. Ask your solicitor what the deadline means for your move.</p></div></li>
+  <li class="decision-step"><span aria-hidden="true" class="decision-number">4</span><div class="decision-card"><h3><span class="decision-sr">Step 4: </span>Compare the result with another route</h3><p>Ask an estate agent what they’d reasonably expect it to sell for and how long that might take. If you have a direct offer, compare its written price, conditions and proposed date on the same basis.</p></div></li>
+ </ol>
+</section>
   <span id="auction-about-title" class="editorial-anchor"></span><span id="auction-listed" class="editorial-anchor"></span><span id="auction-listed-title" class="editorial-anchor"></span><span id="auction-options-title" class="editorial-anchor"></span><section class="editorial-section" id="auction-options" aria-labelledby="understanding-title">
    <h2 id="understanding-title" class="editorial-anchor">Start with the terms, not the auction date</h2>
    <div class="editorial-split"><div><h3>Guide price and reserve aren’t the same</h3><p>The guide helps bidders decide whether to look. The reserve is the floor you agree with the auctioneer. Ask what you would take home if bidding only reaches the reserve.</p><h3>When are you committed?</h3><p>Ask whether a successful bid creates a sale contract or starts a reservation period before exchange. An online countdown tells you how bidding works, not which contract you’ll use.</p><h3>Allow for the time before bidding</h3><p>Find out who prepares the legal pack, how long the house will be advertised and what could happen if no acceptable bid comes in.</p></div>
    <aside class="editorial-checks" aria-label="Things to check"><h3>Have this to hand</h3><ol><li>What will I pay if it sells at the reserve?</li><li>What will I still owe if it doesn’t sell?</li><li>When can I change route?</li></ol><p><a href="https://www.propertymark.co.uk/professional-standards/consumer-guides/buying-selling-houses/buying-property-at-auction.html">Propertymark: how property auctions work</a></p></aside></div>
   </section>
+<section class="editorial-section decision-extra" aria-labelledby="auction-route-title">
+ <h2 id="auction-route-title">What each route asks you to take on</h2>
+ <dl class="decision-options">
+  <div><dt>Traditional auction</dt><dd>Useful when you have time to prepare the legal pack and can set a reserve you’re comfortable accepting. A successful bid normally binds both parties under the auction terms; ask your solicitor to check them first.</dd></div>
+  <div><dt>Modern method of auction</dt><dd>The reservation stage usually comes before exchange. Ask who pays the reservation fee and what happens if the buyer does not proceed by the stated deadline.</dd></div>
+  <div><dt>Direct cash offer</dt><dd>A real price and set of terms to put beside the auction figures. It may be lower than you could achieve from competitive bidding, so compare what you would keep and the uncertainty you’re prepared to take.</dd></div>
+ </dl>
+ <p class="decision-note">If your property is already listed or a buyer withdrew, <a href="/house-not-sold-at-auction/">start with the steps after an unsuccessful auction</a>.</p>
+</section>
   <div class="editorial-worked" id="auction-about"><p>Separate the fees you pay from any buyer fee. A buyer fee can affect what people bid, but it isn’t automatically a deduction from what you receive.</p></div>
   <section class="faq-section auction-faq" id="auction-faq" aria-labelledby="auction-faq-title">
   <div class="section-inner">
@@ -383,7 +418,7 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
   <section class="auction-band auction-callback" id="auction-callback" aria-labelledby="auction-callback-title">
    <h2 id="auction-callback-title">Would a direct offer help you decide?</h2>
    <p>Tell us about the property and the date you’re working to. We’ll review the details first. If we can buy it, we’ll put the offer and proposed completion date in writing so you can compare it.</p>
-   <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required><button class="btn-primary" type="submit">Continue to request a callback</button></form>
+   <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required><button class="btn-primary" type="submit">Continue to request a callback</button></form>
    <p class="sl-note">There’s no charge to enquire and no obligation to accept an offer.</p>
   </section>
  </div>
@@ -455,10 +490,11 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
 <div id="sypb-sticky-cta" role="region" aria-label="Request a callback">
   <a class="sticky-cta-primary" href="/get-offer/">
     <span class="sticky-cta-icon"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
-    Get a Cash Offer
+    Request a callback
   </a>
   <button class="sticky-cta-close" type="button" aria-label="Dismiss this bar">&#215;</button>
 </div>
 <script defer src="/js/seller-journey.js?v=20261110"></script>
+<script defer src="/js/seller-decision-path.js?v=20261213a"></script>
 </body>
 </html>

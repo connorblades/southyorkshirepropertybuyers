@@ -73,7 +73,7 @@ html[data-theme="dark"] .simple-landing .sl-label,html[data-theme="dark"] .simpl
 .sl-deep{margin:0 0 40px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:20px 0}.sl-deep>summary{cursor:pointer;color:var(--heading);font-weight:700}.sl-deep-body{max-width:75ch;padding-top:24px;overflow-wrap:anywhere}.sl-deep-body h2{margin:36px 0 16px;font-size:1.6rem}.sl-deep-body h3{margin-top:24px}.sl-deep-body p,.sl-deep-body li{line-height:1.75}.sl-deep-body ul,.sl-deep-body ol{padding-left:24px}
 @media(max-width:760px){.simple-landing{padding-top:72px}.sl-wrap{width:calc(100% - 36px)}.sl-hero{grid-template-columns:1fr;gap:28px;padding:32px 0}.sl-photo img{height:320px;object-position:center 55%}.sl-benefits{grid-template-columns:1fr;gap:14px}.sl-section{padding:40px 0}.sl-intro{grid-template-columns:minmax(0,1fr)}.sl-intro>h2,.sl-intro>p:first-of-type,.sl-intro>.sl-context,.sl-intro>.sl-routes{grid-column:1;grid-row:auto}.sl-steps{grid-template-columns:1fr;gap:14px}.sl-step{padding:22px}.sl-last{flex-direction:column;align-items:flex-start;padding:26px}.sl-last .btn-primary{width:100%;text-align:center}.sl-form button{flex-basis:100%}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "I have cracks, but no diagnosis. What should I share?", "acceptedAnswer": {"@type": "Answer", "text": "Tell us what you’ve noticed and whether a surveyor, engineer or insurer has given an opinion. Seek independent advice if you need a diagnosis."}}, {"@type": "Question", "name": "A lender declined the house. Can you still look at it?", "acceptedAnswer": {"@type": "Answer", "text": "We can consider it without a buyer’s mortgage approval, but we’ll need to understand why the lender declined."}}, {"@type": "Question", "name": "Would I be better off fixing it first?", "acceptedAnswer": {"@type": "Answer", "text": "Compare any expected price uplift after the cost of works, delays and sale costs. Ask an agent or auctioneer what they expect as-is, and compare any written direct offer on the same basis."}}, {"@type": "Question", "name": "Can I sell an unmortgageable house?", "acceptedAnswer": {"@type": "Answer", "text": "A property that a mortgage lender will not accept may still be considered by a cash buyer. The reason matters, such as its condition, construction or a legal issue. Tell us what you know and share any survey or lender findings. We assess each home individually and explain any checks before you decide. Read about selling an unmortgageable house."}}, {"@type": "Question", "name": "How will you assess my property?", "acceptedAnswer": {"@type": "Answer", "text": "We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept."}}, {"@type": "Question", "name": "Are there fees or any obligation?", "acceptedAnswer": {"@type": "Answer", "text": "There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead."}}, {"@type": "Question", "name": "Can the offer change?", "acceptedAnswer": {"@type": "Answer", "text": "We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "I have cracks, but no diagnosis. What should I share?", "acceptedAnswer": {"@type": "Answer", "text": "Say when you noticed them and whether anyone has assessed them. Keep observations separate from a diagnosis and get advice if you are concerned about safety."}}, {"@type": "Question", "name": "A lender declined the house. Can you still look at it?", "acceptedAnswer": {"@type": "Answer", "text": "We can consider it without a buyer’s mortgage approval. If you know why the lender declined, tell us so we can check the right thing first."}}, {"@type": "Question", "name": "Would I be better off fixing it first?", "acceptedAnswer": {"@type": "Answer", "text": "Compare any expected price uplift after the cost of works, delays and sale costs. Ask an agent or auctioneer what they expect as-is, and compare any written direct offer on the same basis."}}, {"@type": "Question", "name": "Can I sell an unmortgageable house?", "acceptedAnswer": {"@type": "Answer", "text": "A property that a mortgage lender will not accept may still be considered by a cash buyer. The reason matters, such as its condition, construction or a legal issue. Tell us what you know and share any survey or lender findings. We assess each home individually and explain any checks before you decide. Read about selling an unmortgageable house."}}, {"@type": "Question", "name": "How will you assess my property?", "acceptedAnswer": {"@type": "Answer", "text": "We’ll look at the property, condition and any relevant legal details. If we can buy it, we’ll explain the offer and its conditions in writing. There is no obligation to accept."}}, {"@type": "Question", "name": "Are there fees or any obligation?", "acceptedAnswer": {"@type": "Answer", "text": "There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead."}}, {"@type": "Question", "name": "Can the offer change?", "acceptedAnswer": {"@type": "Answer", "text": "We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them."}}]}</script>
 
 <style id="seller-context-styles">
 .simple-landing .sl-understanding{padding:42px 0;border-top:1px solid var(--border)}
@@ -190,6 +190,45 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
 .seller-editorial .path-number,.seller-editorial .path-card {transition:none!important;transform:none!important;}
 }
 </style>
+
+<style id="condition-route-depth">
+.seller-editorial .condition-case { margin-top:clamp(1.55rem,4vw,3.3rem); border-radius:18px; padding:clamp(1rem,3vw,1.65rem); border:1px solid var(--border);background:var(--surface-alt,#edf2ec); scroll-margin-top:6rem; }
+.seller-editorial .condition-case h2 {font-size:clamp(1.2rem,2.6vw,1.65rem);letter-spacing:-.018em;line-height:1.22;margin:0 0 .45rem;}
+.seller-editorial .condition-case p {margin:0;}
+.seller-editorial .condition-flow {display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(1rem,5vw,3.25rem);align-items:center;}
+.seller-editorial .condition-steps {margin:0;padding:0;list-style:none;position:relative;display:grid;gap:1.14rem;}
+.seller-editorial .condition-steps::before {content:"";position:absolute;left:1.05rem;top:1.2rem;bottom:1.9rem;width:1px;background:var(--border,#c6d3c8);}
+.seller-editorial .condition-steps li {display:grid;grid-template-columns:2.1rem minmax(0,1fr);gap:clamp(.7rem,2vw,1rem);align-items:start;}
+.seller-editorial .condition-steps h3 {margin:0 0 .3rem;font-size:1.12rem;line-height:1.3;}
+.seller-editorial .condition-steps p {margin:0;}
+.seller-editorial .condition-dot {position:relative;display:grid;place-items:center;width:2.1rem;height:2.1rem;border:1px solid #43765a;border-radius:50%;background:#e1efe4;color:#173c28;font-weight:700;line-height:1;transition:background .24s ease,color .24s ease,transform .24s ease;}
+.seller-editorial .condition-steps li.is-near .condition-dot {color:#fff;background:#20603b;transform:scale(1.08);}
+.seller-editorial .condition-photo {min-width:0;margin:0;overflow:hidden;}
+.seller-editorial .condition-photo img {display:block;width:100%;height:clamp(13rem,30vw,20rem);object-fit:cover;object-position:center 45%;border-radius:18px;}
+.seller-editorial .condition-photo figcaption {margin-top:.46rem;color:var(--body-text);font-size:.82rem;line-height:1.5;}
+.seller-editorial .condition-faq .sl-guides,.seller-editorial .condition-links {margin:0;}
+.seller-editorial .condition-links {margin-top:clamp(1.5rem,4vw,2.6rem);}
+.seller-editorial .condition-links ul {display:flex;gap:.45rem 1.3rem;flex-wrap:wrap;}
+@media(max-width:680px){
+ .seller-editorial .condition-flow {grid-template-columns:1fr;gap:1.1rem;}
+ .seller-editorial .condition-photo img {height:clamp(10rem,56vw,15rem);}
+}
+@media(prefers-reduced-motion:reduce){.seller-editorial .condition-dot{transition:none!important;transform:none!important;}}
+</style>
+<style id="quick-mobile-enquiry">
+.quick-mobile-enquiry {display:none;}
+@media(max-width:900px){
+nav:not([class]):has(.quick-mobile-enquiry) {padding:0 clamp(.52rem,2vw,.95rem);gap:clamp(.24rem,1.4vw,.65rem);}
+nav:has(.quick-mobile-enquiry) .nav-logo .logo-img {max-width:clamp(5.8rem,31vw,10.6rem);height:auto;max-height:3.7rem;}
+nav:has(.quick-mobile-enquiry) .nav-phone {margin-left:0;}
+.quick-mobile-enquiry {display:inline-flex;align-items:center;justify-content:center;margin-left:auto;min-height:40px;border-radius:99px;padding:.22rem .58rem;color:#fff;background:#205e3c;font-size:.8rem;font-weight:700;text-decoration:none;white-space:nowrap;}
+.quick-mobile-enquiry:focus-visible {outline:2px solid #77a986;outline-offset:3px;}
+}
+@media(max-width:355px){
+nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hamburger,nav:has(.quick-mobile-enquiry) .theme-toggle {width:34px;flex-basis:34px;}
+}
+</style>
+<style id="paid-guide-helper-position">@media(max-width:768px){body:has(main.seller-editorial) .sypb-helper{bottom:calc(.75rem + env(safe-area-inset-bottom,0px));}}</style>
 </head>
 <body class="sl-page">
 
@@ -259,6 +298,7 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
     <li class="nav-item"><a href="/about/">About</a></li>
     <li class="nav-item"><a href="/get-offer/" class="nav-cta">Request a callback</a></li>
   </ul>
+  <a class="quick-mobile-enquiry" href="/get-offer/" aria-label="Enquire about selling your property">Enquire</a>
   <a class="nav-phone" href="tel:+447445629113" data-track="phone-tap" aria-label="Call South Yorkshire Property Buyers now" title="Call us now"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
   <button class="hamburger" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
     <span></span><span></span><span></span>
@@ -322,27 +362,43 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
   <div class="blog-hero-content">
    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Property guides</a></div>
    <h1 id="landing-title">Can I sell a house with structural problems?</h1>
-   <p class="hero-intro">What to tell a buyer, what to keep and when a report is worth getting.</p>
+   <p class="hero-intro">If a survey mentions movement or a lender won’t accept the property, first find out what they actually said. That tells you much more than the label “unmortgageable”.</p>
   </div>
  </div>
  <div class="page-body">
-  <div class="quick-answer"><p>A structural concern doesn’t automatically stop a sale. Explain what you know, share reports you already have and ask what a buyer needs before proceeding. If there’s a safety concern, have it assessed by a qualified professional.</p></div>
-  <div class="editorial-contents" role="navigation" aria-label="In this guide"><a href="#understanding-title">What to check</a><a href="#common-questions">Common questions</a><a href="#seller-callback">Discuss your situation</a></div>
+  <div class="quick-answer"><p>You may still be able to sell. Get the exact concern in writing, find any reports or guarantees you already have, and ask each buyer what still needs checking. If there’s a safety concern, get it assessed before arranging access.</p></div>
+  <div class="editorial-contents" role="navigation" aria-label="In this guide">
+   <a href="#understanding-title">What to check</a><a href="#seller-options-title">Compare your options</a><a href="#common-questions">Questions</a><a href="#seller-callback">Request a callback</a>
+  </div>
   <section class="editorial-section" id="auction-options" aria-labelledby="understanding-title">
-   <h2 id="understanding-title" class="editorial-anchor">Start with what’s known, not a label</h2>
-   <div class="editorial-split"><div><h3>A crack is not a diagnosis</h3><p>Say when it appeared, whether it has changed and whether anyone inspected it. Share an engineer’s or surveyor’s report rather than describing the house as unmortgageable yourself.</p><h3>Keep records of previous repairs</h3><p>If work was done, look for guarantees, correspondence and insurance documents. If mining came up in a past sale, ask the solicitor what checks are relevant to the address.</p><h3>Ask what the offer depends on</h3><p>A cash buyer may not need mortgage approval but still needs to assess the property. Find out whether the offer relies on a report, legal checks or some other condition.</p></div>
-   <aside class="editorial-checks" aria-label="Things to check"><h3>Have this to hand</h3><ol><li>When the issue or repair was first raised</li><li>Reports and guarantees you already have</li><li>Anything a previous buyer asked about</li></ol><p><a href="https://www.gov.uk/check-if-property-is-affected-by-coal-mining">GOV.UK: check whether coal mining may affect an address</a></p></aside></div>
+   <h2 id="understanding-title" class="editorial-anchor">Find out what’s stopping the sale</h2>
+   <div class="editorial-split">
+    <div><h3>The concern hasn’t been diagnosed</h3><p>Note when you first saw the issue and whether it appears to have changed. A photo or a crack alone won’t tell you the cause. Get an independent surveyor or structural engineer’s advice when you need a diagnosis, especially before specifying repairs.</p><h3>The house has a history of repairs</h3><p>Find the earlier report, the scope of the work and any sign-off, guarantees or insurer correspondence. An old repair isn’t the same as a current problem; the records help the buyer distinguish them.</p><h3>A lender won’t lend on it</h3><p>Ask for the specific concern if the buyer or agent can share it. A lower valuation, unacceptable condition and a title issue aren’t the same decision. One lender’s refusal doesn’t establish what every lender will do. <a href="https://www.moneyhelper.org.uk/en/homes/buying-a-home/estimate-your-overall-buying-and-moving-costs.html">MoneyHelper explains the difference between a valuation and a survey</a>.</p></div>
+    <aside class="editorial-checks" aria-labelledby="condition-checklist-title"><h3 id="condition-checklist-title">Useful paperwork</h3><ul><li>The report or lender comment in its original wording</li><li>Dates, evidence of repairs and any insurer letters</li><li>Previous questions from a solicitor or buyer</li></ul><p><a href="https://www.gov.uk/check-if-property-is-affected-by-coal-mining">GOV.UK: check mining history by address</a></p></aside>
+   </div>
   </section>
-<span id="how" class="editorial-anchor"></span>
-  <div class="editorial-worked" id="auction-about"><p>You don’t need to order a fresh report just to start a conversation. If you need a diagnosis or are worried about safety, get independent advice before planning repairs.</p></div>
-  <section id="common-questions" class="sl-section sl-faq plr-faq"><h2>Questions you may have</h2><details><summary>I have cracks, but no diagnosis. What should I share?</summary><p>Tell us what you’ve noticed and whether a surveyor, engineer or insurer has given an opinion. Seek independent advice if you need a diagnosis.</p></details><details><summary>A lender declined the house. Can you still look at it?</summary><p>We can consider it without a buyer’s mortgage approval, but we’ll need to understand why the lender declined.</p></details><details><summary>Would I be better off fixing it first?</summary><p>Compare any expected price uplift after the cost of works, delays and sale costs. Ask an agent or auctioneer what they expect as-is, and compare any written direct offer on the same basis.</p></details><details><summary>Can I sell an unmortgageable house?</summary><p>A property that a mortgage lender will not accept may still be considered by a cash buyer. The reason matters, such as its condition, construction or a legal issue. Tell us what you know and share any survey or lender findings. We assess each home individually and explain any checks before you decide. <a href="/guides/selling-house-poor-condition-options/#unmortgageable-house">Read about selling an unmortgageable house</a>.</p></details><details><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details><div class="sl-guides"><p><strong>More that may help</strong></p><ul><li><a href="/sell-house-that-needs-repairs/">Selling without doing the repairs</a></li><li><a href="/sell-house-at-auction/">Compare selling at auction</a></li></ul></div></section>
-  <div class="related-links" aria-labelledby="auction-related-title">
+  <span id="how" class="editorial-anchor"></span>
+  <section class="editorial-section" aria-labelledby="condition-steps-title">
+   <h2 id="condition-steps-title" class="editorial-anchor">What to pull together for a buyer</h2>
+   <div class="condition-flow"><ol class="condition-steps" role="list"><li><span class="condition-dot" aria-hidden="true">1</span><div><h3>Describe what you can see</h3><p>Separate what you’ve noticed from what a professional has found. Make clear if you don’t know the cause or the current condition.</p></div></li><li><span class="condition-dot" aria-hidden="true">2</span><div><h3>Find evidence of what’s been done</h3><p>Gather reports and repair documents you already have. If mining was raised in a past sale, ask your conveyancer what search is relevant to this address.</p></div></li><li><span class="condition-dot" aria-hidden="true">3</span><div><h3>Check the conditions before agreeing</h3><p>Ask whether the buyer needs a lender, new report, insurance, or another legal check. Ask what could change the price or date and get the answer in writing.</p></div></li></ol>
+    <figure class="condition-photo"><img src="/images/real-properties/property-needing-repairs.webp" alt="" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>An example property. A photograph doesn’t establish whether there is a structural defect.</figcaption></figure>
+   </div>
+  </section>
+  <section class="editorial-section" aria-labelledby="seller-options-title">
+   <h2 id="seller-options-title" class="editorial-anchor">Which sale route is worth asking about?</h2>
+   <dl class="editorial-options"><div><dt>Stay with the open market</dt><dd>If the concern is narrow or the reports answer it, speak to your agent about finding a buyer whose lender may consider the property. Do not assume their valuation or approval.</dd></div><div><dt>Compare an auction</dt><dd>An auction may reach buyers looking for more work, but you still need to check costs, reserve and contract terms. Ask what happens if the property doesn’t sell.</dd></div><div><dt>Compare a direct cash offer</dt><dd>A direct cash buyer can assess it without waiting for a buyer’s mortgage decision, but still needs to understand condition, access and title. Compare the written price and conditions with your other options.</dd></div></dl>
+  </section>
+  <aside class="condition-case" id="auction-about" aria-labelledby="condition-case-title">
+   <h2 id="condition-case-title">Before you order another report</h2><p>Ask the person who needs it what question it has to answer. Your solicitor can explain any title or search issues; a qualified surveyor or engineer is the route for a condition or safety concern. You can ask us to consider a property without ordering something new first.</p>
+  </aside>
+  <section id="common-questions" class="sl-section sl-faq plr-faq condition-faq"><h2>Questions you may have</h2><details><summary>I have cracks, but no diagnosis. What should I share?</summary><p>Say when you noticed them and whether anyone has assessed them. Keep observations separate from a diagnosis and get advice if you are concerned about safety.</p></details><details><summary>A lender declined the house. Can you still look at it?</summary><p>We can consider it without a buyer’s mortgage approval. If you know why the lender declined, tell us so we can check the right thing first.</p></details><details><summary>Would I be better off fixing it first?</summary><p>Compare any expected price uplift after the cost of works, delays and sale costs. Ask an agent or auctioneer what they expect as-is, and compare any written direct offer on the same basis.</p></details><details><summary>Can I sell an unmortgageable house?</summary><p>A property that a mortgage lender will not accept may still be considered by a cash buyer. The reason matters, such as its condition, construction or a legal issue. Tell us what you know and share any survey or lender findings. We assess each home individually and explain any checks before you decide. <a href="/guides/selling-house-poor-condition-options/#unmortgageable-house">Read about selling an unmortgageable house</a>.</p></details><details><summary>How will you assess my property?</summary><p>We’ll look at the property, condition and any relevant legal details. If we can buy it, we’ll explain the offer and its conditions in writing. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details></section>
+  <div class="related-links condition-links" aria-labelledby="auction-related-title">
    <h3 id="auction-related-title">Further reading</h3>
-   <ul><li><a href="/sell-house-that-needs-repairs/">Should I repair the house first?</a></li><li><a href="/blog/">More property guides</a></li></ul>
+   <ul><li><a href="/sell-house-that-needs-repairs/">If it’s repairs rather than a structural issue</a></li><li><a href="/sell-house-at-auction/">What to check before choosing an auction</a></li></ul>
   </div>
   <section class="auction-band auction-callback" id="seller-callback" aria-labelledby="callback-title">
-   <h2 id="callback-title">Would a direct offer help you decide?</h2>
-   <p>Tell us about the property and the date you’re working to. We’ll review the details first. If we can buy it, we’ll put the offer and proposed completion date in writing so you can compare it.</p>
+   <h2 id="callback-title">Tell us what the report or lender raised</h2>
+   <p>Start with the postcode and what you know. You don’t need a diagnosis to enquire. We’ll review the property and explain what we need to check; if we can buy it, we’ll set out the offer and its conditions in writing.</p>
    <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required><button class="btn-primary" type="submit">Continue to callback form</button></form>
    <p class="sl-note">There’s no charge to enquire and no obligation to accept an offer.</p>
   </section>
@@ -413,7 +469,7 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
 <script defer src="/js/animations.js?v=45"></script>
 
 
-<div id="sypb-sticky-cta" role="region" aria-label="Get a cash offer">
+<div id="sypb-sticky-cta" role="region" aria-label="Request a callback">
   <a class="sticky-cta-primary" href="/get-offer/">
     <span class="sticky-cta-icon"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
     Request a callback
@@ -421,5 +477,15 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
   <button class="sticky-cta-close" type="button" aria-label="Dismiss this bar">&#215;</button>
 </div>
 <script defer src="/js/seller-journey.js?v=20261110"></script>
+
+<script id="condition-route-motion">
+(()=>{
+ if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+ const steps=document.querySelectorAll(".condition-steps li");
+ const observer=new IntersectionObserver(entries=>entries.forEach(e=>e.target.classList.toggle("is-near",e.isIntersecting)),{rootMargin:"-15% 0px -30% 0px",threshold:.32});
+ steps.forEach(step=>observer.observe(step));
+})();
+</script>
+
 </body>
 </html>

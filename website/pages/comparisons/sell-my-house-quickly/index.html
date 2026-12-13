@@ -195,6 +195,59 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
 .seller-editorial .path-number,.seller-editorial .path-card {transition:none!important;transform:none!important;}
 }
 </style>
+
+<style id="quick-sale-depth">
+.seller-editorial .quick-section-intro {max-width:50rem;margin-bottom:1.15rem;}
+.seller-editorial .quick-kicker {font-weight:700;font-size:.83rem;letter-spacing:.025em;}
+.seller-editorial .quick-section-intro h2,.seller-editorial .quick-paperwork h2,.seller-editorial .quick-worked h2 {font-size:clamp(1.55rem,3.2vw,2.32rem);letter-spacing:-.034em;line-height:1.17;margin:.22rem 0 .6rem;}
+.seller-editorial .quick-route-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.65rem,2vw,1.2rem);}
+.seller-editorial .quick-option {border:1px solid var(--border);border-radius:18px;padding:clamp(.9rem,2vw,1.3rem);background:var(--surface-card,var(--bg));}
+.seller-editorial .quick-option h3 {margin:0 0 .5rem;font-size:1.15rem;}
+.seller-editorial .quick-option p:last-child {margin-bottom:0;}
+.seller-editorial .quick-stages {list-style:none;position:relative;padding:0;margin:1rem 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;}
+.seller-editorial .quick-stages::before {content:"";position:absolute;top:1.15rem;left:1.2rem;right:18%;height:1px;background:var(--border);}
+.seller-editorial .quick-stages li {position:relative;}
+.seller-editorial .quick-dot {display:grid;place-items:center;border-radius:50%;width:2.35rem;height:2.35rem;background:#e1efe4;color:#173c28;font-weight:700;transition:background .28s,color .28s,transform .28s;}
+.seller-editorial .quick-stages li.quick-on .quick-dot {background:#20603b;color:#fff;transform:scale(1.08);}
+.seller-editorial .quick-stages h3 {margin:.7rem 0 .15rem;font-size:1.12rem;}
+.seller-editorial .quick-stages p {margin:0;}
+.seller-editorial .quick-source {font-size:.91rem;}
+.seller-editorial .quick-paperwork,.seller-editorial .quick-worked {display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:clamp(1rem,4vw,2.2rem);}
+.seller-editorial .quick-paperwork figure {margin:0;min-width:0;border-radius:18px;overflow:hidden;max-height:24rem;align-self:start;}
+.seller-editorial .quick-paperwork img {width:100%;height:100%;max-height:24rem;display:block;object-fit:cover;object-position:center 45%;}
+.seller-editorial .quick-obstacles>div {border-top:1px solid var(--border);padding:.65rem 0;}
+.seller-editorial .quick-worked {margin:2rem 0;padding:clamp(1.05rem,3vw,1.55rem);align-items:center;}
+.seller-editorial .quick-worked p+p {margin-top:.62rem;}
+.seller-editorial .quick-worked dl {margin:0;}
+.seller-editorial .quick-worked dl>div {padding:.4rem 0;border-bottom:1px solid var(--border);display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:.55rem;}
+.seller-editorial .quick-worked dl dt {font-size:.89rem;padding:0;font-weight:500;}
+.seller-editorial .quick-worked dl dd {font-variant-numeric:tabular-nums;font-weight:700;}
+@media(max-width:700px){
+.seller-editorial .quick-route-grid,.seller-editorial .quick-paperwork,.seller-editorial .quick-worked {grid-template-columns:1fr;}
+.seller-editorial .quick-paperwork img {max-height:16rem;}
+.seller-editorial .quick-stages {grid-template-columns:1fr;gap:1rem;}
+.seller-editorial .quick-stages>li {padding-left:3.05rem;}
+.seller-editorial .quick-stages::before {left:1.15rem;right:auto;top:1.15rem;bottom:2rem;width:1px;height:auto;}
+.seller-editorial .quick-dot {position:absolute;left:0;top:0;}
+.seller-editorial .quick-stages h3 {margin-top:0;}
+}
+@media(prefers-reduced-motion:reduce){.seller-editorial .quick-dot{transition:none!important;transform:none!important;}}
+</style>
+
+<style id="quick-mobile-enquiry">
+.quick-mobile-enquiry {display:none;}
+@media(max-width:900px){
+nav:not([class]):has(.quick-mobile-enquiry) {padding:0 clamp(.52rem,2vw,.95rem);gap:clamp(.24rem,1.4vw,.65rem);}
+nav:has(.quick-mobile-enquiry) .nav-logo .logo-img {max-width:clamp(5.8rem,31vw,10.6rem);height:auto;max-height:3.7rem;}
+nav:has(.quick-mobile-enquiry) .nav-phone {margin-left:0;}
+.quick-mobile-enquiry {display:inline-flex;align-items:center;justify-content:center;margin-left:auto;min-height:40px;border-radius:99px;padding:.22rem .58rem;color:#fff;background:#205e3c;font-size:.8rem;font-weight:700;text-decoration:none;white-space:nowrap;}
+.quick-mobile-enquiry:focus-visible {outline:2px solid #77a986;outline-offset:3px;}
+}
+@media(max-width:355px){
+nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hamburger,nav:has(.quick-mobile-enquiry) .theme-toggle {width:34px;flex-basis:34px;}
+}
+</style>
+<style id="paid-guide-helper-position">@media(max-width:768px){body:has(main.seller-editorial) .sypb-helper{bottom:calc(.75rem + env(safe-area-inset-bottom,0px));}}</style>
 </head>
 <body class="sl-page">
 
@@ -264,6 +317,7 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
     <li class="nav-item"><a href="/about/">About</a></li>
     <li class="nav-item"><a href="/get-offer/" class="nav-cta">Request a callback</a></li>
   </ul>
+  <a class="quick-mobile-enquiry" href="/get-offer/" aria-label="Enquire about selling your property">Enquire</a>
   <a class="nav-phone" href="tel:+447445629113" data-track="phone-tap" aria-label="Call South Yorkshire Property Buyers now" title="Call us now"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
   <button class="hamburger" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
     <span></span><span></span><span></span>
@@ -331,15 +385,41 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
   </div>
  </div>
  <div class="page-body">
-  <div class="quick-answer"><p>Write down the date that matters and why. Then ask each buyer or agent when they expect exchange and completion, and what could move those dates. A quick offer is not the same as a completed sale.</p></div>
-  <div class="editorial-contents" role="navigation" aria-label="In this guide"><a href="#understanding-title">What to check</a><a href="#common-questions">Common questions</a><a href="#seller-callback">Discuss your situation</a></div>
-  <section class="editorial-section" id="auction-options" aria-labelledby="understanding-title">
-   <h2 id="understanding-title" class="editorial-anchor">What can make the date slip?</h2>
-   <div class="editorial-split"><div><h3>Find the thing you can’t move</h3><p>An onward purchase, mortgage payment or move date calls for different decisions. If you can wait for viewings, you may have more buyers to compare.</p><h3>Get your documents together</h3><p>Find your EPC and any paperwork for alterations. Tell your solicitor early if there’s a mortgage, more than one owner or someone else who needs to agree.</p><h3>Ask for dates you can compare</h3><p>Get the likely date for an offer, the conditions for exchange and the proposed completion date. Ask what needs to happen before each.</p></div>
-   <aside class="editorial-checks" aria-label="Things to check"><h3>Have this to hand</h3><ol><li>When might I have a written offer?</li><li>What needs to happen before exchange?</li><li>What is the proposed completion date?</li></ol><p><a href="https://www.gov.uk/selling-a-home/preparing-to-sell">GOV.UK: preparing to sell</a></p></aside></div>
-  </section>
+
+<div class="quick-answer"><p><strong>If you need the money by a fixed date, ask about completion, not just how soon someone can make an offer.</strong> A direct buyer who uses their own funds can remove the buyer’s mortgage and onward chain, but your solicitor still needs to check the title and deal with any mortgage, lease or other restrictions. If the date can move, compare what you would get on the open market before taking a lower offer for speed.</p></div>
+<nav class="editorial-contents" aria-label="In this guide"><a href="#choose-route">Compare three routes</a><a href="#sale-stages">What takes the time?</a><a href="#understanding-title">Get ready now</a><a href="#common-questions">Common questions</a></nav>
+<section class="editorial-section quick-route" id="choose-route" aria-labelledby="quick-route-title">
+ <div class="quick-section-intro"><span class="quick-kicker">Choosing a route</span><h2 id="quick-route-title">What are you prepared to trade for speed?</h2><p><a href="https://www.gov.uk/selling-a-home">GOV.UK puts the average home sale at about five months in England and Wales</a>. That covers the overall process. It’s a useful starting point, not a prediction for your house or for a direct sale.</p></div>
+ <div class="quick-route-grid">
+  <article class="quick-option"><h3>Estate agent</h3><p>Worth comparing first if you can wait. You can market to more buyers, but time goes into viewings and finding someone ready to proceed.</p><p><strong>Ask:</strong> Does the buyer still need to sell their own home? Do they have a mortgage agreed in principle?</p></article>
+  <article class="quick-option"><h3>Auction</h3><p>Useful if you want a set marketing date or want buyers to bid on the house as it stands. There’s no sale if the reserve isn’t reached. The legal pack also takes time to prepare.</p><p><strong>Ask:</strong> Is the auction traditional or modern method? What does the agreement say about fees, exchange and completion?</p></article>
+  <article class="quick-option"><h3>Direct cash buyer</h3><p>Worth comparing when losing another buyer or waiting for a mortgage would put your plans at risk. You may accept a lower price in return for fewer moving parts.</p><p><strong>Ask:</strong> Who will actually buy it? Can they show proof of funds, put the price and conditions in writing, and tell you what could move the date?</p></article>
+ </div>
+</section>
+<section class="editorial-section quick-clock" id="sale-stages" aria-labelledby="quick-clock-title">
+ <div class="quick-section-intro"><span class="quick-kicker">From offer to money in the bank</span><h2 id="quick-clock-title">Three dates people often confuse</h2></div>
+ <ol class="quick-stages" role="list">
+  <li><span class="quick-dot" aria-hidden="true">1</span><h3>Offer</h3><p>Agree a price and any conditions. You haven’t sold the house yet.</p></li>
+  <li><span class="quick-dot" aria-hidden="true">2</span><h3>Exchange</h3><p>Once the contracts are exchanged, the sale is legally binding. Before then, the solicitors deal with title and any outstanding enquiries.</p></li>
+  <li><span class="quick-dot" aria-hidden="true">3</span><h3>Completion</h3><p>Ownership transfers and your solicitor receives the money. They deal with anything that needs paying off before sending the balance.</p></li>
+ </ol>
+ <p class="quick-source"><a href="https://www.gov.uk/selling-a-home/offers-negotiations">GOV.UK: offers and negotiations</a> · <a href="https://www.gov.uk/selling-a-home/transferring-ownership-conveyancing">GOV.UK: exchange and completion</a></p>
+</section>
+<section class="editorial-section quick-paperwork" aria-labelledby="understanding-title" id="auction-options">
+ <div><span class="quick-kicker">Things you can do now</span><h2 id="understanding-title" class="editorial-anchor">Find the one thing that could hold up your sale</h2>
+ <p>If you’ve got a fixed deadline, tell a solicitor the date now and ask what might make it impossible. You don’t need a buyer lined up to start getting the paperwork together.</p>
+ <dl class="quick-obstacles">
+  <div><dt>There’s a mortgage</dt><dd>Find the lender and mortgage details. Ask what it would cost to repay it around your target date, including any early repayment charge.</dd></div>
+  <div><dt>It’s leasehold</dt><dd>Find the lease and the managing agent or freeholder’s details. Ask early how to obtain the management information; don’t assume a cash buyer can skip it.</dd></div>
+  <div><dt>There’s been building work or more than one person owns it</dt><dd>Locate any approvals and tell your solicitor who owns it and who can sign. If it’s inherited, tell them what stage probate is at.</dd></div>
+ </dl><p><a href="https://www.gov.uk/selling-a-home/preparing-to-sell">GOV.UK’s preparation checklist</a></p></div>
+ <figure><img src="/images/real-properties/terrace-01.webp" alt="Front of a terraced home" loading="lazy" decoding="async" width="600" height="800"></figure>
+</section>
 <span id="how" class="editorial-anchor"></span>
-  <div class="editorial-worked" id="auction-about"><p>We review the property first. If it fits, we’ll put the offer and proposed date in writing. No lender on our side removes one uncertainty, not the legal checks.</p></div>
+<section class="editorial-worked quick-worked" id="auction-about" aria-labelledby="quick-worked-title">
+ <div><span class="quick-kicker">Worked example</span><h2 id="quick-worked-title">Is a lower offer really costing you the difference?</h2><p>Say an agent expects £160,000 and you have an actual direct offer of £152,000. Subtract £2,400 in agent fees and £2,100 in three months of extra running costs, and the gap comes down from £8,000 to £3,500. You’d still need to decide whether a later sale is worth that amount to you.</p><p>These are example figures, before legal costs and mortgage repayment. Use the fees you’ve been quoted and costs you’d actually avoid, rather than assuming a saving.</p></div>
+ <dl><div><dt>Agent route, after those costs</dt><dd>£155,500</dd></div><div><dt>Direct offer, before legal costs</dt><dd>£152,000</dd></div><div><dt>Difference in this example</dt><dd>£3,500</dd></div></dl>
+</section>
   <section id="common-questions" class="sl-section sl-faq plr-faq"><h2>Questions you may have</h2><details><summary>Could I get an offer today?</summary><p>In straightforward cases, once we have enough information to assess the house, we may be able to make an offer the same day. Completion is separate and depends on the legal work.</p></details><details><summary>Will I get the same price as on the open market?</summary><p>Not necessarily. Compare what you would keep after fees and costs, and how reliably each option can fit your plans.</p></details><details><summary>Must I fix or clear it first?</summary><p>No. Tell us the house’s current condition and anything you think we should know. There’s no need to do work just to ask.</p></details><details><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details><div class="sl-guides"><p><strong>More that may help</strong></p><ul><li><a href="/cash-buyer-vs-estate-agent/">Compare a cash buyer with an estate agent</a></li><li><a href="/sell-house-at-auction/">Explore selling at auction</a></li></ul></div></section>
   <div class="related-links" aria-labelledby="auction-related-title">
    <h3 id="auction-related-title">Further reading</h3>
@@ -424,5 +504,8 @@ html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-to
   <button class="sticky-cta-close" type="button" aria-label="Dismiss this bar">&#215;</button>
 </div>
 <script defer src="/js/seller-journey.js?v=20261110"></script>
+<script id="quick-sale-motion">
+(()=>{if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;const root=document.querySelector(".quick-stages");if(!root)return;const o=new IntersectionObserver(entries=>entries.forEach(e=>e.target.classList.toggle("quick-on",e.isIntersecting)),{threshold:.5});root.querySelectorAll("li").forEach(el=>o.observe(el));})();
+</script>
 </body>
 </html>
