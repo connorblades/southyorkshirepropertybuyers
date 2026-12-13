@@ -233,9 +233,9 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
 @media(max-width:900px){ .quick-mobile-enquiry { font-size:clamp(.68rem,2.45vw,.8rem);padding-inline:clamp(.38rem,1.3vw,.58rem); } }
 @media(max-width:355px){ nav:has(.quick-mobile-enquiry) .nav-logo .logo-img {max-width:5.25rem;} }
 </style>
-  <link rel="stylesheet" href="/css/paid-page-polish.css?v=20261213e">
-  <link rel="stylesheet" href="/css/footer-directory.css?v=20261213a">
-  <link rel="stylesheet" href="/css/seller-reading.css?v=20261213a">
+  <link rel="stylesheet" href="/css/paid-page-polish.css?v=20261213f">
+  <link rel="stylesheet" href="/css/footer-directory.css?v=20261213b">
+  <link rel="stylesheet" href="/css/seller-reading.css?v=20261213b">
 </head>
 <body class="sl-page">
 
@@ -403,7 +403,15 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
   <section class="seller-extra-reading" aria-labelledby="seller-next-step-2"><h2 id="seller-next-step-2">If work is unfinished, explain where it stopped</h2><p>On a partly renovated house, tell the buyer which rooms can be used, which services are working to your knowledge and which jobs are unfinished. If you know an area can’t be entered safely, say so before a visit. Don’t reconnect services or reopen a sealed area just so someone can see it.</p><p>If a previous owner or builder started the work, pull together any plans, invoices and messages you already have. Note the gaps honestly; you don’t need to fill them in with guesses. Ask the buyer to confirm which unfinished work they’re prepared to take on and what could still change their offer. That gives you more to compare than a price alone.</p></section>
   <section id="common-questions" class="sl-section sl-faq plr-faq condition-faq"><h2>Questions you may have</h2><details><summary>I have cracks, but no diagnosis. What should I share?</summary><p>Say when you noticed them and whether anyone has assessed them. Keep observations separate from a diagnosis and get advice if you are concerned about safety.</p></details><details><summary>A lender declined the house. Can you still look at it?</summary><p>We can consider it without a buyer’s mortgage approval. If you know why the lender declined, tell us so we can check the right thing first.</p></details><details><summary>Would I be better off fixing it first?</summary><p>Compare any expected price uplift after the cost of works, delays and sale costs. Ask an agent or auctioneer what they expect as-is, and compare any written direct offer on the same basis.</p></details><details><summary>Can I sell an unmortgageable house?</summary><p>A property that a mortgage lender will not accept may still be considered by a cash buyer. The reason matters, such as its condition, construction or a legal issue. Tell us what you know and share any survey or lender findings. We assess each home individually and explain any checks before you decide.</p></details><details><summary>How will you assess my property?</summary><p>We’ll look at the property, condition and any relevant legal details. If we can buy it, we’ll explain the offer and its conditions in writing. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details></section>
 
-  <section class="auction-band auction-callback" id="seller-callback" aria-labelledby="callback-title">
+  <section class="seller-offer-steps" aria-labelledby="seller-offer-steps-title">
+  <h2 id="seller-offer-steps-title">What happens when you enquire</h2>
+  <ol role="list">
+    <li><span class="seller-offer-steps__symbol"><span class="seller-offer-steps__number" aria-hidden="true">1</span><svg class="seller-offer-steps__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5M5.5 9v11h13V9M10 20v-5h4v5"/></svg></span><div><h3>Tell us about the house</h3><p>Start with the postcode, then add the property and contact details.</p></div></li>
+    <li><span class="seller-offer-steps__symbol"><span class="seller-offer-steps__number" aria-hidden="true">2</span><svg class="seller-offer-steps__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.2" cy="10.2" r="5.5"/><path d="m14.2 14.2 5.3 5.3"/></svg></span><div><h3>We review the property</h3><p>We’ll get in touch to understand what you need and see if we can buy it.</p></div></li>
+    <li><span class="seller-offer-steps__symbol"><span class="seller-offer-steps__number" aria-hidden="true">3</span><svg class="seller-offer-steps__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4l-4 3v-3H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="m8.5 11 2.3 2.3 4.7-5"/></svg></span><div><h3>You decide</h3><p>If we can make an offer, we’ll put it in writing. It’s up to you whether to accept.</p></div></li>
+  </ol>
+</section>
+<section class="auction-band auction-callback" id="seller-callback" aria-labelledby="callback-title">
    <h2 id="callback-title">Tell us what the report or lender raised</h2>
    <p class="postcode-step-intro" id="postcode-step-intro">Start with the property postcode. On the next screen, you can tell us about the house and how to contact you.</p>
     <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" aria-describedby="postcode-step-intro" placeholder="e.g. S1 2AB" autocomplete="postal-code" required><button class="btn-primary" type="submit">Get a cash offer</button></form>
@@ -414,11 +422,11 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
     <ul class="seller-reading-grid">
     <li><a class="seller-reading-card" href="/sell-house-that-needs-repairs/">
       <span class="seller-reading-card__photo"><img src="/images/related/property-needing-repairs.jpg" width="640" height="480" alt="" loading="lazy" decoding="async"></span>
-      <span class="seller-reading-card__copy"><span class="seller-reading-card__title">Should I do repairs before selling? <span aria-hidden="true">↗</span></span><span class="seller-reading-card__description">Decide what’s worth doing and when it makes sense to sell as it stands.</span></span>
+      <span class="seller-reading-card__copy"><span class="seller-reading-card__title">Should I do repairs before selling? <svg class="seller-topic-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4a5 5 0 0 0-5.6 6.4l-5.1 5.1a2.4 2.4 0 0 0 3.4 3.4l5.1-5.1A5 5 0 0 0 18.2 8l-3.1 3.1-2.8-2.8L15.4 5z"/></svg></span><span class="seller-reading-card__description">Decide what’s worth doing and when it makes sense to sell as it stands.</span></span>
     </a></li>
     <li><a class="seller-reading-card" href="/sell-house-at-auction/">
       <span class="seller-reading-card__photo"><img src="/images/related/terrace-01.jpg" width="640" height="853" alt="" loading="lazy" decoding="async"></span>
-      <span class="seller-reading-card__copy"><span class="seller-reading-card__title">Should I sell my house at auction? <span aria-hidden="true">↗</span></span><span class="seller-reading-card__description">Compare auction with other routes and know what to ask before you sign.</span></span>
+      <span class="seller-reading-card__copy"><span class="seller-reading-card__title">Should I sell my house at auction? <svg class="seller-topic-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><g transform="rotate(-40 12 10)"><rect x="7" y="5" width="10" height="6" rx="1.2"/><path d="M12 11v8M9 5v6m6-6v6"/></g><path d="M3 21h10"/></svg></span><span class="seller-reading-card__description">Compare auction with other routes and know what to ask before you sign.</span></span>
     </a></li>
     </ul>
   </section>
@@ -434,7 +442,7 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
           <img src="/images/logo-dark.png" alt="South Yorkshire Property Buyers" width="400" height="200" loading="lazy" decoding="async">
         </a>
         <p class="footer-directory__intro">We buy homes directly in South Yorkshire and nearby. Tell us a little about yours and we’ll talk through your options.</p>
-        <a class="footer-directory__button" href="/get-offer/">Get a cash offer <span aria-hidden="true">↗</span></a>
+        <a class="footer-directory__button" href="/get-offer/">Get a cash offer <svg class="footer-directory__offer-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="4"/><path d="m11 11 8.5 8.5m-3-3 2-2m-4 0 2-2"/></svg></a>
         <div class="footer-directory__contact">
           <a href="tel:+447445629113" data-track="phone-tap">07445 629113</a>
           <a href="mailto:hello@southyorkshirepropertybuyers.com">Email us</a>

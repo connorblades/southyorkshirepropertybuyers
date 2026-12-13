@@ -114,3 +114,10 @@ footer.footer-directory .footer-directory__details .footer-directory__copyright 
 @media (prefers-reduced-motion: reduce) {
   footer.footer-directory, footer.footer-directory a { transition: none; }
 }
+
+.situation-guide-links strong .seller-topic-icon {
+  flex:0 0 17px;
+  margin-top:.04em;
+  color:var(--green);
+}
+.footer-directory__offer-icon { flex:0 0 16px; }

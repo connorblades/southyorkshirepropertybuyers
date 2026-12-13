@@ -65,3 +65,10 @@
   :is(.seller-editorial,.seller-blog-story) .page-body a.seller-reading-card,.seller-reading-card__photo img {transition:border-color .2s ease,transform .24s ease;}
   :is(.seller-editorial,.seller-blog-story) .page-body a.seller-reading-card:hover .seller-reading-card__photo img {transform:scale(1.035);}
 }
+
+/* Topic icons use the same stroke style as the site's navigation. */
+.seller-reading-card__title .seller-topic-icon {
+  flex:0 0 17px;
+  margin-top:.12em;
+  color:var(--green);
+}
