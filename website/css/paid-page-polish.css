@@ -236,7 +236,7 @@
 }
 .seller-editorial .page-body .seller-offer-steps li {
   display:flex;flex-direction:column;gap:.6rem;min-width:0;margin:0;padding:.95rem 1rem;
-  border:1px solid var(--border,#dce2dc);border-radius:.8rem;
+  border:1px solid var(--border,#dce2dc);border-radius:12px;
   background:var(--surface-card,var(--surface,#fff));
 }
 .seller-offer-steps__symbol {display:flex;align-items:center;gap:.5rem;color:var(--green);}
@@ -255,4 +255,25 @@
   .seller-editorial .page-body .seller-offer-steps ol {grid-template-columns:minmax(0,1fr);gap:.58rem;}
   .seller-editorial .page-body .seller-offer-steps li {flex-direction:row;align-items:flex-start;padding:.8rem .72rem;gap:.72rem;}
   .seller-offer-steps__symbol {flex:0 0 1.5rem;flex-direction:column;gap:.25rem;padding-top:.05rem;}
+}
+
+/* Match the homepage's light, mid and deep green How it works cards. */
+.seller-editorial .page-body .seller-offer-steps li:nth-child(1) {
+  background:rgba(39,174,96,.08);border-color:rgba(39,174,96,.22);
+}
+.seller-editorial .page-body .seller-offer-steps li:nth-child(2) {
+  background:rgba(39,174,96,.18);border-color:rgba(39,174,96,.4);
+}
+.seller-editorial .page-body .seller-offer-steps li:nth-child(3) {
+  background:#1a6b40;border-color:#155c35;
+}
+.seller-editorial .page-body .seller-offer-steps li:nth-child(3) h3 {color:#99efbd;}
+.seller-editorial .page-body .seller-offer-steps li:nth-child(3) :is(p,.seller-offer-steps__symbol,.seller-offer-steps__number) {color:#fff;}
+.seller-offer-steps__icon {
+  display:block;width:1.5rem;height:1.5rem;padding:.16rem;
+  background:var(--green-subtle);border-radius:50%;
+}
+html[data-theme="dark"] .seller-offer-steps__symbol {color:#7de8aa;}
+.seller-offer-steps li:nth-child(3) :is(.seller-offer-steps__icon,.seller-offer-steps__number) {
+  background:rgba(255,255,255,.12);
 }
