@@ -1,0 +1,43 @@
+.wakefield-guide {margin:clamp(2rem,5vw,4rem) 0;scroll-margin-top:6rem;}
+.wakefield-guide h2 {margin:0 0 .8rem;line-height:1.18;font-size:clamp(1.5rem,2.4vw,2.15rem);}
+.wakefield-guide h3 {margin:1.3rem 0 .4rem;line-height:1.25;}
+.wakefield-guide p {margin:0 0 .75rem;max-width:72ch;line-height:1.7;}
+.wakefield-guide__routes {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin-top:1.2rem;}
+.wakefield-guide__routes article {
+  min-width:0;padding:1.1rem 1.05rem;border:1px solid var(--green-border);border-radius:12px;
+  background:rgba(39,174,96,.08);
+}
+.wakefield-guide__routes article:nth-child(2) {background:rgba(39,174,96,.18);}
+.wakefield-guide__routes article:nth-child(3) {background:#1a6b40;border-color:#155c35;}
+.wakefield-guide__routes article:nth-child(3) :is(h3,p) {color:#fff;}
+.wakefield-guide__routes article h3 {margin:0 0 .5rem;font-size:1.05rem;}
+.wakefield-guide__routes article p {margin:0;}
+.wakefield-reads {margin:0 0 3.75rem;}
+.wakefield-reads>.page-body {max-width:none;margin:0;padding:0;}
+@media(max-width:760px) {.wakefield-guide__routes {grid-template-columns:minmax(0,1fr);}}
+
+.legacy-seller-reading {
+  margin:clamp(2rem,5vw,4rem) 0;scroll-margin-top:6rem;
+  border-top:1px solid var(--border);padding:clamp(1.1rem,2.7vw,1.85rem) 0 0;
+}
+.legacy-seller-reading h2 {
+  margin:0 0 .65rem;line-height:1.2;font-size:clamp(1.47rem,2.35vw,2.05rem);
+}
+.legacy-seller-reading p {margin:0 0 .65rem;max-width:76ch;line-height:1.7;}
+.sl-hero .legacy-seller-reference {
+  margin:0 0 1rem;padding:.65rem .75rem;border:1px solid var(--green-border);
+  border-radius:.6rem;background:var(--surface-alt);font-size:.92rem;line-height:1.55;
+}
+.sl-hero .legacy-seller-reference a {color:var(--green);text-underline-offset:.16em;}
+html[data-theme="dark"] .sl-hero .legacy-seller-reference a {color:#a8e9bf;}
+
+@media(max-width:600px) {
+  body:has(link[href^="/css/local-seller-guide.css"]) #sypbHelperLaunch {
+    position:relative;display:grid;place-items:center;width:2.75rem;height:2.75rem;
+    min-width:0;padding:0;gap:0;
+  }
+  body:has(link[href^="/css/local-seller-guide.css"]) #sypbHelperLaunch .sypb-helper-label {
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+    overflow:hidden;clip-path:inset(50%);white-space:nowrap;
+  }
+}
