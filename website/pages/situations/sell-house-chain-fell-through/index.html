@@ -209,7 +209,7 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
 @media(max-width:900px){ .quick-mobile-enquiry { font-size:clamp(.68rem,2.45vw,.8rem);padding-inline:clamp(.38rem,1.3vw,.58rem); } }
 @media(max-width:355px){ nav:has(.quick-mobile-enquiry) .nav-logo .logo-img {max-width:5.25rem;} }
 </style>
-  <link rel="stylesheet" href="/css/paid-page-polish.css?v=20261213d">
+  <link rel="stylesheet" href="/css/paid-page-polish.css?v=20261213e">
   <link rel="stylesheet" href="/css/footer-directory.css?v=20261213a">
   <link rel="stylesheet" href="/css/seller-reading.css?v=20261213a">
 </head>
@@ -382,9 +382,9 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
 
   <section class="auction-band auction-callback" id="seller-callback" aria-labelledby="callback-title">
    <h2 id="callback-title">Would a direct offer help you decide?</h2>
-   <p>Tell us about the property and the date you’re working to. We’ll review the details first. If we can buy it, we’ll put the offer and proposed completion date in writing so you can compare it.</p>
-   <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required><button class="btn-primary" type="submit">Get a cash offer</button></form>
-   <p class="sl-note">There’s no charge to enquire and no obligation to accept an offer.</p>
+   <p class="postcode-step-intro" id="postcode-step-intro">Start with the property postcode. On the next screen, you can tell us about the house and how to contact you.</p>
+    <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" aria-describedby="postcode-step-intro" placeholder="e.g. S1 2AB" autocomplete="postal-code" required><button class="btn-primary" type="submit">Get a cash offer</button></form>
+    <p class="sl-note postcode-step-note">We’ll review the property before making any offer. It’s free to ask and there’s no obligation to sell.</p>
   </section>
   <section class="seller-reading" id="suggested-reads" aria-labelledby="suggested-reads-title">
     <h2 id="suggested-reads-title">Suggested reads</h2>

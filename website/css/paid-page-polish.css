@@ -187,3 +187,42 @@
   main:has(.sypb-blog-cards)>.page-hero .hero-intro {margin-bottom:0;line-height:1.58;}
   main:has(.sypb-blog-cards)>.page-body {padding:1.35rem 1.15rem 2.6rem;}
 }
+
+/* End-of-guide hand-off. The label never competes for width with the field. */
+.seller-editorial .auction-callback #heroPostcode {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(10rem,13rem);
+  align-items:stretch;
+  gap:.5rem .65rem;
+  width:100%;
+  max-width:36rem;
+}
+.seller-editorial .auction-callback #heroPostcode label {
+  grid-column:1/-1;
+  margin:0;
+  line-height:1.35;
+  font-size:.95rem;
+  font-weight:650;
+}
+.seller-editorial .auction-callback #heroPostcode :is(input,button) {
+  min-width:0;
+  width:100%;
+  box-sizing:border-box;
+  min-height:50px;
+  font-size:1rem;
+}
+.seller-editorial .auction-callback #heroPostcode button {
+  white-space:normal;
+}
+.seller-editorial .auction-callback .auction-callback-card #heroPostcode {
+  grid-template-columns:minmax(0,1fr);
+}
+.seller-editorial .auction-callback .postcode-step-note {
+  margin-top:.65rem;
+  line-height:1.5;
+}
+@media (max-width:760px) {
+  .seller-editorial .auction-callback #heroPostcode {
+    grid-template-columns:minmax(0,1fr);
+  }
+}

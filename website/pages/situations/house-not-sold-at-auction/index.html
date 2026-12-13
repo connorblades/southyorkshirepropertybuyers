@@ -209,7 +209,7 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
 @media(max-width:900px){ .quick-mobile-enquiry { font-size:clamp(.68rem,2.45vw,.8rem);padding-inline:clamp(.38rem,1.3vw,.58rem); } }
 @media(max-width:355px){ nav:has(.quick-mobile-enquiry) .nav-logo .logo-img {max-width:5.25rem;} }
 </style>
-  <link rel="stylesheet" href="/css/paid-page-polish.css?v=20261213d">
+  <link rel="stylesheet" href="/css/paid-page-polish.css?v=20261213e">
   <link rel="stylesheet" href="/css/footer-directory.css?v=20261213a">
   <link rel="stylesheet" href="/css/seller-reading.css?v=20261213a">
 </head>
@@ -461,12 +461,11 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
 <section class="auction-band auction-callback" id="auction-callback" aria-labelledby="auction-callback-title">
   <div>
     <h2 id="auction-callback-title">Would a direct offer help you decide?</h2>
-    <p>Tell us what happened and when you need to sell. We’ll review the property first. If we can buy it, we’ll set out the price, any conditions and the proposed completion date in writing.</p>
-  </div>
+    </div>
   <div class="auction-callback-card">
-    <p><strong>Start with the property postcode.</strong> Then tell us about the property and how to contact you.</p>
-    <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required pattern="\s*(?:[A-Za-z]{1,2}[0-9][A-Za-z0-9]?|[Gg][Ii][Rr])\s*[0-9][A-Za-z]{2}\s*" title="Enter a full UK postcode, for example S1 2AB." autocapitalize="characters"><button class="btn-primary" type="submit">Get a cash offer</button></form>
-    <p class="sl-note">It’s free to ask and there’s no obligation to accept an offer.</p>
+    <p class="postcode-step-intro" id="postcode-step-intro">Start with the property postcode. On the next screen, you can tell us about the house and how to contact you.</p>
+    <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" aria-describedby="postcode-step-intro" placeholder="e.g. S1 2AB" autocomplete="postal-code" required pattern="\s*(?:[A-Za-z]{1,2}[0-9][A-Za-z0-9]?|[Gg][Ii][Rr])\s*[0-9][A-Za-z]{2}\s*" title="Enter a full UK postcode, for example S1 2AB." autocapitalize="characters"><button class="btn-primary" type="submit">Get a cash offer</button></form>
+    <p class="sl-note postcode-step-note">We’ll review the property before making any offer. It’s free to ask and there’s no obligation to sell.</p>
   </div>
 </section>
   <section class="seller-reading" id="suggested-reads" aria-labelledby="suggested-reads-title">
