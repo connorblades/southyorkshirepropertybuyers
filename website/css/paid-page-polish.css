@@ -134,3 +134,56 @@
  html:has(link[href^="/css/paid-page-polish.css"]) #sypbHelperLaunch {position:relative;display:grid;place-items:center;width:2.75rem;height:2.75rem;min-width:0;padding:0;}
  html:has(link[href^="/css/paid-page-polish.css"]) #sypbHelperLaunch .sypb-helper-label {position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
 }
+
+/* Phone layouts. Keep the article visible sooner; put the step number in the
+   card heading rather than making every paragraph pay for a number gutter. */
+@media (max-width:600px) {
+  html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero,
+  html[data-theme="dark"] .seller-editorial .page-hero.blog-hero {
+    padding:clamp(4.8rem,18.5vw,5.65rem) 1.15rem 1.6rem;
+  }
+  .seller-editorial .page-hero.blog-hero .breadcrumb {margin-bottom:.82rem;}
+  .seller-editorial .page-hero.blog-hero h1 {
+    font-size:clamp(1.83rem,8.25vw,2.19rem);line-height:1.09;
+    margin-bottom:.85rem;text-wrap:balance;
+  }
+  .seller-editorial .page-hero.blog-hero .hero-intro {
+    line-height:1.55;
+  }
+  html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero .blog-hero-overlay {
+    background:linear-gradient(0deg,#f7f9f3 0%,rgba(247,249,243,.96) 48%,rgba(247,249,243,.83) 69%,rgba(247,249,243,.09) 100%);
+  }
+  .seller-editorial .page-body .editorial-contents {
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.52rem;
+  }
+  .seller-editorial .page-body .editorial-contents a {
+    display:flex;align-items:center;min-height:44px;padding:.45rem .68rem;
+    white-space:normal;text-align:left;line-height:1.24;border-radius:.65rem;
+  }
+  .seller-editorial .page-body .seller-path ol::before,
+  .seller-editorial .page-body .decision-path ol::before {left:1.83rem;}
+  .seller-editorial .page-body :is(.path-item,.decision-step) {
+    grid-template-columns:minmax(0,1fr);gap:.65rem;
+  }
+  .seller-editorial .page-body .path-item:nth-child(n) :is(.path-card,.path-photo),
+  .seller-editorial .page-body .decision-step:nth-child(n) :is(.decision-card,.decision-photo) {
+    grid-column:1;
+  }
+  .seller-editorial .page-body :is(.path-card,.decision-card) {
+    padding:.92rem 1rem 1rem;
+  }
+  .seller-editorial .page-body :is(.path-card,.decision-card) h3 {
+    padding-inline-start:2.55rem;min-height:2.15rem;
+    display:flex;align-items:center;margin:0 0 .72rem;
+  }
+  .seller-editorial .page-body :is(.path-number,.decision-number) {
+    grid-column:1;justify-self:start;align-self:start;
+    margin:.97rem 0 0 .82rem;pointer-events:none;
+  }
+  .seller-editorial .page-body :is(.path-photo,.decision-photo) img {
+    height:auto;aspect-ratio:2.15;object-position:center 53%;
+  }
+  main:has(.sypb-blog-cards)>.page-hero {padding:3rem 1.25rem 1.7rem;}
+  main:has(.sypb-blog-cards)>.page-hero .hero-intro {margin-bottom:0;line-height:1.58;}
+  main:has(.sypb-blog-cards)>.page-body {padding:1.35rem 1.15rem 2.6rem;}
+}
