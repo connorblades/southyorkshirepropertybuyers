@@ -4337,3 +4337,18 @@ input:not([type="checkbox"]):not([type="radio"]), select, textarea { font-size: 
 .offer-page .enquiry-reassurance { font-size: .875rem; line-height: 1.5; }
 html[data-theme="dark"] .offer-page .page-hero a { color: #78d49d; }
 html[data-theme="dark"] :where(a, button, input, select, textarea, summary):focus-visible { outline-color: #78d49d; }
+
+/* Keep a small pointer bridge between a desktop menu label and its links. */
+@media(hover:hover) and (pointer:fine) {
+  .nav-item.open:has(> .dropdown)::after {
+    content:"";
+    position:absolute;
+    top:calc(100% - 2px);
+    left:50%;
+    width:max(100%,230px);
+    height:13px;
+    transform:translateX(-50%);
+    z-index:199;
+  }
+}
+.nav-item.nav-dismissed > .dropdown {visibility:hidden;opacity:0;pointer-events:none;}

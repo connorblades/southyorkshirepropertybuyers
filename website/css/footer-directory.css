@@ -121,3 +121,20 @@ footer.footer-directory .footer-directory__details .footer-directory__copyright 
   color:var(--green);
 }
 .footer-directory__offer-icon { flex:0 0 16px; }
+
+.footer-directory__links:has(.footer-directory__group--counties) {
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:clamp(.9rem,2.5vw,2rem);
+}
+@media(max-width:710px) {
+  .footer-directory__links:has(.footer-directory__group--counties) {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:1.4rem .9rem;
+  }
+  .footer-directory__links:has(.footer-directory__group--counties) .footer-directory__group:last-child {
+    grid-column:auto;
+    border-top:0;
+    padding-top:0;
+  }
+  .footer-directory__links:has(.footer-directory__group--counties) .footer-directory__group:last-child ul {display:block;}
+}

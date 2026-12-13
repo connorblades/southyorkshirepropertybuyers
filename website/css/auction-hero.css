@@ -1,0 +1,64 @@
+/* Auction hero only: retain the whole property photograph instead of filling
+   a wide banner by cropping the original. */
+.seller-editorial .page-hero.blog-hero.auction-fit-hero {
+  display: grid;
+  grid-template-areas: "copy" "photo";
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  row-gap: clamp(1.1rem, 4vw, 1.7rem);
+  text-align: start;
+  min-height: 0;
+  padding-block: clamp(1.6rem, 5vw, 3.1rem) clamp(1.6rem, 5vw, 3.1rem);
+  padding-inline: max(clamp(1.1rem, 4vw, 2.25rem), calc((100% - 64.25rem) / 2));
+  background: var(--footer-bg, #111a14);
+}
+
+html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero.auction-fit-hero {
+  padding-block: clamp(1.6rem, 5vw, 3.1rem) clamp(1.6rem, 5vw, 3.1rem);
+  background: #f7f9f3;
+}
+
+.seller-editorial .page-hero.blog-hero.auction-fit-hero .blog-hero-overlay {
+  display: none;
+}
+
+.seller-editorial .page-hero.blog-hero.auction-fit-hero .blog-hero-img {
+  grid-area: photo;
+  position: relative;
+  inset: auto;
+  display: block;
+  align-self: center;
+  justify-self: center;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: clamp(11rem, 55vw, 21rem);
+  object-fit: contain;
+  object-position: center;
+  border-radius: clamp(.7rem, 2vw, 1.15rem);
+  opacity: 1;
+}
+
+.seller-editorial .page-hero.blog-hero.auction-fit-hero .blog-hero-content {
+  grid-area: copy;
+  width: 100%;
+  max-width: 37rem;
+  margin: 0;
+  text-align: start;
+}
+
+.seller-editorial .page-hero.blog-hero.auction-fit-hero .blog-hero-content :is(.breadcrumb, h1, .hero-intro) {
+  margin-inline: 0;
+}
+
+@media (min-width: 760px) {
+  .seller-editorial .page-hero.blog-hero.auction-fit-hero {
+    grid-template-areas: "copy photo";
+    grid-template-columns: minmax(0, 1.04fr) minmax(0, 1fr);
+    column-gap: clamp(2rem, 4.5vw, 4rem);
+  }
+
+  .seller-editorial .page-hero.blog-hero.auction-fit-hero .blog-hero-img {
+    max-height: clamp(17rem, 32vw, 27rem);
+  }
+}

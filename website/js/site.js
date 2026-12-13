@@ -7,7 +7,7 @@
 (function () {
   'use strict';
 
-  /* ---- Nav dropdowns (hover + outside-click close) ---- */
+  /* ---- Desktop navigation: don't close while crossing into the menu. ---- */
   (function () {
     var items = document.querySelectorAll('.nav-item');
     if (!items.length) return;
@@ -15,22 +15,44 @@
       var dropdown = item.querySelector('.dropdown');
       if (!dropdown) return;
       var timer = null;
-      function open() {
+      function cancelClose() {
         clearTimeout(timer);
+        timer = null;
+      }
+      function close() {
+        cancelClose();
+        item.classList.remove('open');
+      }
+      function open() {
+        cancelClose();
         items.forEach(function (el) { if (el !== item) el.classList.remove('open'); });
+        item.classList.remove('nav-dismissed');
         item.classList.add('open');
       }
-      function scheduleClose() {
-        timer = setTimeout(function () { item.classList.remove('open'); }, 400);
+      function scheduleClose(event) {
+        if (event.relatedTarget && event.relatedTarget.nodeType && item.contains(event.relatedTarget)) return;
+        cancelClose();
+        timer = setTimeout(function () {
+          timer = null;
+          if (!item.matches(':hover') && !item.contains(document.activeElement)) close();
+        }, 240);
       }
       item.addEventListener('mouseenter', open);
       item.addEventListener('mouseleave', scheduleClose);
-      dropdown.addEventListener('mouseenter', function () { clearTimeout(timer); });
-      dropdown.addEventListener('mouseleave', scheduleClose);
+      dropdown.addEventListener('mouseenter', cancelClose);
+      item.addEventListener('focusin', open);
+      item.addEventListener('focusout', scheduleClose);
+      item.addEventListener('keydown', function (event) {
+        if (event.key !== 'Escape' || !item.classList.contains('open')) return;
+        event.preventDefault();
+        item.querySelector('a').focus();
+        close();
+        item.classList.add('nav-dismissed');
+      });
     });
-    document.addEventListener('click', function (e) {
-      if (!e.target.closest('.nav-item')) {
-        document.querySelectorAll('.nav-item').forEach(function (el) { el.classList.remove('open'); });
+    document.addEventListener('click', function (event) {
+      if (!event.target.closest('.nav-item')) {
+        items.forEach(function (item) { item.classList.remove('open'); });
       }
     });
   })();

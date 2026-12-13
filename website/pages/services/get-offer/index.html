@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/styles.css?v=46" />
+  <link rel="stylesheet" href="/css/styles.css?v=20261213k" />
   <link rel="stylesheet" href="/css/offer-page.css?v=20261110" />
   <style>
     #offerForm .offer-choice { display: flex; align-items: flex-start; gap: .6rem; margin: 0; cursor: pointer; }
@@ -70,7 +70,9 @@
 }
 </script>
   <link rel="stylesheet" href="/css/footer-layout.css?v=20261119a" />
-  <link rel="stylesheet" href="/css/footer-directory.css?v=20261213b">
+  <link rel="stylesheet" href="/css/footer-directory.css?v=20261213k">
+  <link rel="stylesheet" href="/css/reviews-offer-finish.css?v=20261213a" />
+  <link rel="stylesheet" href="/css/site-content-width.css?v=20261213k">
 </head>
 <body class="offer-layout">
 
@@ -197,7 +199,13 @@
 
 <main class="offer-page">
 
-  <div class="page-hero">
+  <div class="page-hero offer-hero--branded">
+    <svg class="offer-hero-backdrop" viewBox="0 0 440 266" width="440" height="266" fill="none" aria-hidden="true" focusable="false">
+      <path d="M2 220h436M25 250h390M51 189l53-43 53 43v31H51v-31Zm117-45 88-72 88 72v76H168v-76Zm168 46 46-38 46 38v30h-92v-30Z"/>
+      <path d="m152 156 104-84 104 84m-25-26V97h-25v13M220 220v-48h37v48m29-79h26v30h-26v-30Zm-8 54h37v25m-238-25h24v25m265-23h26v23"/>
+      <path d="M249 92V63h-22v11M108 146v-12H92v19M383 153v-21h-13v31"/>
+      <path d="M26 67h41M48 53h62M339 54h71M368 37h55"/>
+    </svg>
     <div class="breadcrumb"><a href="/">Home</a> &rsaquo; Get a Cash Offer</div>
     <h1>Request a cash offer for your house</h1>
     <p class="hero-intro">Start with your postcode. We will call you to understand the property and what you need. Your enquiry is free, with no obligation to accept an offer.</p>
@@ -320,7 +328,7 @@
       </ol>
     </div>
 
-    <div class="offer-questions">
+    <div class="offer-questions site-faq-reference">
       <h2>Common questions</h2>
       <div class="faq-list">
         <div class="faq-item">
@@ -398,15 +406,28 @@
           <li><a href="/sell-empty-house/">Selling an empty house</a></li>
         </ul>
       </div>
-      <div class="footer-directory__group">
-        <p class="footer-directory__heading">Areas we cover</p>
+      <div class="footer-directory__group footer-directory__group--towns">
+        <p class="footer-directory__heading">Towns and cities</p>
         <ul>
           <li><a href="/sell-house-fast-sheffield/">Sheffield</a></li>
           <li><a href="/sell-house-fast-rotherham/">Rotherham</a></li>
           <li><a href="/sell-house-fast-doncaster/">Doncaster</a></li>
           <li><a href="/sell-house-fast-barnsley/">Barnsley</a></li>
           <li><a href="/sell-house-fast-wakefield/">Wakefield</a></li>
-          <li><a href="/sell-house-fast-south-yorkshire/">South Yorkshire and nearby</a></li>
+          <li><a href="/sell-house-fast-chesterfield/">Chesterfield</a></li>
+          <li><a href="/sell-house-fast-worksop/">Worksop</a></li>
+          <li><a href="/sell-house-fast-retford/">Retford</a></li>
+          <li><a href="/sell-house-fast-mansfield/">Mansfield</a></li>
+          <li><a href="/sell-house-fast-gainsborough/">Gainsborough</a></li>
+        </ul>
+      </div>
+      <div class="footer-directory__group footer-directory__group--counties">
+        <p class="footer-directory__heading">Counties</p>
+        <ul>
+          <li><a href="/sell-house-fast-south-yorkshire/">South Yorkshire</a></li>
+          <li><a href="/sell-house-fast-derbyshire/">Derbyshire</a></li>
+          <li><a href="/sell-house-fast-nottinghamshire/">Nottinghamshire</a></li>
+          <li><a href="/sell-house-fast-lincolnshire/">Lincolnshire</a></li>
         </ul>
       </div>
       <div class="footer-directory__group">

@@ -1,0 +1,97 @@
+/* Wakefield's selling choices are a comparison, not a second set of steps. */
+.wakefield-desktop-review {
+  --wakefield-section-gap:clamp(2.25rem,4.9vw,3.8rem);
+  --wakefield-small-gap:clamp(1.1rem,2.2vw,1.65rem);
+}
+.wakefield-desktop-review > .sl-wrap {
+  padding-bottom:var(--wakefield-section-gap);
+}
+.wakefield-desktop-review .sl-hero {
+  padding-bottom:var(--wakefield-section-gap);
+}
+.wakefield-desktop-review > .sl-wrap > :is(.wakefield-guide,.sl-process,.sl-fair,.sl-faq,.sl-last,.wakefield-reads) {
+  margin:var(--wakefield-section-gap) 0 0;
+}
+.wakefield-desktop-review > .sl-wrap > :is(.wakefield-guide,.sl-process,.sl-faq) {
+  padding:0;
+}
+.wakefield-desktop-review .sl-process .section-header {
+  margin-bottom:0;
+}
+.wakefield-desktop-review .sl-process .how-steps {
+  margin-top:var(--wakefield-small-gap);
+}
+.wakefield-desktop-review .wakefield-guide p:last-child {
+  margin-bottom:0;
+}
+:is(.seller-editorial,.seller-blog-story).wakefield-reads .page-body .seller-reading {
+  margin:0;
+}
+.wakefield-desktop-review .wakefield-guide__routes {
+  gap:0;
+  margin-top:var(--wakefield-small-gap);
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+}
+.wakefield-desktop-review .wakefield-guide__routes > article {
+  padding:clamp(1rem,2vw,1.65rem);
+  border:0;
+  border-radius:0;
+  background:transparent;
+}
+.wakefield-desktop-review .wakefield-guide__routes > article:first-child {padding-inline-start:0;}
+.wakefield-desktop-review .wakefield-guide__routes > article:last-child {padding-inline-end:0;}
+.wakefield-desktop-review .wakefield-guide__routes > article + article {border-inline-start:1px solid var(--border);}
+.wakefield-desktop-review .wakefield-guide__routes article h3 {
+  margin:0;
+  color:var(--heading);
+  font-size:1.13rem;
+}
+.wakefield-desktop-review .wakefield-guide__routes article p {color:var(--body-text);}
+.wakefield-desktop-review .wakefield-route-marker {
+  display:grid;
+  inline-size:2.6rem;
+  block-size:2.6rem;
+  place-items:center;
+  border-radius:.55rem;
+  margin-bottom:.75rem;
+  background:rgba(39,174,96,.13);
+  color:#17623a;
+}
+.wakefield-desktop-review .wakefield-route-title {
+  min-block-size:2.8rem;
+  margin-bottom:.35rem;
+}
+.wakefield-desktop-review .wakefield-route-provider {
+  display:block;
+  margin-top:.2rem;
+  color:#17623a;
+  font-size:.78rem;
+  line-height:1.35;
+  font-weight:700;
+}
+html[data-theme="dark"] .wakefield-desktop-review :is(.wakefield-route-marker,.wakefield-route-provider) {
+  color:#a8e9bf;
+}
+@media (max-width:760px) {
+  .wakefield-desktop-review .wakefield-guide__routes > article {
+    display:grid;
+    grid-template-columns:2.6rem minmax(0,1fr);
+    gap:.375rem .75rem;
+    align-items:start;
+    padding:1.1rem 0;
+  }
+  .wakefield-desktop-review .wakefield-guide__routes > article + article {
+    border-inline-start:0;
+    border-top:1px solid var(--border);
+  }
+  .wakefield-desktop-review .wakefield-route-marker {
+    grid-row:1 / span 2;
+    margin:0;
+  }
+  .wakefield-desktop-review .wakefield-route-title {
+    min-block-size:0;
+    margin-bottom:0;
+  }
+  .wakefield-desktop-review .wakefield-guide__routes article p {grid-column:2;}
+}

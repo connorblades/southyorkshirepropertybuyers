@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/styles.css?v=46" />
+  <link rel="stylesheet" href="/css/styles.css?v=20261213k" />
   <link rel="stylesheet" href="/css/footer-layout.css?v=20261119a" />
   <link rel="icon" href="/images/favicon.png?v=4" type="image/png">
   <link rel="canonical" href="https://southyorkshirepropertybuyers.com/sell-my-house-quickly/">
@@ -253,9 +253,10 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
 @media(max-width:355px){ nav:has(.quick-mobile-enquiry) .nav-logo .logo-img {max-width:5.25rem;} }
 </style>
   <link rel="stylesheet" href="/css/paid-page-polish.css?v=20261213h">
-  <link rel="stylesheet" href="/css/footer-directory.css?v=20261213b">
+  <link rel="stylesheet" href="/css/footer-directory.css?v=20261213k">
   <link rel="stylesheet" href="/css/seller-reading.css?v=20261213b">
   <link rel="stylesheet" href="/css/seller-guide-visuals.css?v=20261213a">
+  <link rel="stylesheet" href="/css/site-content-width.css?v=20261213k">
 </head>
 <body class="sl-page">
 
@@ -384,7 +385,7 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
 <main class="seller-editorial" style="padding-top:64px">
 <article aria-labelledby="landing-title">
  <div class="page-hero blog-hero">
-  <img class="blog-hero-img" src="/images/real-properties/three-bedroom-semi-02.webp" alt="" fetchpriority="high" decoding="async" width="1600" height="1200">
+  <img draggable="false" class="blog-hero-img" src="/images/real-properties/three-bedroom-semi-02.webp" alt="" fetchpriority="high" decoding="async" width="1600" height="1200">
   <div class="blog-hero-overlay"></div>
   <div class="blog-hero-content">
    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Property guides</a></div>
@@ -395,6 +396,7 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
  <div class="page-body">
 
 <div class="quick-answer"><p><strong>If you need the money by a fixed date, ask about completion, not just how soon someone can make an offer.</strong> A direct buyer who uses their own funds can remove the buyer’s mortgage and onward chain, but your solicitor still needs to check the title and deal with any mortgage, lease or other restrictions. If the date can move, compare what you would get on the open market before taking a lower offer for speed.</p></div>
+<div class="seller-enquiry-link seller-enquiry-link--early"><span>Already decided to compare a direct sale? Start with your postcode.</span><a href="#seller-callback">Get a cash offer</a></div>
 <nav class="editorial-contents" aria-label="In this guide"><a href="#choose-route"><span class="guide-pictogram" data-shade="mid" aria-hidden="true"><svg class="guide-pictogram__icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v17M7 20h10M4 7h16M6 7l-3 6h6L6 7zm12 0-3 6h6l-3-6z"/></svg></span><span>Compare three routes</span></a><a href="#sale-stages"><span class="guide-pictogram" data-shade="mid" aria-hidden="true"><svg class="guide-pictogram__icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg></span><span>What takes the time?</span></a><a href="#understanding-title"><span class="guide-pictogram" data-shade="pale" aria-hidden="true"><svg class="guide-pictogram__icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 6 1.4 1.4L7 4.5M10 6h10M3 12h4m3 0h10M3 18h4m3 0h10"/></svg></span><span>Get ready now</span></a><a href="#common-questions"><span class="guide-pictogram" data-shade="pale" aria-hidden="true"><svg class="guide-pictogram__icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 1.8-2.9 2.1-2.9 4m0 3h.01"/></svg></span><span>Common questions</span></a></nav>
 <section class="editorial-section quick-route" id="choose-route" aria-labelledby="quick-route-title">
  <div class="quick-section-intro"><span class="quick-kicker">Choosing a route</span><h2 id="quick-route-title">What are you prepared to trade for speed?</h2><p>Start with the date that matters to you. The time it takes depends on the house, the buyer and the work your solicitors need to do.</p></div>
@@ -421,17 +423,18 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
   <div><dt>It’s leasehold</dt><dd>Find the lease and the managing agent or freeholder’s details. Ask early how to obtain the management information; don’t assume a cash buyer can skip it.</dd></div>
   <div><dt>There’s been building work or more than one person owns it</dt><dd>Locate any approvals and tell your solicitor who owns it and who can sign. If it’s inherited, tell them what stage probate is at.</dd></div>
  </dl><p><a href="https://www.gov.uk/selling-a-home/preparing-to-sell">GOV.UK’s preparation checklist</a></p></div>
- <figure><img src="/images/real-properties/terrace-01.webp" alt="Front of a terraced home" loading="lazy" decoding="async" width="1200" height="1600" data-format="portrait"></figure>
+ <figure><img draggable="false" src="/images/real-properties/terrace-01.webp" alt="Front of a terraced home" loading="lazy" decoding="async" width="1200" height="1600" data-format="portrait"></figure>
 </section>
 <span id="how" class="editorial-anchor"></span>
 <section class="editorial-worked quick-worked" id="auction-about" aria-labelledby="quick-worked-title">
  <div><span class="quick-kicker">Compare the money you’d keep</span><h2 id="quick-worked-title">Is a lower offer really costing you the difference?</h2><p>Compare what you’d keep, not just the asking price. Write down the offers, then subtract any agent fees, work the house needs and what it costs you to keep it while you wait. Compare both options on the same basis before you decide.</p></div>
 
 </section>
+<div class="seller-enquiry-link seller-enquiry-link--mid"><span>If timing is the deciding factor, tell us when you need to move. We’ll look at the property before saying what’s possible.</span><a href="#seller-callback">Get a cash offer</a></div>
 
   <section class="seller-extra-reading" aria-labelledby="seller-next-step-1"><h2 id="seller-next-step-1">If you already have a buyer, find out what is actually holding them up</h2><p>Before starting again, ask your agent or solicitor for one clear update: what is missing, who can supply it and when can they report back? A buyer waiting for you to send a document is a different problem from a buyer who still has a home to sell. The first might be worth fixing. The second could leave you waiting on a sale you cannot influence.</p><p>Give yourself a point to review the position. If there is still no clear next step, compare another route before giving up the one you have. If the hold-up is on your side, ask whether changing buyer would help at all.</p></section>
   <section class="seller-extra-reading" aria-labelledby="seller-next-step-2"><h2 id="seller-next-step-2">Plan for handing over the keys as well as getting an offer</h2><p>Think about where you’ll go, what needs moving and who else has to be ready. If you are buying another home, ask whether those plans depend on this sale finishing first. If you need time to clear belongings or find somewhere to stay, tell the buyer before anyone starts working towards a date.</p><p>Keep a fallback for plans that are expensive to change. You can get removal quotes or check temporary storage without committing to a booking. A quick sale only helps if the handover works for you as well as the buyer.</p></section>
-  <section id="common-questions" class="sl-section sl-faq plr-faq"><h2>Questions you may have</h2><details><summary>How soon could you make an offer?</summary><p>We’ll look at the property first and tell you when we expect to come back to you. If we can make an offer, we’ll put it in writing. Agreeing a completion date comes later.</p></details><details><summary>Will I get the same price as on the open market?</summary><p>Not necessarily. Compare what you would keep after fees and costs, and how reliably each option can fit your plans.</p></details><details><summary>Must I fix or clear it first?</summary><p>No. Tell us the house’s current condition and anything you think we should know. There’s no need to do work just to ask.</p></details><details><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details></section>
+  <section id="common-questions" class="sl-section sl-faq plr-faq site-faq-reference"><span class="section-label site-faq-kicker">Common questions</span><h2>Frequently asked questions.</h2><div class="site-faq-native"><details name="site-faq-1"><summary>How soon could you make an offer?</summary><p>We’ll look at the property first and tell you when we expect to come back to you. If we can make an offer, we’ll put it in writing. Agreeing a completion date comes later.</p></details><details name="site-faq-1"><summary>Will I get the same price as on the open market?</summary><p>Not necessarily. Compare what you would keep after fees and costs, and how reliably each option can fit your plans.</p></details><details name="site-faq-1"><summary>Must I fix or clear it first?</summary><p>No. Tell us the house’s current condition and anything you think we should know. There’s no need to do work just to ask.</p></details><details name="site-faq-1"><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details name="site-faq-1"><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details name="site-faq-1"><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details></div></section>
 
   <section class="seller-offer-steps" aria-labelledby="seller-offer-steps-title">
   <h2 id="seller-offer-steps-title">What happens when you enquire</h2>
@@ -451,15 +454,20 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
     <h2 id="suggested-reads-title">Suggested reads</h2>
     <ul class="seller-reading-grid">
     <li><a class="seller-reading-card" href="/cash-buyer-vs-estate-agent/">
-      <span class="seller-reading-card__photo"><img src="/images/related/three-bedroom-semi-01.jpg" width="640" height="853" alt="" loading="lazy" decoding="async"></span>
+      <span class="seller-reading-card__photo"><img draggable="false" src="/images/related/three-bedroom-semi-01.jpg" width="640" height="853" alt="" loading="lazy" decoding="async"></span>
       <span class="seller-reading-card__copy"><span class="seller-reading-card__title">Cash buyer or estate agent? <svg class="seller-topic-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v17M7 20h10M4 7h16M6 7l-3 6h6L6 7zm12 0-3 6h6l-3-6z"/></svg></span><span class="seller-reading-card__description">Compare how the two routes work and what to weigh up before choosing.</span></span>
     </a></li>
     <li><a class="seller-reading-card" href="/sell-house-that-needs-repairs/">
-      <span class="seller-reading-card__photo"><img src="/images/related/property-needing-repairs.jpg" width="640" height="480" alt="" loading="lazy" decoding="async"></span>
+      <span class="seller-reading-card__photo"><img draggable="false" src="/images/related/property-needing-repairs.jpg" width="640" height="480" alt="" loading="lazy" decoding="async"></span>
       <span class="seller-reading-card__copy"><span class="seller-reading-card__title">Should I do repairs before selling? <svg class="seller-topic-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4a5 5 0 0 0-5.6 6.4l-5.1 5.1a2.4 2.4 0 0 0 3.4 3.4l5.1-5.1A5 5 0 0 0 18.2 8l-3.1 3.1-2.8-2.8L15.4 5z"/></svg></span><span class="seller-reading-card__description">Decide what’s worth doing and when it makes sense to sell as it stands.</span></span>
     </a></li>
     </ul>
   </section>
+<section class="closing-offer" aria-label="Cash offer enquiry" data-sypb-motion>
+  <div class="closing-offer__mark"><svg viewBox="0 0 176 94" fill="none" aria-hidden="true" focusable="false"><path d="M14 82h146m-56-16 26-25m-16 15 8 8m3-18 8 8M75 68l35-35m-2 1a17 17 0 1 1 24 24L96 76H75z"/><circle cx="120" cy="45" r="4"/><path d="M45 19h30m-42 9h28M19 41h35m-28 11h18"/></svg></div>
+  <div class="closing-offer__copy"><h2>Would a direct offer help you decide?</h2><p>Start with your postcode. We’ll look at the property before deciding whether we can make an offer.</p></div>
+  <a class="btn-primary closing-offer__link" href="#seller-callback">Get a cash offer</a>
+</section>
  </div>
 </article>
 </main>
@@ -498,15 +506,28 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
           <li><a href="/sell-empty-house/">Selling an empty house</a></li>
         </ul>
       </div>
-      <div class="footer-directory__group">
-        <p class="footer-directory__heading">Areas we cover</p>
+      <div class="footer-directory__group footer-directory__group--towns">
+        <p class="footer-directory__heading">Towns and cities</p>
         <ul>
           <li><a href="/sell-house-fast-sheffield/">Sheffield</a></li>
           <li><a href="/sell-house-fast-rotherham/">Rotherham</a></li>
           <li><a href="/sell-house-fast-doncaster/">Doncaster</a></li>
           <li><a href="/sell-house-fast-barnsley/">Barnsley</a></li>
           <li><a href="/sell-house-fast-wakefield/">Wakefield</a></li>
-          <li><a href="/sell-house-fast-south-yorkshire/">South Yorkshire and nearby</a></li>
+          <li><a href="/sell-house-fast-chesterfield/">Chesterfield</a></li>
+          <li><a href="/sell-house-fast-worksop/">Worksop</a></li>
+          <li><a href="/sell-house-fast-retford/">Retford</a></li>
+          <li><a href="/sell-house-fast-mansfield/">Mansfield</a></li>
+          <li><a href="/sell-house-fast-gainsborough/">Gainsborough</a></li>
+        </ul>
+      </div>
+      <div class="footer-directory__group footer-directory__group--counties">
+        <p class="footer-directory__heading">Counties</p>
+        <ul>
+          <li><a href="/sell-house-fast-south-yorkshire/">South Yorkshire</a></li>
+          <li><a href="/sell-house-fast-derbyshire/">Derbyshire</a></li>
+          <li><a href="/sell-house-fast-nottinghamshire/">Nottinghamshire</a></li>
+          <li><a href="/sell-house-fast-lincolnshire/">Lincolnshire</a></li>
         </ul>
       </div>
       <div class="footer-directory__group">
@@ -547,7 +568,7 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
   </div>
 </div>
 
-<script defer src="/js/site.js?v=49"></script>
+<script defer src="/js/site.js?v=51"></script>
 <script defer src="/js/helper.js?v=46"></script>
 <script defer src="/js/animations.js?v=45"></script>
 
@@ -563,5 +584,6 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
 <script id="quick-sale-motion">
 (()=>{if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;const root=document.querySelector(".quick-stages");if(!root)return;const o=new IntersectionObserver(entries=>entries.forEach(e=>e.target.classList.toggle("quick-on",e.isIntersecting)),{threshold:.5});root.querySelectorAll("li").forEach(el=>o.observe(el));})();
 </script>
+<script src="/js/seller-motion.js?v=20261213a" defer></script>
 </body>
 </html>
