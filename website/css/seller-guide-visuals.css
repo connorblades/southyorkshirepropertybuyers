@@ -1,0 +1,78 @@
+/* On-page wayfinding uses the same three greens as the homepage process. */
+.guide-pictogram {
+  display:inline-grid;place-items:center;flex:0 0 1.65rem;
+  width:1.65rem;height:1.65rem;border-radius:50%;
+  background:rgba(39,174,96,.08);color:var(--green);
+}
+.guide-pictogram[data-shade="mid"] {background:rgba(39,174,96,.18);}
+html[data-theme="dark"] .guide-pictogram {color:#a8e9bf;}
+.guide-pictogram[data-shade="deep"] {background:#1a6b40;color:#fff;}
+html[data-theme="dark"] .guide-pictogram[data-shade="deep"] {color:#fff;}
+.guide-pictogram__icon {display:block;flex:none;}
+.seller-editorial .page-body .editorial-contents a {
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.seller-editorial .page-body .editorial-contents a>.guide-pictogram {margin-inline-start:-.16rem;}
+.seller-editorial .page-body .editorial-contents a>span:last-child {min-width:0;}
+.paid-guide-start a {align-items:center;}
+.situation-guide-links strong .seller-topic-icon {
+  box-sizing:content-box;background:rgba(39,174,96,.15);padding:.21rem;border-radius:50%;flex-basis:17px;
+}
+.seller-reading-card__title .seller-topic-icon {
+  box-sizing:content-box;background:rgba(39,174,96,.12);padding:.18rem;border-radius:50%;
+}
+.seller-reading-grid li:nth-of-type(even) .seller-reading-card__title .seller-topic-icon {background:rgba(39,174,96,.22);}
+html[data-theme="dark"] :is(.situation-guide-links,.seller-reading-card__title) .seller-topic-icon {color:#a8e9bf;}
+.sl-benefits li>.guide-pictogram {margin-top:.03rem;}
+.simple-landing .sl-guides a:has(.guide-pictogram) {display:inline-flex;gap:.38rem;align-items:center;}
+.simple-landing .sl-process .how-step:nth-child(3) :is(h3,strong,p) {color:#fff;}
+.simple-landing .sl-process .how-step:nth-child(3) strong {color:#99efbd;}
+main h2:has(>.guide-pictogram) {display:flex;gap:.45rem;align-items:center;}
+main h2>.guide-pictogram {flex-basis:1.85rem;width:1.85rem;height:1.85rem;}
+/* Keep each milestone's shade even while the scroll marker is active. */
+.seller-editorial .quick-stages li {--milestone-bg:#e4f3e9;--milestone-ink:#1c6b40;}
+.seller-editorial .quick-stages li:nth-child(2) {--milestone-bg:#cce8d6;}
+html[data-theme="dark"] .seller-editorial .quick-stages li {--milestone-bg:#1b3226;--milestone-ink:#a8e9bf;}
+html[data-theme="dark"] .seller-editorial .quick-stages li:nth-child(2) {--milestone-bg:#254c37;}
+.seller-editorial .quick-stages li:nth-child(3),
+html[data-theme="dark"] .seller-editorial .quick-stages li:nth-child(3) {--milestone-bg:#1a6b40;--milestone-ink:#fff;}
+.seller-editorial .quick-stages li .quick-dot.quick-pictogram,
+.seller-editorial .quick-stages li.quick-on .quick-dot.quick-pictogram {
+  background:var(--milestone-bg);color:var(--milestone-ink);
+}
+.seller-editorial .quick-stages li.quick-on .quick-dot.quick-pictogram {box-shadow:0 0 0 2px var(--green-border);}
+.seller-editorial .quick-stages::before {background:var(--green-border);}
+.seller-editorial .page-body .guide-mini-checklist {
+  display:flex;flex-wrap:wrap;gap:.5rem;margin:.7rem 0 1rem;padding:0;list-style:none;
+}
+.seller-editorial .page-body .guide-mini-checklist li {
+  display:flex;align-items:center;gap:.42rem;min-height:2.25rem;margin:0;padding:.28rem .54rem;
+  background:var(--surface-card);border:1px solid var(--border);border-radius:.5rem;
+  font-size:.89rem;font-weight:600;color:var(--heading);
+}
+@media (max-width:350px) {
+  .seller-editorial .page-body .editorial-contents a {gap:.25rem;padding-inline:.42rem;}
+  .seller-editorial .page-body .editorial-contents a>.guide-pictogram {
+    flex-basis:1.3rem;width:1.3rem;height:1.3rem;margin-inline-start:0;
+  }
+}
+@media (prefers-reduced-motion:no-preference) and (hover:hover) {
+  .editorial-contents a .guide-pictogram {transition:transform .22s ease-out;}
+  .editorial-contents a:hover .guide-pictogram,.editorial-contents a:focus-visible .guide-pictogram {transform:translateY(-2px);}
+}
+@media (prefers-reduced-motion:no-preference) {
+  @supports (animation-timeline:view()) {
+    .seller-editorial .quick-stages::before {
+      transform-origin:left center;animation:guide-connector linear both;
+      animation-timeline:view(block);animation-range:entry 0% cover 23%;
+    }
+    @media(max-width:760px) {
+      .seller-editorial .quick-stages::before {transform-origin:top center;animation-name:guide-connector-mobile;}
+    }
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .seller-editorial .quick-stages::before {animation:none;transform:none;}
+}
+@keyframes guide-connector {from {transform:scaleX(.3);} to {transform:scaleX(1);}}
+@keyframes guide-connector-mobile {from {transform:scaleY(.3);} to {transform:scaleY(1);}}
