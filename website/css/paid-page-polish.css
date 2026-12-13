@@ -108,7 +108,7 @@
   .seller-editorial .page-body details>summary::after {transition:transform .2s ease;}
   .seller-editorial .page-body details[open]>:not(summary) {animation:paid-answer-in .24s ease-out both;}
   .seller-editorial .page-body :is(.editorial-section,.modern-cases,.quick-route-grid)>:target,
-  .seller-editorial .page-body :is(section,h2,h3):target {animation:paid-target-accent .8s ease-out both;}
+  .seller-editorial .page-body :is(section,h2,h3,.modern-case):target {animation:paid-target-accent .8s ease-out both;}
   @supports (animation-timeline:view()) {
     .seller-editorial .page-body figure:not(.path-photo) img {
       animation:paid-photo-in linear both;
