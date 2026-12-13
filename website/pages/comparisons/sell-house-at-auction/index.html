@@ -109,6 +109,99 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
 </style>
 <link rel="stylesheet" href="/css/auction-landing-refresh.css?v=20261211">
 <link rel="stylesheet" href="/css/auction-desktop-revision.css?v=20261212f">
+<style id="seller-editorial-layout">
+.seller-editorial .page-hero.blog-hero { padding: clamp(3.1rem,7vw,6rem) 1.25rem clamp(2.8rem,5.2vw,4.7rem); }
+.seller-editorial .blog-hero-img { object-position:center 43%; opacity:.64; }
+.seller-editorial .blog-hero-overlay { background:linear-gradient(0deg,rgba(11,25,15,.86),rgba(11,25,15,.48)); }
+.seller-editorial .blog-hero-content { max-width: 910px; }
+.seller-editorial .page-hero h1 { max-width:100%;font-size:clamp(2.1rem,5.2vw,4.1rem);letter-spacing:-.045em;line-height:1.05; }
+.seller-editorial .page-hero .hero-intro { margin-bottom:0;color:#fff; }
+.seller-editorial .page-hero .breadcrumb a { color:#fff; }
+.seller-editorial .page-body { width:100%;max-width:1100px;padding:clamp(1.5rem,4vw,3.25rem) clamp(1.1rem,4vw,2.25rem) 3rem; }
+.seller-editorial .page-body p, .seller-editorial dd, .seller-editorial ol { font-size:1rem;line-height:1.72; }
+.seller-editorial .page-body a:not(.btn-primary) { text-decoration:underline;text-underline-offset:.18em; }
+.seller-editorial .quick-answer,.seller-editorial .editorial-worked { background:var(--surface-alt,#f0f3f0);border-left:4px solid var(--green,#1c6b40);padding:1.05rem clamp(1rem,3vw,1.55rem);margin:0 0 1.35rem;border-radius:8px; }
+.seller-editorial .quick-answer p,.seller-editorial .editorial-worked p { margin:0; }
+.seller-editorial .editorial-contents { display:flex;flex-wrap:wrap;gap:.6rem 1.55rem;border-bottom:1px solid var(--border);padding:.4rem 0 1.1rem; }
+.seller-editorial .editorial-section { padding:clamp(1.85rem,4vw,3.3rem) 0 0;scroll-margin-top:92px; }
+.seller-editorial .editorial-section>h2 { margin:0 0 1.1rem;font-size:clamp(1.55rem,2.65vw,2.25rem);letter-spacing:-.025em;line-height:1.22; }
+.seller-editorial .editorial-split { display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(1.3rem,4.5vw,3.5rem);align-items:start; }
+.seller-editorial .editorial-split h3:first-child,.seller-editorial .editorial-worked h3 { margin-top:0; }
+.seller-editorial .editorial-checks { padding:1.25rem;border:1px solid var(--border);border-radius:12px;background:var(--surface-card,var(--bg)); }
+.seller-editorial ol { padding-left:1.3rem; }
+.seller-editorial .editorial-checks p { margin:1rem 0 0;font-size:.92rem; }
+.seller-editorial .editorial-options { border-top:1px solid var(--border);margin:1.15rem 0 1.55rem; }
+.seller-editorial .editorial-options>div { display:grid;grid-template-columns:minmax(12rem,1fr) minmax(0,2.45fr);gap:1rem;padding:1rem 0;border-bottom:1px solid var(--border); }
+.seller-editorial dt { font-weight:700;color:var(--heading);padding-top:.21rem; }
+.seller-editorial dd { margin:0;color:var(--body-text); }
+.seller-editorial .editorial-worked { margin:0; }
+.seller-editorial .auction-guide-wrap { margin-top:1.25rem; }
+.seller-editorial .auction-faq .section-inner { padding:0; }
+.seller-editorial .auction-faq .section-header { margin:0 0 1rem;text-align:left; }
+.seller-editorial .auction-faq .faq-list { width:100%;max-width:none;margin:0; }
+.seller-editorial .auction-faq { scroll-margin-top:92px;margin-top:1.45rem;padding:clamp(1.1rem,3vw,1.6rem);border-radius:12px; }
+.seller-editorial .auction-callback { margin:1.5rem 0 0;padding:clamp(1.05rem,3vw,1.75rem);scroll-margin-top:90px;background:var(--surface-alt,#f0f3f0);border:1px solid var(--border);border-radius:12px; }
+.seller-editorial .auction-callback h2 { margin-top:0; }
+.seller-editorial .auction-callback .sl-note { margin:0; }
+.seller-editorial .related-links { margin-top:1.5rem; }
+.seller-editorial ~ #sypb-sticky-cta { display:none; }
+@media(max-width:680px){
+ .seller-editorial .blog-hero-img { object-position:center 38%; }
+ .seller-editorial .editorial-split,.seller-editorial .editorial-options>div { grid-template-columns:1fr;gap:.45rem; }
+ .seller-editorial .editorial-split { gap:1rem; }
+ .seller-editorial .editorial-options>div { padding:.65rem 0 .85rem; }
+}
+
+.seller-editorial .sl-faq { margin-top:1.5rem;padding:1.25rem clamp(1rem,3vw,1.6rem);border-radius:12px;background:var(--surface-alt,#f0f3f0);scroll-margin-top:92px; }
+.seller-editorial .sl-faq h2 { margin:.1rem 0 .75rem; }
+.seller-editorial .sl-faq details { margin:.5rem 0;padding:.7rem .8rem; }
+.seller-editorial .sl-faq details p { margin:.65rem 0 0; }
+.seller-editorial .auction-callback .sl-form { margin:.85rem 0; }
+.seller-editorial .page-body a.btn-primary { text-decoration:none; }
+.seller-editorial .editorial-anchor { scroll-margin-top:92px; }
+</style>
+
+<style id="seller-editorial-refinement">
+.seller-editorial .quick-answer,.seller-editorial .editorial-worked { border:1px solid var(--border); border-radius:18px; background:var(--surface-alt,#edf2ec); }
+.seller-editorial .editorial-contents { gap:.5rem .7rem; }
+.seller-editorial .editorial-contents a { border:1px solid var(--border); padding:.42rem .82rem; border-radius:999px; text-decoration:none!important; font-size:.91rem; }
+.seller-editorial .editorial-contents a:focus-visible,.seller-editorial .editorial-contents a:hover { background:var(--surface-alt,#edf2ec); text-decoration:underline!important; }
+html:not([data-theme="dark"]) .seller-editorial .blog-hero-img {opacity:1;object-position:center 43%;}
+html:not([data-theme="dark"]) .seller-editorial .blog-hero-overlay {background:linear-gradient(90deg,rgba(247,249,243,.99) 0%,rgba(247,249,243,.97) 36%,rgba(247,249,243,.83) 56%,rgba(247,249,243,.18) 78%,transparent 100%);}
+html:not([data-theme="dark"]) .seller-editorial .page-hero .blog-hero-content {max-width:1100px;color:#15281c;}
+html:not([data-theme="dark"]) .seller-editorial .page-hero h1 {max-width:11.6em;color:#14271b;}
+html:not([data-theme="dark"]) .seller-editorial .page-hero .hero-intro {max-width:34em;color:#243c2e;}
+html:not([data-theme="dark"]) .seller-editorial .page-hero .breadcrumb,html:not([data-theme="dark"]) .seller-editorial .page-hero .breadcrumb a {color:#23452f;}
+.seller-editorial .seller-path {margin:clamp(2.4rem,7vw,5rem) 0;scroll-margin-top:6rem;}
+.seller-editorial .seller-path h2 {margin:0 0 1.4rem;font-size:clamp(1.6rem,3.2vw,2.5rem);line-height:1.16;letter-spacing:-.035em;}
+.seller-editorial .seller-path ol {padding:0;margin:0;list-style:none;position:relative;display:grid;gap:clamp(1rem,3vw,2rem);}
+.seller-editorial .seller-path ol::before {content:"";position:absolute;left:50%;top:1.65rem;bottom:2.6rem;width:2px;transform:translateX(-50%);background:var(--border,#cfddd2);}
+.seller-editorial .seller-path .path-item {display:grid;grid-template-columns:minmax(0,1fr) 3.25rem minmax(0,1fr);position:relative;gap:clamp(.65rem,3vw,2.2rem);align-items:start;}
+.seller-editorial .path-card {padding:1.15rem 1.25rem;background:var(--surface-card,var(--bg,#fff));border:1px solid var(--border);border-radius:18px;grid-row:1;grid-column:1;transition:border-color .28s ease,box-shadow .28s ease;}
+.seller-editorial .path-item:nth-child(even) .path-card {grid-column:3;}
+.seller-editorial .path-card h3 {margin:0 0 .35rem;font-size:1.1rem;line-height:1.3;}
+.seller-editorial .path-card p {margin:0;}
+.seller-editorial .path-number {grid-column:2;grid-row:1;z-index:1;display:grid;place-items:center;width:2.6rem;height:2.6rem;justify-self:center;margin-top:.65rem;border:1px solid #43765a;border-radius:50%;background:#e1efe4;color:#173c28;font:700 1rem/1 inherit;font-weight:700;transition:background .3s,color .3s,transform .3s;}
+.seller-editorial .path-item.is-current .path-number {color:white;background:#20603b;transform:scale(1.13);}
+.seller-editorial .path-item.is-current .path-card {border-color:#689e76;box-shadow:0 8px 22px rgba(24,73,42,.10);}
+.seller-editorial .path-photo {margin:0;grid-column:3;grid-row:1;border-radius:18px;overflow:hidden;align-self:center;}
+.seller-editorial .path-item:nth-child(even) .path-photo {grid-column:1;}
+.seller-editorial .path-photo img {width:100%;height:clamp(8rem,13vw,12rem);object-fit:cover;object-position:center 46%;display:block;}
+.seller-editorial .path-photo figcaption {font-size:.8rem;color:var(--body-text);padding:.32rem 0 0;}
+@media(max-width:680px){
+html:not([data-theme="dark"]) .seller-editorial .blog-hero-img {object-position:center 36%;}
+html:not([data-theme="dark"]) .seller-editorial .blog-hero-overlay {background:linear-gradient(0deg,rgba(247,249,243,.99) 0%,rgba(247,249,243,.96) 45%,rgba(247,249,243,.74) 61%,rgba(247,249,243,.15) 92%);}
+html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-top:clamp(6.7rem,30vw,8.1rem);padding-bottom:2.1rem;}
+.seller-editorial .seller-path ol::before {left:1.1rem;}
+.seller-editorial .seller-path .path-item {grid-template-columns:2.2rem minmax(0,1fr);gap:.75rem;}
+.seller-editorial .seller-path .path-card,.seller-editorial .seller-path .path-item:nth-child(even) .path-card {grid-column:2;}
+.seller-editorial .seller-path .path-number {grid-column:1;width:2.05rem;height:2.05rem;}
+.seller-editorial .seller-path .path-photo,.seller-editorial .seller-path .path-item:nth-child(even) .path-photo {grid-row:2;grid-column:2;}
+}
+@media(prefers-reduced-motion:reduce){
+.seller-editorial .path-number,.seller-editorial .path-card {transition:none!important;transform:none!important;}
+}
+</style>
 </head>
 <body class="sl-page">
 
@@ -235,68 +328,27 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
   <a href="/get-offer/" class="mobile-cta">Request a callback</a>
 </div>
 
-<main class="simple-landing auction-page auction-desktop-revision">
-<section class="sl-hero auction-hero" aria-labelledby="landing-title">
-  <div>
-    <span class="sl-label">Before you put your house into auction</span>
-    <h1 id="landing-title">Thinking of selling your house at auction?</h1>
-    <p>Before you agree a reserve or sign with an auctioneer, work out what you could keep after fees and when you’d commit. Compare traditional auction, the modern method and a direct cash offer.</p>
-    <div class="auction-hero-actions"><a class="btn-primary auction-main-cta" href="/get-offer/">Discuss a direct cash offer</a><a href="#auction-options">Compare selling routes</a></div>
+<main class="seller-editorial" style="padding-top:64px">
+<article aria-labelledby="landing-title">
+ <div class="page-hero blog-hero">
+  <img class="blog-hero-img" src="/images/real-properties/terrace-01.webp" alt="" width="1200" height="1600" fetchpriority="high" decoding="async">
+  <div class="blog-hero-overlay"></div>
+  <div class="blog-hero-content">
+   <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Property guides</a></div>
+   <h1 id="landing-title">Should I sell my house at auction?</h1>
+   <p class="hero-intro">Compare the price you keep, the time it takes and when you commit.</p>
   </div>
-  <figure class="sl-photo"><img src="/images/real-properties/terrace-01.webp" alt="Stone-fronted terraced home" width="1200" height="1600" fetchpriority="high" decoding="async"><figcaption>A stone terrace from our local property photos</figcaption></figure>
-</section>
-<div class="sl-wrap">
-<div class="auction-section-nav" role="navigation" aria-label="On this page"><ul><li><a href="#auction-options">Compare the routes</a></li><li><a href="#auction-listed">Already listed?</a></li><li><a href="#auction-about">How we buy</a></li><li><a href="#auction-faq">Common questions</a></li><li><a href="#auction-callback">Request a callback</a></li></ul></div>
-
-<section class="auction-band" id="auction-options" aria-labelledby="auction-options-title">
-  <span class="sl-label">Before you sign with an auctioneer</span>
-  <h2 id="auction-options-title">Compare your three selling options</h2>
-  <div class="auction-seller-answer"><h3>What should I check before putting my house into auction?</h3><p>Ask for the reserve, the lowest price you’d agree to accept, and a written breakdown of the fees. Check which costs are due even if the house doesn’t sell or you change your mind. The guide price is there to attract bids. It doesn’t tell you how much you’ll receive.</p><p>Find out when both sides are committed and when completion is due. If you’re also considering a direct sale, compare the amount you’d actually keep and the date you could move, rather than just the headline price.</p></div>
-<div class="auction-route-grid">
-    <article class="auction-tile"><span class="auction-tile-index" aria-hidden="true">01</span><h3>Traditional auction</h3><p>If the reserve is met, the winning bid normally commits both sides under the auction conditions. Ask for the completion deadline, seller charges and what happens if there’s no sale.</p></article>
-    <article class="auction-tile"><span class="auction-tile-index" aria-hidden="true">02</span><h3>Modern method of auction</h3><p>The buyer usually signs a reservation before contracts exchange. Check the reservation deadline, who pays the fee and what happens if the buyer withdraws. A reservation is not a completed sale.</p></article>
-    <article class="auction-tile"><span class="auction-tile-index" aria-hidden="true">03</span><h3>Direct cash sale</h3><p>Get a written price, conditions and proposed timing to compare. A direct offer may be below an open-market estimate, so weigh what you would receive against the time and uncertainty of further marketing.</p></article>
-  </div>
-  <p class="auction-links"><a href="/guides/sell-house-chain-fell-through/#compare-sale-options">Compare your own figures without sharing your details</a></p>
-</section>
-<section class="auction-band auction-stage-callout" id="auction-listed" aria-labelledby="auction-listed-title">
-  <div>
-    <span class="sl-label">If your property is already listed</span>
-    <h2 id="auction-listed-title">Has your auction or sale stalled?</h2>
-    <p>Ask your auctioneer or solicitor to confirm what still applies before you agree another sale. If your auction has ended or a buyer has pulled out, the next step depends on where the sale got to.</p>
-  </div>
-  <div class="auction-stage-check">
-    <h3>Three things to ask for</h3>
-    <ul><li>A copy of your current agreement</li><li>Any exclusivity terms or withdrawal fee</li><li>Confirmation of where the buyer is in the process</li></ul>
-    <p class="auction-links"><a href="/house-not-sold-at-auction/#auction-next-steps">See what to do if your auction has stalled or ended</a></p>
-  </div>
-</section>
-
-<section class="auction-band auction-story" id="auction-about" aria-labelledby="auction-about-title">
-  <div class="auction-story-photo"><img src="/images/real-properties/three-bedroom-semi-01.webp" alt="A semi-detached home from our local property photos" loading="lazy" decoding="async"></div>
-  <div class="auction-story-copy">
-  <span class="sl-label">A bit about us</span>
-  <h2 id="auction-about-title">We’re South Yorkshire Property Buyers</h2>
-  <p>We started South Yorkshire Property Buyers to give local homeowners another way to sell when the usual routes weren’t working. A buyer might have pulled out, or a house that needs work might have sat at auction without a bid. We’re a small, independent house-buying company and we look at homes as they stand.</p>
-  <p>We buy with our own cash, so there’s no mortgage lender and we don’t require our own searches or surveys. The usual legal work still applies, and you can take your own solicitor’s advice. If we make an offer, we set out the price and any conditions in writing before you commit. We don’t use surveys to bargain down the agreed price later.</p>
-  <p class="auction-links"><a href="/about/">More about our team and how we buy</a><a href="/reviews/">Read what sellers have said</a></p>
-  </div>
-</section>
-
-<section class="auction-band auction-callback" id="auction-callback" aria-labelledby="auction-callback-title">
-  <div>
-    <span class="sl-label">If you’d like another option to compare</span>
-    <h2 id="auction-callback-title">Talk to us about a direct cash offer</h2>
-    <p>On the call we’ll ask about the property, what you’re considering and when you need to sell. If we can buy it, we’ll explain any offer in writing. In straightforward cases, we may be able to make an offer the same day once we have the details.</p>
-  </div>
-  <div class="auction-callback-card">
-    <p><strong>Start with the property postcode.</strong> Then tell us about the property and how to contact you.</p>
-    <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required><button class="btn-primary" type="submit">Continue to request a callback</button></form>
-    <p class="sl-note">It’s free to ask and there’s no obligation to accept an offer.</p>
-  </div>
-</section>
-
-<section class="faq-section auction-faq" id="auction-faq" aria-labelledby="auction-faq-title">
+ </div>
+ <div class="page-body">
+  <div class="quick-answer"><p>Auction can work if there are buyers for the house as it stands and you’re happy with the reserve. Before you sign, get the fees, unsold charges and contract terms in writing. Compare them with an estate agent or a direct offer.</p></div>
+  <div class="editorial-contents" role="navigation" aria-label="In this guide"><a href="#understanding-title">What to check</a><a href="#auction-faq">Common questions</a><a href="#auction-callback">Discuss your situation</a></div>
+  <span id="auction-about-title" class="editorial-anchor"></span><span id="auction-listed" class="editorial-anchor"></span><span id="auction-listed-title" class="editorial-anchor"></span><span id="auction-options-title" class="editorial-anchor"></span><section class="editorial-section" id="auction-options" aria-labelledby="understanding-title">
+   <h2 id="understanding-title" class="editorial-anchor">Start with the terms, not the auction date</h2>
+   <div class="editorial-split"><div><h3>Guide price and reserve aren’t the same</h3><p>The guide helps bidders decide whether to look. The reserve is the floor you agree with the auctioneer. Ask what you would take home if bidding only reaches the reserve.</p><h3>When are you committed?</h3><p>Ask whether a successful bid creates a sale contract or starts a reservation period before exchange. An online countdown tells you how bidding works, not which contract you’ll use.</p><h3>Allow for the time before bidding</h3><p>Find out who prepares the legal pack, how long the house will be advertised and what could happen if no acceptable bid comes in.</p></div>
+   <aside class="editorial-checks" aria-label="Things to check"><h3>Have this to hand</h3><ol><li>What will I pay if it sells at the reserve?</li><li>What will I still owe if it doesn’t sell?</li><li>When can I change route?</li></ol><p><a href="https://www.propertymark.co.uk/professional-standards/consumer-guides/buying-selling-houses/buying-property-at-auction.html">Propertymark: how property auctions work</a></p></aside></div>
+  </section>
+  <div class="editorial-worked" id="auction-about"><p>Separate the fees you pay from any buyer fee. A buyer fee can affect what people bid, but it isn’t automatically a deduction from what you receive.</p></div>
+  <section class="faq-section auction-faq" id="auction-faq" aria-labelledby="auction-faq-title">
   <div class="section-inner">
     <div class="section-header">
       <h2 class="section-title" id="auction-faq-title">Frequently asked questions.</h2>
@@ -324,18 +376,19 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
     </div>
   </div>
 </section>
-<section class="situation-guide auction-related" aria-labelledby="auction-related-title">
-  <div class="section-inner">
-    <h2 id="auction-related-title">Auction and selling guides</h2>
-    <div class="situation-guide-links">
-      <a href="/house-not-sold-modern-auction/"><strong>House not sold at a modern auction <span aria-hidden="true">→</span></strong></a>
-      <a href="/guides/modern-method-of-auction/"><strong>How the modern method of auction works <span aria-hidden="true">→</span></strong></a>
-      <a href="/how-it-works/"><strong>How we buy a house <span aria-hidden="true">→</span></strong></a>
-      <a href="/sell-my-house-quickly/"><strong>Selling directly to a cash buyer <span aria-hidden="true">→</span></strong></a>
-    </div>
+  <div class="related-links" aria-labelledby="auction-related-title">
+   <h3 id="auction-related-title">Further reading</h3>
+   <ul><li><a href="/house-not-sold-at-auction/">House didn’t sell at auction?</a></li><li><a href="/blog/cash-buyer-vs-auction-uk/">Cash buyer vs auction: full comparison</a></li></ul>
   </div>
-</section>
-</div></main>
+  <section class="auction-band auction-callback" id="auction-callback" aria-labelledby="auction-callback-title">
+   <h2 id="auction-callback-title">Would a direct offer help you decide?</h2>
+   <p>Tell us about the property and the date you’re working to. We’ll review the details first. If we can buy it, we’ll put the offer and proposed completion date in writing so you can compare it.</p>
+   <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required><button class="btn-primary" type="submit">Continue to request a callback</button></form>
+   <p class="sl-note">There’s no charge to enquire and no obligation to accept an offer.</p>
+  </section>
+ </div>
+</article>
+</main>
 
 <footer class="sypb-site-footer">
   <div class="footer-logo"><img src="/images/logo-dark.png" alt="South Yorkshire Property Buyers" style="height:40px;width:auto;display:block;margin:0 auto 0.5rem;" decoding="async" loading="lazy" width="400" height="200"></div>

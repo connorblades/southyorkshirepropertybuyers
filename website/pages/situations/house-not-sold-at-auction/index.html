@@ -105,6 +105,91 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
 </style>
 <link rel="stylesheet" href="/css/auction-landing-refresh.css?v=20261211">
 <link rel="stylesheet" href="/css/auction-desktop-revision.css?v=20261212f">
+<style id="seller-editorial-layout">
+.seller-editorial .page-hero.blog-hero { padding: clamp(3.1rem,7vw,6rem) 1.25rem clamp(2.8rem,5.2vw,4.7rem); }
+.seller-editorial .blog-hero-img { object-position:center 43%; opacity:.64; }
+.seller-editorial .blog-hero-overlay { background:linear-gradient(0deg,rgba(11,25,15,.86),rgba(11,25,15,.48)); }
+.seller-editorial .blog-hero-content { max-width: 910px; }
+.seller-editorial .page-hero h1 { max-width:100%;font-size:clamp(2.1rem,5.2vw,4.1rem);letter-spacing:-.045em;line-height:1.05; }
+.seller-editorial .page-hero .hero-intro { margin-bottom:0;color:#fff; }
+.seller-editorial .page-hero .breadcrumb a { color:#fff; }
+.seller-editorial .page-body { width:100%;max-width:1100px;padding:clamp(1.5rem,4vw,3.25rem) clamp(1.1rem,4vw,2.25rem) 3rem; }
+.seller-editorial .page-body p, .seller-editorial dd, .seller-editorial ol { font-size:1rem;line-height:1.72; }
+.seller-editorial .page-body a:not(.btn-primary) { text-decoration:underline;text-underline-offset:.18em; }
+.seller-editorial .quick-answer,.seller-editorial .editorial-worked { background:var(--surface-alt,#f0f3f0);border-left:4px solid var(--green,#1c6b40);padding:1.05rem clamp(1rem,3vw,1.55rem);margin:0 0 1.35rem;border-radius:8px; }
+.seller-editorial .quick-answer p,.seller-editorial .editorial-worked p { margin:0; }
+.seller-editorial .editorial-contents { display:flex;flex-wrap:wrap;gap:.6rem 1.55rem;border-bottom:1px solid var(--border);padding:.4rem 0 1.1rem; }
+.seller-editorial .editorial-section { padding:clamp(1.85rem,4vw,3.3rem) 0 0;scroll-margin-top:92px; }
+.seller-editorial .editorial-section>h2 { margin:0 0 1.1rem;font-size:clamp(1.55rem,2.65vw,2.25rem);letter-spacing:-.025em;line-height:1.22; }
+.seller-editorial .editorial-split { display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(1.3rem,4.5vw,3.5rem);align-items:start; }
+.seller-editorial .editorial-split h3:first-child,.seller-editorial .editorial-worked h3 { margin-top:0; }
+.seller-editorial .editorial-checks { padding:1.25rem;border:1px solid var(--border);border-radius:12px;background:var(--surface-card,var(--bg)); }
+.seller-editorial ol { padding-left:1.3rem; }
+.seller-editorial .editorial-checks p { margin:1rem 0 0;font-size:.92rem; }
+.seller-editorial .editorial-options { border-top:1px solid var(--border);margin:1.15rem 0 1.55rem; }
+.seller-editorial .editorial-options>div { display:grid;grid-template-columns:minmax(12rem,1fr) minmax(0,2.45fr);gap:1rem;padding:1rem 0;border-bottom:1px solid var(--border); }
+.seller-editorial dt { font-weight:700;color:var(--heading);padding-top:.21rem; }
+.seller-editorial dd { margin:0;color:var(--body-text); }
+.seller-editorial .editorial-worked { margin:0; }
+.seller-editorial .auction-guide-wrap { margin-top:1.25rem; }
+.seller-editorial .auction-faq .section-inner { padding:0; }
+.seller-editorial .auction-faq .section-header { margin:0 0 1rem;text-align:left; }
+.seller-editorial .auction-faq .faq-list { width:100%;max-width:none;margin:0; }
+.seller-editorial .auction-faq { scroll-margin-top:92px;margin-top:1.45rem;padding:clamp(1.1rem,3vw,1.6rem);border-radius:12px; }
+.seller-editorial .auction-callback { margin:1.5rem 0 0;padding:clamp(1.05rem,3vw,1.75rem);scroll-margin-top:90px;background:var(--surface-alt,#f0f3f0);border:1px solid var(--border);border-radius:12px; }
+.seller-editorial .auction-callback h2 { margin-top:0; }
+.seller-editorial .auction-callback .sl-note { margin:0; }
+.seller-editorial .related-links { margin-top:1.5rem; }
+.seller-editorial ~ #sypb-sticky-cta { display:none; }
+@media(max-width:680px){
+ .seller-editorial .blog-hero-img { object-position:center 38%; }
+ .seller-editorial .editorial-split,.seller-editorial .editorial-options>div { grid-template-columns:1fr;gap:.45rem; }
+ .seller-editorial .editorial-split { gap:1rem; }
+ .seller-editorial .editorial-options>div { padding:.65rem 0 .85rem; }
+}
+</style>
+
+<style id="seller-editorial-refinement">
+.seller-editorial .quick-answer,.seller-editorial .editorial-worked { border:1px solid var(--border); border-radius:18px; background:var(--surface-alt,#edf2ec); }
+.seller-editorial .editorial-contents { gap:.5rem .7rem; }
+.seller-editorial .editorial-contents a { border:1px solid var(--border); padding:.42rem .82rem; border-radius:999px; text-decoration:none!important; font-size:.91rem; }
+.seller-editorial .editorial-contents a:focus-visible,.seller-editorial .editorial-contents a:hover { background:var(--surface-alt,#edf2ec); text-decoration:underline!important; }
+html:not([data-theme="dark"]) .seller-editorial .blog-hero-img {opacity:1;object-position:center 43%;}
+html:not([data-theme="dark"]) .seller-editorial .blog-hero-overlay {background:linear-gradient(90deg,rgba(247,249,243,.99) 0%,rgba(247,249,243,.97) 36%,rgba(247,249,243,.83) 56%,rgba(247,249,243,.18) 78%,transparent 100%);}
+html:not([data-theme="dark"]) .seller-editorial .page-hero .blog-hero-content {max-width:1100px;color:#15281c;}
+html:not([data-theme="dark"]) .seller-editorial .page-hero h1 {max-width:11.6em;color:#14271b;}
+html:not([data-theme="dark"]) .seller-editorial .page-hero .hero-intro {max-width:34em;color:#243c2e;}
+html:not([data-theme="dark"]) .seller-editorial .page-hero .breadcrumb,html:not([data-theme="dark"]) .seller-editorial .page-hero .breadcrumb a {color:#23452f;}
+.seller-editorial .seller-path {margin:clamp(2.4rem,7vw,5rem) 0;scroll-margin-top:6rem;}
+.seller-editorial .seller-path h2 {margin:0 0 1.4rem;font-size:clamp(1.6rem,3.2vw,2.5rem);line-height:1.16;letter-spacing:-.035em;}
+.seller-editorial .seller-path ol {padding:0;margin:0;list-style:none;position:relative;display:grid;gap:clamp(1rem,3vw,2rem);}
+.seller-editorial .seller-path ol::before {content:"";position:absolute;left:50%;top:1.65rem;bottom:2.6rem;width:2px;transform:translateX(-50%);background:var(--border,#cfddd2);}
+.seller-editorial .seller-path .path-item {display:grid;grid-template-columns:minmax(0,1fr) 3.25rem minmax(0,1fr);position:relative;gap:clamp(.65rem,3vw,2.2rem);align-items:start;}
+.seller-editorial .path-card {padding:1.15rem 1.25rem;background:var(--surface-card,var(--bg,#fff));border:1px solid var(--border);border-radius:18px;grid-row:1;grid-column:1;transition:border-color .28s ease,box-shadow .28s ease;}
+.seller-editorial .path-item:nth-child(even) .path-card {grid-column:3;}
+.seller-editorial .path-card h3 {margin:0 0 .35rem;font-size:1.1rem;line-height:1.3;}
+.seller-editorial .path-card p {margin:0;}
+.seller-editorial .path-number {grid-column:2;grid-row:1;z-index:1;display:grid;place-items:center;width:2.6rem;height:2.6rem;justify-self:center;margin-top:.65rem;border:1px solid #43765a;border-radius:50%;background:#e1efe4;color:#173c28;font:700 1rem/1 inherit;font-weight:700;transition:background .3s,color .3s,transform .3s;}
+.seller-editorial .path-item.is-current .path-number {color:white;background:#20603b;transform:scale(1.13);}
+.seller-editorial .path-item.is-current .path-card {border-color:#689e76;box-shadow:0 8px 22px rgba(24,73,42,.10);}
+.seller-editorial .path-photo {margin:0;grid-column:3;grid-row:1;border-radius:18px;overflow:hidden;align-self:center;}
+.seller-editorial .path-item:nth-child(even) .path-photo {grid-column:1;}
+.seller-editorial .path-photo img {width:100%;height:clamp(8rem,13vw,12rem);object-fit:cover;object-position:center 46%;display:block;}
+.seller-editorial .path-photo figcaption {font-size:.8rem;color:var(--body-text);padding:.32rem 0 0;}
+@media(max-width:680px){
+html:not([data-theme="dark"]) .seller-editorial .blog-hero-img {object-position:center 36%;}
+html:not([data-theme="dark"]) .seller-editorial .blog-hero-overlay {background:linear-gradient(0deg,rgba(247,249,243,.99) 0%,rgba(247,249,243,.96) 45%,rgba(247,249,243,.74) 61%,rgba(247,249,243,.15) 92%);}
+html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-top:clamp(6.7rem,30vw,8.1rem);padding-bottom:2.1rem;}
+.seller-editorial .seller-path ol::before {left:1.1rem;}
+.seller-editorial .seller-path .path-item {grid-template-columns:2.2rem minmax(0,1fr);gap:.75rem;}
+.seller-editorial .seller-path .path-card,.seller-editorial .seller-path .path-item:nth-child(even) .path-card {grid-column:2;}
+.seller-editorial .seller-path .path-number {grid-column:1;width:2.05rem;height:2.05rem;}
+.seller-editorial .seller-path .path-photo,.seller-editorial .seller-path .path-item:nth-child(even) .path-photo {grid-row:2;grid-column:2;}
+}
+@media(prefers-reduced-motion:reduce){
+.seller-editorial .path-number,.seller-editorial .path-card {transition:none!important;transform:none!important;}
+}
+</style>
 </head>
 <body class="sl-page">
 
@@ -233,66 +318,69 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
 </div>
 
 
-<main class="simple-landing auction-page auction-desktop-revision">
-<section class="sl-hero auction-hero" aria-labelledby="landing-title">
-  <div>
-    <span class="sl-label">Selling after an auction setback</span>
-    <h1 id="landing-title">House not sold at auction?</h1>
-    <p>If bidding ended below your reserve, a buyer pulled out or the property is still listed, find the next step for your situation. Then compare waiting, relisting and a direct sale.</p>
-    <div class="auction-hero-actions"><a class="btn-primary auction-main-cta" href="/get-offer/">Discuss a direct cash offer</a><a href="#auction-next-steps">See what to check first</a></div>
-  </div>
-  <figure class="sl-photo"><img src="/images/real-properties/terrace-02.webp" alt="Stone-fronted end-terrace house with a front garden gate" width="1200" height="1600" fetchpriority="high" decoding="async"><figcaption>An end-terrace from our local property photos</figcaption></figure>
-</section>
-<div class="sl-wrap">
-<div class="auction-section-nav" role="navigation" aria-label="On this page"><ul><li><a href="#auction-next-steps">What happened?</a></li><li><a href="#auction-options">Your options</a></li><li><a href="#auction-about">How we buy</a></li><li><a href="#auction-faq">Common questions</a></li><li><a href="#auction-callback">Request a callback</a></li></ul></div>
+<main class="seller-editorial" style="padding-top:64px">
+  <article aria-labelledby="landing-title">
+    <div class="page-hero blog-hero">
+      <img src="/images/real-properties/terrace-02.webp" alt="" class="blog-hero-img" width="1200" height="1600" fetchpriority="high" decoding="async">
+      <div class="blog-hero-overlay"></div>
+      <div class="blog-hero-content">
+        <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Property guides</a></div>
+        <h1 id="landing-title">My house didn’t sell at auction. What now?</h1>
+        <p class="hero-intro">What to check before you relist, change the reserve or take an offer from someone else.</p>
+      </div>
+    </div>
 
-<section class="auction-band" id="auction-next-steps" aria-labelledby="auction-next-steps-title">
-  <span class="sl-label">Before you change route</span>
-  <h2 id="auction-next-steps-title">What happened at the auction?</h2>
-  <div class="auction-seller-answer"><h3>What can I do if my house didn’t sell?</h3><p>If bids didn’t reach your reserve, ask the auctioneer why and whether anyone is still interested. Sometimes there’s a chance of a sale after auction. If the buyer pulled out, find out whether they’d only reserved the property or had already exchanged contracts.</p><p>Before relisting or accepting another offer, ask when your agreement ends and whether fees are still due. Your auctioneer or solicitor can confirm what’s binding. Then you can compare waiting, relisting or speaking directly to a cash buyer.</p></div>
-  <div class="auction-stage-grid">
-    <article class="auction-tile"><span class="auction-tile-index" aria-hidden="true">01</span><h3>It’s still listed</h3><p>Ask when the agreement ends, what interest you’ve had and what the auctioneer would change. If they suggest lowering the reserve, ask what you’d take home after fees. If you’re thinking of switching, check for withdrawal fees or commission.</p></article>
-    <article class="auction-tile"><span class="auction-tile-index" aria-hidden="true">02</span><h3>It ended unsold</h3><p>Ask which costs are still due and when you’re free to remarket. Find out whether the reserve, the marketing or something in the legal pack put people off before paying for another listing.</p></article>
-    <article class="auction-tile"><span class="auction-tile-index" aria-hidden="true">03</span><h3>The buyer pulled out</h3><p>Ask whether the buyer reserved the home or exchanged contracts. Your auctioneer and solicitor can confirm any deadlines or obligations that still apply before you agree another sale.</p></article>
-  </div>
-  <p class="auction-links"><a href="/guides/sell-house-at-auction/">Read the guide to auction terms and fees</a></p>
-</section>
-<section class="auction-band" id="auction-options" aria-labelledby="auction-options-title">
-  <div class="auction-section-intro">
-    <div><span class="sl-label">Compare your options</span>
-    <h2 id="auction-options-title">Three ways forward</h2></div>
-    <p>Compare what you would keep after fees, how long you can wait and when you would be committed. Include any costs still due under the auction agreement.</p>
-  </div>
-  <div class="auction-route-grid">
-    <article class="auction-tile"><span class="auction-tile-index" aria-hidden="true">01</span><h3>Stay with the auction</h3><p>If there’s genuine interest and time to wait, ask for the next date and what would change about the reserve or marketing. A new reserve may attract bids, but it doesn’t guarantee a sale.</p></article>
-    <article class="auction-tile"><span class="auction-tile-index" aria-hidden="true">02</span><h3>Relist with an estate agent</h3><p>If you’re free to relist and have time for viewings, ask for evidence of nearby sales, the agent’s fee and a realistic timetable. Allow for buyer finance, surveys and any chain.</p></article>
-    <article class="auction-tile"><span class="auction-tile-index" aria-hidden="true">03</span><h3>Ask for a direct offer</h3><p>If timing matters or the house needs work, ask what a buyer could offer for the home as it stands. A direct offer may be below an open-market estimate. Compare the written terms and the proposed completion date.</p></article>
-  </div>
-</section>
+    <div class="page-body">
+      <div class="quick-answer">
+        <p><strong>Speak to the auctioneer before you list the house elsewhere.</strong> The auction may be over, but your agreement may still allow them to market it or charge fees. Ask in writing when you’re free to sell another way, what you still owe and whether anyone who bid is still interested.</p>
+      </div>
 
-<section class="auction-band auction-story" id="auction-about" aria-labelledby="auction-about-title">
-  <div class="auction-story-photo"><img src="/images/real-properties/property-needing-repairs.webp" alt="A property needing renovation from our local property photos" loading="lazy" decoding="async"></div>
-  <div class="auction-story-copy">
-  <span class="sl-label">A bit about us</span>
-  <h2 id="auction-about-title">We’re South Yorkshire Property Buyers</h2>
-  <p>We started South Yorkshire Property Buyers to give local homeowners another way to sell when the usual routes weren’t working. A buyer might have pulled out, or a house that needs work might have sat at auction without a bid. We’re a small, independent house-buying company and we look at homes as they stand.</p>
-  <p>We buy with our own cash, so there’s no mortgage lender and we don’t require our own searches or surveys. The usual legal work still applies, and you can take your own solicitor’s advice. If we make an offer, we set out the price and any conditions in writing before you commit. We don’t use surveys to bargain down the agreed price later.</p>
-  <p class="auction-links"><a href="/about/">More about our team and how we buy</a><a href="/reviews/">Read what sellers have said</a></p>
-  </div>
-</section>
+      <div class="editorial-contents" role="navigation" aria-label="In this guide">
+        <a href="#next-moves">Four next steps</a><a href="#auction-next-steps">What happened?</a><a href="#auction-options">Compare your options</a><a href="#auction-faq">Common questions</a>
+      </div>
 
-<section class="auction-band auction-callback" id="auction-callback" aria-labelledby="auction-callback-title">
-  <div>
-    <span class="sl-label">If you’d like another option to compare</span>
-    <h2 id="auction-callback-title">Talk to us about a direct cash offer</h2>
-    <p>On the call we’ll ask about the property, what happened at auction and when you need to sell. If we can buy it, we’ll explain any offer in writing. In straightforward cases, we may be able to make an offer the same day once we have the details.</p>
-  </div>
-  <div class="auction-callback-card">
-    <p><strong>Start with the property postcode.</strong> Then tell us about the property and how to contact you.</p>
-    <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required pattern="\s*(?:[A-Za-z]{1,2}[0-9][A-Za-z0-9]?|[Gg][Ii][Rr])\s*[0-9][A-Za-z]{2}\s*" title="Enter a full UK postcode, for example S1 2AB." autocapitalize="characters"><button class="btn-primary" type="submit">Continue to request a callback</button></form>
-    <p class="sl-note">It’s free to ask and there’s no obligation to accept an offer.</p>
-  </div>
-</section>
+<section class="seller-path" id="next-moves" aria-labelledby="seller-path-title"><h2 id="seller-path-title">Four steps after an auction doesn’t sell</h2><ol role="list"><li class="path-item"><span aria-hidden="true" class="path-number">1</span><div class="path-card"><h3><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);">Step 1: </span>Get the result in writing</h3><p>Ask for the highest bid, whether anyone is still interested and what feedback came back from viewings.</p></div></li><li class="path-item"><span aria-hidden="true" class="path-number">2</span><div class="path-card"><h3><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);">Step 2: </span>Check when you’re free to switch</h3><p>Find the end date, any notice period and any fees that would still apply. If a buyer withdrew, ask your solicitor whether contracts were exchanged.</p></div><figure class="path-photo"><img src="/images/real-properties/three-bedroom-semi-01.webp" alt="Brick-built semi-detached house with a front garden" loading="lazy" decoding="async" width="600" height="340"></figure></li><li class="path-item"><span aria-hidden="true" class="path-number">3</span><div class="path-card"><h3><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);">Step 3: </span>Compare what you’ll keep</h3><p>Put the post-auction offer, an agent’s estimate and any direct offer side by side. Subtract fees and compare the likely dates, not just the prices.</p></div></li><li class="path-item"><span aria-hidden="true" class="path-number">4</span><div class="path-card"><h3><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);">Step 4: </span>Choose the next move</h3><p>If you decide to ask us about a direct sale, send the property details first. We’ll review them before making any written offer.</p></div></li></ol></section>
+      <section class="editorial-section" id="auction-next-steps" aria-labelledby="auction-next-steps-title">
+        <h2 id="auction-next-steps-title">What happened at your auction?</h2>
+        <div class="editorial-split">
+          <div>
+            <h3>There were bids, but none reached the reserve</h3>
+            <p>The reserve is the minimum price agreed with your auctioneer. If bidding stalled below it, ask how close the highest bid came and whether that buyer is still interested. Some auctioneers continue to take offers on unsold lots. You don’t have to lower the reserve just because it didn’t sell on the day. <a href="https://www.auctionhouse.co.uk/guide/what-happens-if-a-property-doesnt-meet-its-reserve">Auction House explains what happens to unsold lots.</a></p>
+            <h3>Nobody bid, or it’s still listed without an offer</h3>
+            <p>Ask how many people viewed the house and opened the legal pack, and whether anyone explained why they didn’t bid. If several people raised the same issue, check whether you can address it before paying to relist. A lower price won’t fix missing paperwork.</p>
+            <h3>A buyer agreed and then pulled out</h3>
+            <p>Ask whether they’d reserved the property or exchanged contracts. Those aren’t the same thing. Give the paperwork to your solicitor before agreeing another sale, especially if there’s a deposit or a completion deadline.</p>
+          </div>
+          <aside class="editorial-checks" aria-labelledby="questions-title">
+            <h3 id="questions-title">Three questions to put in an email</h3>
+            <ol>
+              <li>What date does my agreement end, and do I need to give notice?</li>
+              <li>What would I owe if I withdrew now or sold to someone you introduced?</li>
+              <li>Is anyone still interested, and what would you change if we tried again?</li>
+            </ol>
+            <p>Ask for a written answer with the relevant clauses. <a href="https://www.sdlauctions.co.uk/seller-frequently-asked-questions/">SDL explains its own post-auction process</a>; yours may differ.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="editorial-section" id="auction-options" aria-labelledby="auction-options-title">
+        <h2 id="auction-options-title">Is it worth trying auction again?</h2>
+        <p>It can be if there’s a buyer close to your reserve, or if you’ve found something specific to fix before the next sale. If neither applies, get another view on the price and timetable before committing to a second auction.</p>
+        <dl class="editorial-options">
+          <div><dt>Stay with the auctioneer</dt><dd>Ask what they’d do differently and what you’d pay if it didn’t sell again. A post-auction offer may be worth comparing with waiting for the next date.</dd></div>
+          <div><dt>Try an estate agent</dt><dd>If you’re free to switch and can wait for viewings and a buyer’s mortgage, ask the agent for comparable sales and the total fee, including VAT.</dd></div>
+          <div><dt>Get a direct offer to compare</dt><dd>If timing or repairs matter, find out what someone would pay for the house as it stands. A direct offer can be lower than you could achieve on the open market. Compare the actual price and terms, not an advert for a fast sale.</dd></div>
+        </dl>
+        <div class="editorial-worked">
+          <h3>Compare what you’d actually keep</h3>
+          <p>For example, £150,000 less £3,000 in seller fees leaves £147,000. A £147,000 offer with no fee charged by the direct buyer leaves the same amount before legal costs, any mortgage and costs you still owe the auctioneer. Those are example figures, not typical fees or a valuation.</p>
+        </div>
+      </section>
+
+      <section class="editorial-section" id="auction-about" aria-labelledby="editorial-about-title">
+        <h2 id="editorial-about-title">Where we fit</h2>
+        <p>We’re South Yorkshire Property Buyers, a small independent company. We buy with our own funds and look at houses as they stand. That means there’s no mortgage lender on our side. Your solicitor still handles the legal checks, and any existing auction agreement still applies.</p>
+      </section>
 <details class="auction-guide-wrap"><summary>Use the optional two-question auction checklist</summary><section class="auction-guide" id="auction-guide" aria-labelledby="auction-guide-title">
 <h2 id="auction-guide-title">Find the next steps for your situation</h2>
 <p>Two optional questions can help you find the relevant guidance. You can choose “not sure” or go straight to an enquiry at any point.</p>
@@ -343,17 +431,28 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
     </div>
   </div>
 </section>
-<section class="situation-guide auction-related" aria-labelledby="auction-related-title">
-  <div class="section-inner">
-    <h2 id="auction-related-title">Auction and selling guides</h2>
-    <div class="situation-guide-links">
-      <a href="/house-not-sold-modern-auction/"><strong>House not sold at a modern auction <span aria-hidden="true">→</span></strong></a>
-      <a href="/sell-house-at-auction/"><strong>Compare auction with a direct sale <span aria-hidden="true">→</span></strong></a>
-      <a href="/sell-house-chain-fell-through/"><strong>What to do when a house sale falls through <span aria-hidden="true">→</span></strong></a>
-    </div>
+      <div class="related-links">
+        <h3>Further reading</h3>
+        <ul>
+          <li><a href="/house-not-sold-modern-auction/">What to do after a modern-method auction</a></li>
+          <li><a href="/blog/cash-buyer-vs-auction-uk/">Compare auction and a direct cash purchase</a></li>
+          <li><a href="/sell-house-chain-fell-through/">What to do when a house sale falls through</a></li>
+        </ul>
+      </div>
+<section class="auction-band auction-callback" id="auction-callback" aria-labelledby="auction-callback-title">
+  <div>
+    <h2 id="auction-callback-title">Would a direct offer help you decide?</h2>
+    <p>Tell us what happened and when you need to sell. We’ll review the property first. If we can buy it, we’ll set out the price, any conditions and the proposed completion date in writing.</p>
+  </div>
+  <div class="auction-callback-card">
+    <p><strong>Start with the property postcode.</strong> Then tell us about the property and how to contact you.</p>
+    <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required pattern="\s*(?:[A-Za-z]{1,2}[0-9][A-Za-z0-9]?|[Gg][Ii][Rr])\s*[0-9][A-Za-z]{2}\s*" title="Enter a full UK postcode, for example S1 2AB." autocapitalize="characters"><button class="btn-primary" type="submit">Continue to request a callback</button></form>
+    <p class="sl-note">It’s free to ask and there’s no obligation to accept an offer.</p>
   </div>
 </section>
-</div></main>
+    </div>
+  </article>
+</main>
 <footer class="sypb-site-footer">
   <div class="footer-logo"><img src="/images/logo-dark.png" alt="South Yorkshire Property Buyers" style="height:40px;width:auto;display:block;margin:0 auto 0.5rem;" decoding="async" loading="lazy" width="400" height="200"></div>
   <p class="footer-cta"><a href="/get-offer/">Request a callback</a></p>
@@ -426,5 +525,12 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
 </div>
 <script defer src="/js/auction-guide.js?v=20261119"></script>
 <script defer src="/js/seller-journey.js?v=20261110"></script>
+<script id="seller-path-motion">
+(()=>{if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+let current;const path=document.querySelector(".seller-path");if(!path)return;
+const steps=[...path.querySelectorAll(".path-item")];const seen=new Set();
+const observer=new IntersectionObserver(entries=>{entries.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));const nearest=[...seen].sort((a,b)=>Math.abs(a.getBoundingClientRect().top-innerHeight*.46)-Math.abs(b.getBoundingClientRect().top-innerHeight*.46))[0];if(nearest!==current){current?.classList.remove("is-current");nearest?.classList.add("is-current");current=nearest;}},{rootMargin:"-25% 0px -25% 0px",threshold:0});
+steps.forEach(step=>observer.observe(step));})();
+</script>
 </body>
 </html>

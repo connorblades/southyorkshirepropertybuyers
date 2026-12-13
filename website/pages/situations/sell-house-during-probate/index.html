@@ -96,6 +96,99 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
 @media(max-width:600px){.seller-footer__top{justify-content:center}.seller-footer__links{column-gap:20px}}
 </style>
   <link rel="stylesheet" href="/css/paid-landing-refresh.css" />
+<style id="seller-editorial-layout">
+.seller-editorial .page-hero.blog-hero { padding: clamp(3.1rem,7vw,6rem) 1.25rem clamp(2.8rem,5.2vw,4.7rem); }
+.seller-editorial .blog-hero-img { object-position:center 43%; opacity:.64; }
+.seller-editorial .blog-hero-overlay { background:linear-gradient(0deg,rgba(11,25,15,.86),rgba(11,25,15,.48)); }
+.seller-editorial .blog-hero-content { max-width: 910px; }
+.seller-editorial .page-hero h1 { max-width:100%;font-size:clamp(2.1rem,5.2vw,4.1rem);letter-spacing:-.045em;line-height:1.05; }
+.seller-editorial .page-hero .hero-intro { margin-bottom:0;color:#fff; }
+.seller-editorial .page-hero .breadcrumb a { color:#fff; }
+.seller-editorial .page-body { width:100%;max-width:1100px;padding:clamp(1.5rem,4vw,3.25rem) clamp(1.1rem,4vw,2.25rem) 3rem; }
+.seller-editorial .page-body p, .seller-editorial dd, .seller-editorial ol { font-size:1rem;line-height:1.72; }
+.seller-editorial .page-body a:not(.btn-primary) { text-decoration:underline;text-underline-offset:.18em; }
+.seller-editorial .quick-answer,.seller-editorial .editorial-worked { background:var(--surface-alt,#f0f3f0);border-left:4px solid var(--green,#1c6b40);padding:1.05rem clamp(1rem,3vw,1.55rem);margin:0 0 1.35rem;border-radius:8px; }
+.seller-editorial .quick-answer p,.seller-editorial .editorial-worked p { margin:0; }
+.seller-editorial .editorial-contents { display:flex;flex-wrap:wrap;gap:.6rem 1.55rem;border-bottom:1px solid var(--border);padding:.4rem 0 1.1rem; }
+.seller-editorial .editorial-section { padding:clamp(1.85rem,4vw,3.3rem) 0 0;scroll-margin-top:92px; }
+.seller-editorial .editorial-section>h2 { margin:0 0 1.1rem;font-size:clamp(1.55rem,2.65vw,2.25rem);letter-spacing:-.025em;line-height:1.22; }
+.seller-editorial .editorial-split { display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(1.3rem,4.5vw,3.5rem);align-items:start; }
+.seller-editorial .editorial-split h3:first-child,.seller-editorial .editorial-worked h3 { margin-top:0; }
+.seller-editorial .editorial-checks { padding:1.25rem;border:1px solid var(--border);border-radius:12px;background:var(--surface-card,var(--bg)); }
+.seller-editorial ol { padding-left:1.3rem; }
+.seller-editorial .editorial-checks p { margin:1rem 0 0;font-size:.92rem; }
+.seller-editorial .editorial-options { border-top:1px solid var(--border);margin:1.15rem 0 1.55rem; }
+.seller-editorial .editorial-options>div { display:grid;grid-template-columns:minmax(12rem,1fr) minmax(0,2.45fr);gap:1rem;padding:1rem 0;border-bottom:1px solid var(--border); }
+.seller-editorial dt { font-weight:700;color:var(--heading);padding-top:.21rem; }
+.seller-editorial dd { margin:0;color:var(--body-text); }
+.seller-editorial .editorial-worked { margin:0; }
+.seller-editorial .auction-guide-wrap { margin-top:1.25rem; }
+.seller-editorial .auction-faq .section-inner { padding:0; }
+.seller-editorial .auction-faq .section-header { margin:0 0 1rem;text-align:left; }
+.seller-editorial .auction-faq .faq-list { width:100%;max-width:none;margin:0; }
+.seller-editorial .auction-faq { scroll-margin-top:92px;margin-top:1.45rem;padding:clamp(1.1rem,3vw,1.6rem);border-radius:12px; }
+.seller-editorial .auction-callback { margin:1.5rem 0 0;padding:clamp(1.05rem,3vw,1.75rem);scroll-margin-top:90px;background:var(--surface-alt,#f0f3f0);border:1px solid var(--border);border-radius:12px; }
+.seller-editorial .auction-callback h2 { margin-top:0; }
+.seller-editorial .auction-callback .sl-note { margin:0; }
+.seller-editorial .related-links { margin-top:1.5rem; }
+.seller-editorial ~ #sypb-sticky-cta { display:none; }
+@media(max-width:680px){
+ .seller-editorial .blog-hero-img { object-position:center 38%; }
+ .seller-editorial .editorial-split,.seller-editorial .editorial-options>div { grid-template-columns:1fr;gap:.45rem; }
+ .seller-editorial .editorial-split { gap:1rem; }
+ .seller-editorial .editorial-options>div { padding:.65rem 0 .85rem; }
+}
+
+.seller-editorial .sl-faq { margin-top:1.5rem;padding:1.25rem clamp(1rem,3vw,1.6rem);border-radius:12px;background:var(--surface-alt,#f0f3f0);scroll-margin-top:92px; }
+.seller-editorial .sl-faq h2 { margin:.1rem 0 .75rem; }
+.seller-editorial .sl-faq details { margin:.5rem 0;padding:.7rem .8rem; }
+.seller-editorial .sl-faq details p { margin:.65rem 0 0; }
+.seller-editorial .auction-callback .sl-form { margin:.85rem 0; }
+.seller-editorial .page-body a.btn-primary { text-decoration:none; }
+.seller-editorial .editorial-anchor { scroll-margin-top:92px; }
+</style>
+
+<style id="seller-editorial-refinement">
+.seller-editorial .quick-answer,.seller-editorial .editorial-worked { border:1px solid var(--border); border-radius:18px; background:var(--surface-alt,#edf2ec); }
+.seller-editorial .editorial-contents { gap:.5rem .7rem; }
+.seller-editorial .editorial-contents a { border:1px solid var(--border); padding:.42rem .82rem; border-radius:999px; text-decoration:none!important; font-size:.91rem; }
+.seller-editorial .editorial-contents a:focus-visible,.seller-editorial .editorial-contents a:hover { background:var(--surface-alt,#edf2ec); text-decoration:underline!important; }
+html:not([data-theme="dark"]) .seller-editorial .blog-hero-img {opacity:1;object-position:center 43%;}
+html:not([data-theme="dark"]) .seller-editorial .blog-hero-overlay {background:linear-gradient(90deg,rgba(247,249,243,.99) 0%,rgba(247,249,243,.97) 36%,rgba(247,249,243,.83) 56%,rgba(247,249,243,.18) 78%,transparent 100%);}
+html:not([data-theme="dark"]) .seller-editorial .page-hero .blog-hero-content {max-width:1100px;color:#15281c;}
+html:not([data-theme="dark"]) .seller-editorial .page-hero h1 {max-width:11.6em;color:#14271b;}
+html:not([data-theme="dark"]) .seller-editorial .page-hero .hero-intro {max-width:34em;color:#243c2e;}
+html:not([data-theme="dark"]) .seller-editorial .page-hero .breadcrumb,html:not([data-theme="dark"]) .seller-editorial .page-hero .breadcrumb a {color:#23452f;}
+.seller-editorial .seller-path {margin:clamp(2.4rem,7vw,5rem) 0;scroll-margin-top:6rem;}
+.seller-editorial .seller-path h2 {margin:0 0 1.4rem;font-size:clamp(1.6rem,3.2vw,2.5rem);line-height:1.16;letter-spacing:-.035em;}
+.seller-editorial .seller-path ol {padding:0;margin:0;list-style:none;position:relative;display:grid;gap:clamp(1rem,3vw,2rem);}
+.seller-editorial .seller-path ol::before {content:"";position:absolute;left:50%;top:1.65rem;bottom:2.6rem;width:2px;transform:translateX(-50%);background:var(--border,#cfddd2);}
+.seller-editorial .seller-path .path-item {display:grid;grid-template-columns:minmax(0,1fr) 3.25rem minmax(0,1fr);position:relative;gap:clamp(.65rem,3vw,2.2rem);align-items:start;}
+.seller-editorial .path-card {padding:1.15rem 1.25rem;background:var(--surface-card,var(--bg,#fff));border:1px solid var(--border);border-radius:18px;grid-row:1;grid-column:1;transition:border-color .28s ease,box-shadow .28s ease;}
+.seller-editorial .path-item:nth-child(even) .path-card {grid-column:3;}
+.seller-editorial .path-card h3 {margin:0 0 .35rem;font-size:1.1rem;line-height:1.3;}
+.seller-editorial .path-card p {margin:0;}
+.seller-editorial .path-number {grid-column:2;grid-row:1;z-index:1;display:grid;place-items:center;width:2.6rem;height:2.6rem;justify-self:center;margin-top:.65rem;border:1px solid #43765a;border-radius:50%;background:#e1efe4;color:#173c28;font:700 1rem/1 inherit;font-weight:700;transition:background .3s,color .3s,transform .3s;}
+.seller-editorial .path-item.is-current .path-number {color:white;background:#20603b;transform:scale(1.13);}
+.seller-editorial .path-item.is-current .path-card {border-color:#689e76;box-shadow:0 8px 22px rgba(24,73,42,.10);}
+.seller-editorial .path-photo {margin:0;grid-column:3;grid-row:1;border-radius:18px;overflow:hidden;align-self:center;}
+.seller-editorial .path-item:nth-child(even) .path-photo {grid-column:1;}
+.seller-editorial .path-photo img {width:100%;height:clamp(8rem,13vw,12rem);object-fit:cover;object-position:center 46%;display:block;}
+.seller-editorial .path-photo figcaption {font-size:.8rem;color:var(--body-text);padding:.32rem 0 0;}
+@media(max-width:680px){
+html:not([data-theme="dark"]) .seller-editorial .blog-hero-img {object-position:center 36%;}
+html:not([data-theme="dark"]) .seller-editorial .blog-hero-overlay {background:linear-gradient(0deg,rgba(247,249,243,.99) 0%,rgba(247,249,243,.96) 45%,rgba(247,249,243,.74) 61%,rgba(247,249,243,.15) 92%);}
+html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {padding-top:clamp(6.7rem,30vw,8.1rem);padding-bottom:2.1rem;}
+.seller-editorial .seller-path ol::before {left:1.1rem;}
+.seller-editorial .seller-path .path-item {grid-template-columns:2.2rem minmax(0,1fr);gap:.75rem;}
+.seller-editorial .seller-path .path-card,.seller-editorial .seller-path .path-item:nth-child(even) .path-card {grid-column:2;}
+.seller-editorial .seller-path .path-number {grid-column:1;width:2.05rem;height:2.05rem;}
+.seller-editorial .seller-path .path-photo,.seller-editorial .seller-path .path-item:nth-child(even) .path-photo {grid-row:2;grid-column:2;}
+}
+@media(prefers-reduced-motion:reduce){
+.seller-editorial .path-number,.seller-editorial .path-card {transition:none!important;transform:none!important;}
+}
+</style>
 </head>
 <body class="sl-page">
 
@@ -222,57 +315,41 @@ footer.seller-footer a:focus-visible{outline:3px solid #93d4a9;outline-offset:4p
   <a href="/get-offer/" class="mobile-cta">Request a callback</a>
 </div>
 
-<main class="simple-landing sl-layout-calm paid-landing-refresh"><div class="sl-wrap">
-<section class="sl-hero" aria-labelledby="landing-title"><div><span class="sl-label">Executors and estate representatives</span><h1 id="landing-title">Selling a probate property? Find out what you can do now.</h1><p>You may want to compare offers before the estate can legally complete. We can discuss the house and a potential direct purchase while your solicitor confirms who can act and when.</p><a class="btn-primary plr-hero-cta" href="#seller-callback">Request a callback</a><p class="sl-note plr-benefit">You’ll speak directly to a cash buyer about what’s realistic for your sale.</p><a class="sl-call" href="tel:+447445629113">Prefer to call? 07445 629113</a></div><figure class="sl-photo plr-photo"><img src="/images/real-properties/three-bedroom-semi-01.webp" alt="Cream-rendered semi-detached house" width="1200" height="1600" fetchpriority="high" decoding="async"></figure></section>
-<ul class="sl-benefits" aria-label="How we can help"><li><span class="sl-tick" aria-hidden="true">✓</span><span>Understand an offer before committing</span></li><li><span class="sl-tick" aria-hidden="true">✓</span><span>Discuss the property as it stands</span></li><li><span class="sl-tick" aria-hidden="true">✓</span><span>Decide with no pressure to accept</span></li></ul>
-<section class="sl-section sl-understanding" aria-labelledby="understanding-title"><h2 id="understanding-title">Separate planning the sale from being able to complete it.</h2><div class="sl-understanding-copy"><p>Tell us if the grant is pending or issued and whether other representatives need to see the written terms. You do not need to send a will, death certificate or other sensitive paperwork to request a call.</p><p>An offer gives the estate something to compare. Ask a solicitor or independent adviser about the authority and valuation the estate needs. Put the likely net price, dates, fees and conditions side by side before deciding.</p></div></section>
-<section class="sl-section sl-intro"><h2>Take the property decision alongside the other responsibilities.</h2><p>Dealing with a home after a bereavement can mean sorting paperwork, belongings and family conversations at the same time. You may not live nearby or know what work the house needs. There is no expectation that you should have cleared or prepared it before asking us about a possible purchase. If you are dealing with <a href="/sell-inherited-house-quickly/">an inherited house needing repairs or clearance</a>, we can discuss what remains to be arranged.</p><p class="sl-context">We can consider the property as it stands and explain what information we need. Tell us where probate stands, who is dealing with the estate and whether there is a practical reason for a quicker sale. Your solicitor will confirm the authority and legal readiness needed before a transaction can proceed.</p></section>
-
-<section class="sl-section sl-faq plr-faq"><h2>Questions you may have</h2><details><summary>Can I ask about an offer while waiting for probate?</summary><p>Yes, we can discuss options. Ask your solicitor which steps you can take now and when the estate can exchange and complete.</p></details><details><summary>Who needs to be involved in a sale?</summary><p>Your solicitor can confirm who is authorised to act, who must sign and what paperwork is still needed. Tell us who needs to receive any written offer.</p></details><details><summary>What if the house is full of belongings or needs work?</summary><p>You don’t need to clear or renovate it for the initial conversation. Tell us the condition and let us know what items need to stay.</p></details><details><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details><div class="sl-guides"><p><strong>More that may help</strong></p><ul><li><a href="/how-it-works/">How a direct purchase works</a></li><li><a href="/cash-buyer-vs-estate-agent/">Compare your selling options</a></li><li><a href="https://www.gov.uk/applying-for-probate">Official probate guidance</a></li><li><a href="/sell-inherited-house-quickly/">Planning a sale after an inheritance</a></li></ul></div></section>
-<section class="how-section sl-process" id="how">
-  <div class="sl-process-inner">
-    <div class="section-header">
-      <span class="section-label">Simple Process</span>
-      <h2 class="section-title">How it works</h2>
-      <p class="section-sub">South Yorkshire Property Buyers is a small, independent company. We buy directly using our own funds.</p>
-    </div>
-    <div class="how-steps">
-      <div class="how-step">
-        <div class="how-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="13" y2="16"/></svg>
-        </div>
-        <div class="step-arrow">&#9658;</div>
-        <h3>Step 1</h3>
-        <strong>Tell us about the property</strong>
-        <p>Share the postcode and what you know about the home. Your timing and selling situation are useful, but you can leave those details blank.</p>
-      </div>
-      <div class="how-step">
-        <div class="how-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.37 2 2 0 0 1 3.64 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.75a16 16 0 0 0 6.29 6.29l.97-.97a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        </div>
-        <div class="step-arrow">&#9658;</div>
-        <h3>Step 2</h3>
-        <strong>Speak directly to a cash buyer</strong>
-        <p>We call to discuss the property and whether a direct purchase could suit you. If we can make an offer, we explain it in writing. In straightforward cases, that may be the same day once we have enough information.</p>
-      </div>
-      <div class="how-step">
-        <div class="how-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-        </div>
-        <div class="step-arrow">&#9658;</div>
-        <h3>Step 3</h3>
-        <strong>Decide in your own time</strong>
-        <p>Compare any offers, terms and dates before deciding. If you go ahead, solicitors handle the legal work towards an agreed date.</p>
-      </div>
-    </div>
+<main class="seller-editorial" style="padding-top:64px">
+<article aria-labelledby="landing-title">
+ <div class="page-hero blog-hero">
+  <img class="blog-hero-img" src="/images/real-properties/three-bedroom-semi-01.webp" alt="" width="1200" height="1600" fetchpriority="high" decoding="async">
+  <div class="blog-hero-overlay"></div>
+  <div class="blog-hero-content">
+   <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Property guides</a></div>
+   <h1 id="landing-title">Can I sell a house while waiting for probate?</h1>
+   <p class="hero-intro">What you can prepare now and what to confirm before marketing.</p>
   </div>
-</section>
-
-<aside class="sl-fair"><p><strong>A clear choice, without pressure.</strong> We explain our written offer, its conditions and the steps needed to proceed. Take the time you need to ask questions and decide whether the route suits your situation.</p></aside>
-
-<aside class="sl-guide-link"><h2>Want to understand your options in more detail?</h2><p>Read the full guide, then come back when you are ready to talk about your property.</p><a class="btn-primary" href="/guides/sell-house-during-probate/">Read the detailed guide</a></aside>
-<section class="sl-last plr-callback" id="seller-callback" aria-labelledby="callback-title" tabindex="-1"><div><h2 id="callback-title">Request a callback</h2><p>You’ll speak directly to a cash buyer. If the property is a fit, we can put a written offer and its terms in front of you to compare. No obligation.</p><p class="plr-postcode-note">Start with your postcode, then tell us how to contact you.</p></div><form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required><button class="btn-primary" type="submit">Continue to callback form</button></form></section>
-</div></main>
+ </div>
+ <div class="page-body">
+  <div class="quick-answer"><p>If a grant is needed, GOV.UK advises waiting for it before putting the property on the market. You can still gather papers, find out who has authority and talk through the next steps with the estate’s solicitor.</p></div>
+  <div class="editorial-contents" role="navigation" aria-label="In this guide"><a href="#understanding-title">What to check</a><a href="#common-questions">Common questions</a><a href="#seller-callback">Discuss your situation</a></div>
+  <section class="editorial-section" id="auction-options" aria-labelledby="understanding-title">
+   <h2 id="understanding-title" class="editorial-anchor">Separate authority from preparation</h2>
+   <div class="editorial-split"><div><h3>Find out how the house was owned</h3><p>The next step can differ if the person who died owned it alone or with someone else. Ask the solicitor to check the title and who can give instructions.</p><h3>Gather the paperwork in one place</h3><p>Look for the will, title details and any mortgage or insurance correspondence. If the estate needs a valuation, ask what evidence is needed rather than relying on an indicative offer.</p><h3>Agree when you can start marketing</h3><p>Ask what remains before the estate can proceed, and what the solicitor can prepare now. Don’t promise a completion date based on someone else’s probate case.</p></div>
+   <aside class="editorial-checks" aria-label="Things to check"><h3>Have this to hand</h3><ol><li>Is a grant needed for this property?</li><li>Who can give instructions and sign?</li><li>What can we prepare before marketing?</li></ol><p><a href="https://www.gov.uk/applying-for-probate">GOV.UK: applying for probate</a></p></aside></div>
+  </section>
+<span id="how" class="editorial-anchor"></span>
+  <div class="editorial-worked" id="auction-about"><p>This is general information for England and Wales. The estate solicitor can explain which ownership and estate documents apply to your house.</p></div>
+  <section id="common-questions" class="sl-section sl-faq plr-faq"><h2>Questions you may have</h2><details><summary>Can I ask about an offer while waiting for probate?</summary><p>Yes, we can discuss options. Ask your solicitor which steps you can take now and when the estate can exchange and complete.</p></details><details><summary>Who needs to be involved in a sale?</summary><p>Your solicitor can confirm who is authorised to act, who must sign and what paperwork is still needed. Tell us who needs to receive any written offer.</p></details><details><summary>What if the house is full of belongings or needs work?</summary><p>You don’t need to clear or renovate it for the initial conversation. Tell us the condition and let us know what items need to stay.</p></details><details><summary>How will you assess my property?</summary><p>We consider the property, its condition and any legal issues, then explain a written offer and its conditions. Ask us about anything unclear before deciding. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details><div class="sl-guides"><p><strong>More that may help</strong></p><ul><li><a href="/how-it-works/">How a direct purchase works</a></li><li><a href="/cash-buyer-vs-estate-agent/">Compare your selling options</a></li><li><a href="https://www.gov.uk/applying-for-probate">Official probate guidance</a></li><li><a href="/sell-inherited-house-quickly/">Planning a sale after an inheritance</a></li></ul></div></section>
+  <div class="related-links" aria-labelledby="auction-related-title">
+   <h3 id="auction-related-title">Further reading</h3>
+   <ul><li><a href="/sell-inherited-house-quickly/">The practical jobs after inheriting a house</a></li><li><a href="/blog/">More property guides</a></li></ul>
+  </div>
+  <section class="auction-band auction-callback" id="seller-callback" aria-labelledby="callback-title">
+   <h2 id="callback-title">Would a direct offer help you decide?</h2>
+   <p>Tell us about the property and the date you’re working to. We’ll review the details first. If we can buy it, we’ll put the offer and proposed completion date in writing so you can compare it.</p>
+   <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required><button class="btn-primary" type="submit">Continue to callback form</button></form>
+   <p class="sl-note">There’s no charge to enquire and no obligation to accept an offer.</p>
+  </section>
+ </div>
+</article>
+</main>
 
 <footer class="sypb-site-footer">
   <div class="footer-logo"><img src="/images/logo-dark.png" alt="South Yorkshire Property Buyers" style="height:40px;width:auto;display:block;margin:0 auto 0.5rem;" decoding="async" loading="lazy" width="400" height="200"></div>
