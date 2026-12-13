@@ -39,6 +39,21 @@
   <link rel="stylesheet" href="/css/footer-directory.css?v=20261213k">
   <link rel="stylesheet" href="/css/seller-guide-visuals.css?v=20261213a">
   <link rel="stylesheet" href="/css/site-content-width.css?v=20261213h">
+<style>
+  .home-offer-headline {
+    display: inline-block;
+    max-width: 100%;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .hero h1 .home-offer-headline {
+      animation: homeOfferHeadlineIn .7s cubic-bezier(.2,.7,.25,1) .6s both;
+    }
+    @keyframes homeOfferHeadlineIn {
+      from { transform: translate3d(-12px,0,0); opacity: 0; }
+      to { transform: translate3d(0,0,0); opacity: 1; }
+    }
+  }
+</style>
 </head>
 <body>
 <div class="scroll-progress" id="scrollProgress"></div>
@@ -186,7 +201,7 @@
     <div class="avatar">
       <img src="/images/favicon.jpg" width="52" height="52" alt="South Yorkshire Property Buyers" decoding="async" loading="lazy">
     </div>
-    <h1>Sell your house in South Yorkshire<br><em>with a direct cash offer</em></h1>
+    <h1>Sell your house in South Yorkshire<br><em class="home-offer-headline">with a direct cash offer</em></h1>
     <p>If a buyer has pulled out, you’ve inherited a house or it needs repairs, tell us about the property and the date you need. We’ll explain what we can offer, what affects the price and which checks remain.</p>
     <form class="hero-postcode" id="heroPostcode" action="/get-offer/" method="get">
       <input type="text" id="heroPostcodeInput" name="postcode" placeholder="Enter your postcode" aria-label="Property postcode" required autocomplete="postal-code" spellcheck="false">
