@@ -1,0 +1,125 @@
+/* Paid seller pages: shared content rails, readable photos and one FAQ column. */
+.seller-editorial .page-body {
+  width:100%;
+  max-width:1100px;
+  padding-inline:clamp(1.1rem,4vw,2.25rem);
+}
+.seller-editorial .page-body :is(.sl-faq,.plr-faq) { width:100%;max-width:none; }
+.seller-editorial .page-body :is(.sl-faq,.plr-faq) details p { max-width:74ch; }
+.seller-editorial .page-body :is(.town-example,.local-feature) {
+  column-gap:clamp(1rem,4vw,2.5rem);
+  align-items:center;
+}
+.seller-editorial .page-body .town-example { margin-block:clamp(1.4rem,3vw,2.15rem); }
+.seller-editorial .page-body :is(.town-example,.local-feature) figure { align-self:center; }
+.seller-editorial .page-body :is(.town-example,.local-feature) img {
+  display:block;width:100%;height:auto;
+  max-height:clamp(17rem,26vw,24rem);
+  aspect-ratio:4/3;
+  object-fit:cover;object-position:center 53%;
+}
+.seller-editorial .page-body :is(.sp-support,.editorial-narrative,.modern-check) img {
+  object-fit:cover;
+}
+.seller-editorial .page-body p :is(a,code) { overflow-wrap:anywhere; }
+@media(min-width:850px){
+  .seller-editorial .page-hero.blog-hero {
+    min-height:clamp(25rem,36vw,32rem);
+    display:grid;align-items:center;
+    padding-inline:clamp(2rem,5.8vw,5.5rem);
+    background:var(--footer-bg,#111a14);
+  }
+  .seller-editorial .page-hero.blog-hero .blog-hero-img {
+    left:auto;right:0;
+    width:64%;height:100%;
+    object-fit:cover;object-position:52% 55%;
+    opacity:.94;
+  }
+  .seller-editorial .page-hero.blog-hero .blog-hero-img[data-format="portrait"] {
+    width:54%;object-position:50% 47%;
+  }
+  .seller-editorial .page-hero.blog-hero .blog-hero-content {
+    text-align:left;
+    width:100%;
+    max-width:1028px;
+  }
+  .seller-editorial .page-hero.blog-hero .blog-hero-content :is(h1,.hero-intro,.breadcrumb) {
+    max-width:54rem;
+    margin-inline:0;
+  }
+  .seller-editorial .page-hero.blog-hero .blog-hero-content h1 { max-width:20ch; }
+  .seller-editorial .page-hero.blog-hero .blog-hero-content .hero-intro { max-width:47ch; }
+  .seller-editorial .page-hero.blog-hero .blog-hero-overlay {
+    background:linear-gradient(90deg,#111a14 0%,#111a14 33%,rgba(17,26,20,.91) 48%,rgba(17,26,20,.16) 85%,transparent 100%);
+  }
+  html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero {background:#f7f9f3;}
+  html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero .blog-hero-overlay {
+    background:linear-gradient(90deg,#f7f9f3 0%,#f7f9f3 33%,rgba(247,249,243,.9) 49%,rgba(247,249,243,.32) 73%,transparent 90%);
+  }
+  html:not([data-theme="dark"]) .seller-editorial .page-hero.blog-hero .blog-hero-content {max-width:1028px;}
+}
+.sypb-blog-cards { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,3vw,2rem);margin-block:2rem; }
+.sypb-blog-cards>* {min-width:0;}
+.sypb-blog-cards img {display:block;width:100%;max-width:100%;object-fit:cover;}
+@media (max-width:900px){.sypb-blog-cards{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media (max-width:620px){.sypb-blog-cards{grid-template-columns:minmax(0,1fr);}}
+@media (max-width:760px){
+ .seller-editorial .page-body :is(.town-example,.local-feature) img {max-height:18rem;}
+ body:has(.sypb-blog-cards,.offer-layout-pass) .sypb-helper {bottom:calc(.75rem + env(safe-area-inset-bottom,0px));}
+}
+
+.seller-editorial .page-body :is(.seller-path,.decision-path) {
+  margin-block-start:clamp(1rem,2vw,1.9rem);
+  padding-block-start:clamp(.8rem,1.8vw,1.6rem);
+}
+.seller-editorial .page-body #check-the-terms { padding:clamp(1rem,3vw,1.65rem); }
+.seller-editorial .page-body .quick-worked { grid-template-columns:1fr; }
+@media (min-width:621px) and (max-width:899px) {
+  .seller-editorial .page-body :is(.quick-route-grid,.modern-case-grid,.decision-options,.local-grid) {
+    grid-template-columns:minmax(0,1fr);
+  }
+}
+@media (max-width:600px) {
+  body:has(.seller-editorial,.sypb-blog-cards,.offer-layout-pass) #sypbHelperLaunch,
+  body:has(link[href^="/css/paid-page-polish.css"]) #sypbHelperLaunch {
+    position:relative;display:grid;place-items:center;width:2.75rem;height:2.75rem;
+    min-width:0;padding:0;gap:0;
+  }
+  body:has(link[href^="/css/paid-page-polish.css"]) #sypbHelperLaunch .sypb-helper-label {
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+    overflow:hidden;clip-path:inset(50%);white-space:nowrap;
+  }
+}
+/* Motion is an enhancement: every image and all key text remain visible without it. */
+.seller-editorial .page-body details>summary {
+  position:relative;list-style:none;padding-inline-end:1.8rem;
+}
+.seller-editorial .page-body details>summary::-webkit-details-marker {display:none;}
+.seller-editorial .page-body details>summary::after {
+  content:"";position:absolute;right:.25rem;top:.57em;
+  width:.48rem;height:.48rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;
+  transform:rotate(45deg);
+}
+.seller-editorial .page-body details[open]>summary::after {transform:rotate(225deg);}
+.seller-editorial .page-body a:focus-visible,.seller-editorial .page-body summary:focus-visible {
+  outline:2px solid var(--green,#1c6b40);outline-offset:4px;
+}
+@media (prefers-reduced-motion:no-preference) {
+  .seller-editorial .page-body details>summary::after {transition:transform .2s ease;}
+  .seller-editorial .page-body details[open]>:not(summary) {animation:paid-answer-in .24s ease-out both;}
+  .seller-editorial .page-body :is(.editorial-section,.modern-cases,.quick-route-grid)>:target,
+  .seller-editorial .page-body :is(section,h2,h3):target {animation:paid-target-accent .8s ease-out both;}
+  @supports (animation-timeline:view()) {
+    .seller-editorial .page-body figure:not(.path-photo) img {
+      animation:paid-photo-in linear both;
+      animation-timeline:view();
+      animation-range:entry 0% entry 68%;
+    }
+  }
+}
+@keyframes paid-answer-in { from{opacity:.52;transform:translateY(-.22rem)} to{opacity:1;transform:translateY(0)} }
+@keyframes paid-photo-in { from{opacity:.77;transform:translateY(.55rem)} to{opacity:1;transform:translateY(0)} }
+@keyframes paid-target-accent {
+  from {box-shadow:0 0 0 .42rem var(--green-subtle,rgba(28,107,64,.12));}
+  to {box-shadow:0 0 0 0 transparent;}
+}

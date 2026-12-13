@@ -205,6 +205,11 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
 }
 </style>
 <style id="paid-guide-helper-position">@media(max-width:768px){body:has(main.seller-editorial) .sypb-helper{bottom:calc(.75rem + env(safe-area-inset-bottom,0px));}}</style>
+<style id="offer-label-fit">
+@media(max-width:900px){ .quick-mobile-enquiry { font-size:clamp(.68rem,2.45vw,.8rem);padding-inline:clamp(.38rem,1.3vw,.58rem); } }
+@media(max-width:355px){ nav:has(.quick-mobile-enquiry) .nav-logo .logo-img {max-width:5.25rem;} }
+</style>
+  <link rel="stylesheet" href="/css/paid-page-polish.css?v=20261213c">
 </head>
 <body class="sl-page">
 
@@ -273,9 +278,9 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
       </ul>
     </li>
     <li class="nav-item"><a href="/about/">About</a></li>
-    <li class="nav-item"><a href="/get-offer/" class="nav-cta">Request a callback</a></li>
+    <li class="nav-item"><a href="/get-offer/" class="nav-cta">Get a cash offer</a></li>
   </ul>
-  <a class="quick-mobile-enquiry" href="/get-offer/" aria-label="Enquire about selling your property">Enquire</a>
+  <a class="quick-mobile-enquiry" href="/get-offer/" aria-label="Enquire about selling your property">Get a cash offer</a>
   <a class="nav-phone" href="tel:+447445629113" data-track="phone-tap" aria-label="Call South Yorkshire Property Buyers now" title="Call us now"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
   <button class="hamburger" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
     <span></span><span></span><span></span>
@@ -330,14 +335,14 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
   <a href="/reviews/">Reviews</a>
   <a href="/cash-buyer-vs-estate-agent/">Cash Buyer vs Estate Agent</a>
   <a href="/about/">About</a>
-  <a href="/get-offer/" class="mobile-cta">Request a callback</a>
+  <a href="/get-offer/" class="mobile-cta">Get a cash offer</a>
 </div>
 
 
 <main class="seller-editorial" style="padding-top:64px">
   <article aria-labelledby="landing-title">
     <div class="page-hero blog-hero">
-      <img src="/images/real-properties/terrace-02.webp" alt="" class="blog-hero-img" width="1200" height="1600" fetchpriority="high" decoding="async">
+      <img src="/images/real-properties/terrace-02.webp" alt="" class="blog-hero-img" fetchpriority="high" decoding="async" width="1200" height="1600" data-format="portrait">
       <div class="blog-hero-overlay"></div>
       <div class="blog-hero-content">
         <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Property guides</a></div>
@@ -355,7 +360,7 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
         <a href="#next-moves">Four next steps</a><a href="#auction-next-steps">What happened?</a><a href="#auction-options">Compare your options</a><a href="#auction-faq">Common questions</a>
       </div>
 
-<section class="seller-path" id="next-moves" aria-labelledby="seller-path-title"><h2 id="seller-path-title">Four steps after an auction doesn’t sell</h2><ol role="list"><li class="path-item"><span aria-hidden="true" class="path-number">1</span><div class="path-card"><h3><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);">Step 1: </span>Get the result in writing</h3><p>Ask for the highest bid, whether anyone is still interested and what feedback came back from viewings.</p></div></li><li class="path-item"><span aria-hidden="true" class="path-number">2</span><div class="path-card"><h3><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);">Step 2: </span>Check when you’re free to switch</h3><p>Find the end date, any notice period and any fees that would still apply. If a buyer withdrew, ask your solicitor whether contracts were exchanged.</p></div><figure class="path-photo"><img src="/images/real-properties/three-bedroom-semi-01.webp" alt="Brick-built semi-detached house with a front garden" loading="lazy" decoding="async" width="600" height="340"></figure></li><li class="path-item"><span aria-hidden="true" class="path-number">3</span><div class="path-card"><h3><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);">Step 3: </span>Compare what you’ll keep</h3><p>Put the post-auction offer, an agent’s estimate and any direct offer side by side. Subtract fees and compare the likely dates, not just the prices.</p></div></li><li class="path-item"><span aria-hidden="true" class="path-number">4</span><div class="path-card"><h3><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);">Step 4: </span>Choose the next move</h3><p>If you decide to ask us about a direct sale, send the property details first. We’ll review them before making any written offer.</p></div></li></ol></section>
+<section class="seller-path" id="next-moves" aria-labelledby="seller-path-title"><h2 id="seller-path-title">Four steps after an auction doesn’t sell</h2><ol role="list"><li class="path-item"><span aria-hidden="true" class="path-number">1</span><div class="path-card"><h3><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);">Step 1: </span>Get the result in writing</h3><p>Ask for the highest bid, whether anyone is still interested and what feedback came back from viewings.</p></div></li><li class="path-item"><span aria-hidden="true" class="path-number">2</span><div class="path-card"><h3><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);">Step 2: </span>Check when you’re free to switch</h3><p>Find the end date, any notice period and any fees that would still apply. If a buyer withdrew, ask your solicitor whether contracts were exchanged.</p></div><figure class="path-photo"><img src="/images/real-properties/three-bedroom-semi-01.webp" alt="Brick-built semi-detached house with a front garden" loading="lazy" decoding="async" width="1200" height="1600" data-format="portrait"></figure></li><li class="path-item"><span aria-hidden="true" class="path-number">3</span><div class="path-card"><h3><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);">Step 3: </span>Compare what you’ll keep</h3><p>Put the post-auction offer, an agent’s estimate and any direct offer side by side. Subtract fees and compare the likely dates, not just the prices.</p></div></li><li class="path-item"><span aria-hidden="true" class="path-number">4</span><div class="path-card"><h3><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);">Step 4: </span>Choose the next move</h3><p>If you decide to ask us about a direct sale, send the property details first. We’ll review them before making any written offer.</p></div></li></ol></section>
       <section class="editorial-section" id="auction-next-steps" aria-labelledby="auction-next-steps-title">
         <h2 id="auction-next-steps-title">What happened at your auction?</h2>
         <div class="editorial-split">
@@ -384,12 +389,12 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
         <p>It can be if there’s a buyer close to your reserve, or if you’ve found something specific to fix before the next sale. If neither applies, get another view on the price and timetable before committing to a second auction.</p>
         <dl class="editorial-options">
           <div><dt>Stay with the auctioneer</dt><dd>Ask what they’d do differently and what you’d pay if it didn’t sell again. A post-auction offer may be worth comparing with waiting for the next date.</dd></div>
-          <div><dt>Try an estate agent</dt><dd>If you’re free to switch and can wait for viewings and a buyer’s mortgage, ask the agent for comparable sales and the total fee, including VAT.</dd></div>
+          <div><dt>Try an estate agent</dt><dd>If you’re free to switch and can wait for viewings and a buyer’s mortgage, ask the agent for comparable sales and the full fee.</dd></div>
           <div><dt>Get a direct offer to compare</dt><dd>If timing or repairs matter, find out what someone would pay for the house as it stands. A direct offer can be lower than you could achieve on the open market. Compare the actual price and terms, not an advert for a fast sale.</dd></div>
         </dl>
         <div class="editorial-worked">
           <h3>Compare what you’d actually keep</h3>
-          <p>For example, £150,000 less £3,000 in seller fees leaves £147,000. A £147,000 offer with no fee charged by the direct buyer leaves the same amount before legal costs, any mortgage and costs you still owe the auctioneer. Those are example figures, not typical fees or a valuation.</p>
+          <p>Take each offer and subtract the costs still due. Ask what you’d pay if you sold another way, what the buyer still needs to check and when you might realistically complete.</p>
         </div>
       </section>
 
@@ -414,10 +419,10 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
 <label class="auction-choice"><input type="radio" name="auction_terms" value="traditional"><span>Traditional auction or unconditional auction</span></label>
 <label class="auction-choice"><input type="radio" name="auction_terms" value="unsure" checked><span>I am not sure, or it only mentions fees</span></label>
 </div></fieldset>
-<div class="guide-actions"><button class="guide-secondary" id="guideBack" type="button" hidden>Back</button><button class="btn-primary" id="guideNext" type="button" hidden>Next question</button><button class="btn-primary" id="guideSubmit" type="submit">Continue to my enquiry</button></div>
+<div class="guide-actions"><button class="guide-secondary" id="guideBack" type="button" hidden>Back</button><button class="btn-primary" id="guideNext" type="button" hidden>Next question</button><button class="btn-primary" id="guideSubmit" type="submit">Get a cash offer</button></div>
 </form>
-<div class="guide-result" id="guideResult" hidden aria-live="polite"><h3 id="guideResultTitle"></h3><p id="guideResultBody"></p><p id="guideResultTerms"></p><p class="guide-result-note">Any continuing agreement, fees and contract position need checking with your auctioneer and solicitor before changing selling route.</p><div class="guide-actions"><a class="btn-primary" id="guideEnquiry" href="/get-offer/">Talk to us about my property</a><a id="guideModern" href="/house-not-sold-modern-auction/" hidden>Read the modern-method guidance</a><button class="guide-secondary" id="guideEdit" type="button">Change my answers</button></div><p class="guide-form-note">Your answers will be selected in the existing enquiry form. Add your property and contact details there so our team can respond.</p></div>
-<a class="guide-skip" href="/get-offer/">Go straight to the enquiry form</a>
+<div class="guide-result" id="guideResult" hidden aria-live="polite"><h3 id="guideResultTitle"></h3><p id="guideResultBody"></p><p id="guideResultTerms"></p><p class="guide-result-note">Any continuing agreement, fees and contract position need checking with your auctioneer and solicitor before changing selling route.</p><div class="guide-actions"><a class="btn-primary" id="guideEnquiry" href="/get-offer/">Get a cash offer</a><a id="guideModern" href="/house-not-sold-modern-auction/" hidden>Read the modern-method guidance</a><button class="guide-secondary" id="guideEdit" type="button">Change my answers</button></div><p class="guide-form-note">Your answers will be selected in the existing enquiry form. Add your property and contact details there so our team can respond.</p></div>
+<a class="guide-skip" href="/get-offer/">Get a cash offer</a>
 </section></details>
 <section class="faq-section auction-faq" id="auction-faq" aria-labelledby="auction-faq-title">
   <div class="section-inner">
@@ -448,10 +453,10 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
   </div>
 </section>
       <div class="related-links">
-        <h3>Further reading</h3>
+        <h3>Other selling questions</h3>
         <ul>
           <li><a href="/house-not-sold-modern-auction/">What to do after a modern-method auction</a></li>
-          <li><a href="/blog/cash-buyer-vs-auction-uk/">Compare auction and a direct cash purchase</a></li>
+
           <li><a href="/sell-house-chain-fell-through/">What to do when a house sale falls through</a></li>
         </ul>
       </div>
@@ -462,7 +467,7 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
   </div>
   <div class="auction-callback-card">
     <p><strong>Start with the property postcode.</strong> Then tell us about the property and how to contact you.</p>
-    <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required pattern="\s*(?:[A-Za-z]{1,2}[0-9][A-Za-z0-9]?|[Gg][Ii][Rr])\s*[0-9][A-Za-z]{2}\s*" title="Enter a full UK postcode, for example S1 2AB." autocapitalize="characters"><button class="btn-primary" type="submit">Continue to request a callback</button></form>
+    <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required pattern="\s*(?:[A-Za-z]{1,2}[0-9][A-Za-z0-9]?|[Gg][Ii][Rr])\s*[0-9][A-Za-z]{2}\s*" title="Enter a full UK postcode, for example S1 2AB." autocapitalize="characters"><button class="btn-primary" type="submit">Get a cash offer</button></form>
     <p class="sl-note">It’s free to ask and there’s no obligation to accept an offer.</p>
   </div>
 </section>
@@ -471,7 +476,7 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
 </main>
 <footer class="sypb-site-footer">
   <div class="footer-logo"><img src="/images/logo-dark.png" alt="South Yorkshire Property Buyers" style="height:40px;width:auto;display:block;margin:0 auto 0.5rem;" decoding="async" loading="lazy" width="400" height="200"></div>
-  <p class="footer-cta"><a href="/get-offer/">Request a callback</a></p>
+  <p class="footer-cta"><a href="/get-offer/">Get a cash offer</a></p>
   <p class="footer-phone"><a href="tel:+447445629113" data-track="phone-tap" aria-label="Call South Yorkshire Property Buyers now" title="Call us now"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></p>
   <div class="footer-social">
     <a href="https://www.facebook.com/profile.php?id=61584749047268" target="_blank" rel="noopener noreferrer" aria-label="South Yorkshire Property Buyers on Facebook">
@@ -505,7 +510,7 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
     <a href="/contact/">Contact</a> &nbsp;&middot;&nbsp;
     <a href="/blog/">Blog</a> &nbsp;&middot;&nbsp;
     <a href="/guides/">Guides</a> &nbsp;&middot;&nbsp;
-    <a href="/get-offer/">Request a callback</a>
+    <a href="/get-offer/">Get a cash offer</a>
   </p>
   <p class="footer-legal" style="margin-top:1rem;">South Yorkshire Property Buyers &nbsp;&middot;&nbsp; 30 Carlton Road, Worksop, Nottinghamshire, S80 1PH &nbsp;&middot;&nbsp; <a href="tel:+447445629113">07445 629113</a> &nbsp;&middot;&nbsp; <a href="mailto:hello@southyorkshirepropertybuyers.com">hello@southyorkshirepropertybuyers.com</a></p>
   <p class="footer-legal" style="margin-top:0.5rem;">South Yorkshire Property Buyers is a trading name of <strong>Bullseye Properties Ltd</strong>, registered in England and Wales (no. 14869608). Registered office: 30 Carlton Road, Worksop, S80 1PH.</p>

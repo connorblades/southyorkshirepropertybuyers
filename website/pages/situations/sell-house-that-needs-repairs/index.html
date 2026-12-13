@@ -229,6 +229,11 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
 }
 </style>
 <style id="paid-guide-helper-position">@media(max-width:768px){body:has(main.seller-editorial) .sypb-helper{bottom:calc(.75rem + env(safe-area-inset-bottom,0px));}}</style>
+<style id="offer-label-fit">
+@media(max-width:900px){ .quick-mobile-enquiry { font-size:clamp(.68rem,2.45vw,.8rem);padding-inline:clamp(.38rem,1.3vw,.58rem); } }
+@media(max-width:355px){ nav:has(.quick-mobile-enquiry) .nav-logo .logo-img {max-width:5.25rem;} }
+</style>
+  <link rel="stylesheet" href="/css/paid-page-polish.css?v=20261213c">
 </head>
 <body class="sl-page">
 
@@ -296,9 +301,9 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
       </ul>
     </li>
     <li class="nav-item"><a href="/about/">About</a></li>
-    <li class="nav-item"><a href="/get-offer/" class="nav-cta">Request a callback</a></li>
+    <li class="nav-item"><a href="/get-offer/" class="nav-cta">Get a cash offer</a></li>
   </ul>
-  <a class="quick-mobile-enquiry" href="/get-offer/" aria-label="Enquire about selling your property">Enquire</a>
+  <a class="quick-mobile-enquiry" href="/get-offer/" aria-label="Enquire about selling your property">Get a cash offer</a>
   <a class="nav-phone" href="tel:+447445629113" data-track="phone-tap" aria-label="Call South Yorkshire Property Buyers now" title="Call us now"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
   <button class="hamburger" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
     <span></span><span></span><span></span>
@@ -351,13 +356,13 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
   <a href="/reviews/">Reviews</a>
   <a href="/cash-buyer-vs-estate-agent/">Cash Buyer vs Estate Agent</a>
   <a href="/about/">About</a>
-  <a href="/get-offer/" class="mobile-cta">Request a callback</a>
+  <a href="/get-offer/" class="mobile-cta">Get a cash offer</a>
 </div>
 
 <main class="seller-editorial" style="padding-top:64px">
 <article aria-labelledby="landing-title">
  <div class="page-hero blog-hero">
-  <img class="blog-hero-img" src="/images/real-properties/property-needing-repairs.webp" alt="" width="1600" height="1200" fetchpriority="high" decoding="async">
+  <img class="blog-hero-img" src="/images/real-properties/property-needing-repairs.webp" alt="" fetchpriority="high" decoding="async" width="1600" height="1200">
   <div class="blog-hero-overlay"></div>
   <div class="blog-hero-content">
    <div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Property guides</a></div>
@@ -368,7 +373,7 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
  <div class="page-body">
   <div class="quick-answer"><p>Get two realistic sale prices, one as it stands and one after the work. Only spend if the better price still leaves you more after the job, fees and extra months of bills. If there’s a safety issue, get advice before arranging access.</p></div>
   <div class="editorial-contents" role="navigation" aria-label="In this guide">
-   <a href="#understanding-title">What to check</a><a href="#seller-options-title">Compare your options</a><a href="#common-questions">Questions</a><a href="#seller-callback">Request a callback</a>
+   <a href="#understanding-title">What to check</a><a href="#seller-options-title">Compare your options</a><a href="#common-questions">Questions</a><a href="#seller-callback">Get a cash offer</a>
   </div>
   <section class="editorial-section" id="auction-options" aria-labelledby="understanding-title">
    <h2 id="understanding-title" class="editorial-anchor">Which repairs are worth doing before a sale?</h2>
@@ -381,7 +386,7 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
   <section class="editorial-section" aria-labelledby="condition-steps-title">
    <h2 id="condition-steps-title" class="editorial-anchor">Three figures to get before you spend</h2>
    <div class="condition-flow"><ol class="condition-steps" role="list"><li><span class="condition-dot" aria-hidden="true">1</span><div><h3>The price as it stands</h3><p>Ask what the property could realistically sell for today, with the repairs made clear. Check completed sales nearby, not just the prices other sellers are asking.</p></div></li><li><span class="condition-dot" aria-hidden="true">2</span><div><h3>The total cost of the work</h3><p>Use a written quote and allow for a contingency. Include bills, insurance and any other extra holding costs while the work or marketing takes longer.</p></div></li><li><span class="condition-dot" aria-hidden="true">3</span><div><h3>What the improved house could sell for</h3><p>Compare homes that actually sold in a similar condition. Deduct the work and extra costs from the likely sale price, then compare that figure with the as-is route.</p></div></li></ol>
-    <figure class="condition-photo"><img src="/images/real-properties/three-bedroom-semi-01.webp" alt="" width="1200" height="1600" loading="lazy" decoding="async"><figcaption>A property from our photo library. The right repair decision depends on the house and the work needed.</figcaption></figure>
+    <figure class="condition-photo"><img src="/images/real-properties/three-bedroom-semi-01.webp" alt="" loading="lazy" decoding="async" width="1200" height="1600" data-format="portrait"><figcaption>A property from our photo library. The right repair decision depends on the house and the work needed.</figcaption></figure>
    </div>
   </section>
   <section class="editorial-section" aria-labelledby="seller-options-title">
@@ -389,17 +394,17 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
    <dl class="editorial-options"><div><dt>Do a few jobs, then list</dt><dd>Worth considering if the work removes an obvious objection and won’t hold you up. Set a limit before the list grows into a full renovation.</dd></div><div><dt>List it as it is</dt><dd>Let buyers see what needs doing. You can still test the market without funding the work first, although condition can narrow the buyer pool.</dd></div><div><dt>Ask a direct buyer to look</dt><dd>Useful if you want an as-is figure to compare before committing to work. Ask what the offer depends on, what is included and when the buyer could complete.</dd></div></dl>
   </section>
   <aside class="condition-case" id="auction-about" aria-labelledby="condition-case-title">
-   <h2 id="condition-case-title">A simple example</h2><p>A house might sell for £150,000 as it stands or £165,000 after the work. That’s a £15,000 difference. If the job costs £12,000, the extra holding costs are £2,000 and selling costs rise by £500, the difference you keep is only £500 before any overrun. Those figures are illustrative, not a valuation.</p>
+   <h2 id="condition-case-title">A simple example</h2><p>A higher sale price after repairs doesn’t always mean you keep more. Compare it with the cost of the work, the bills you’ll pay while waiting and any selling fees. Ask what someone would pay for the house as it stands before spending money.</p>
   </aside>
   <section id="common-questions" class="sl-section sl-faq plr-faq condition-faq"><h2>Questions you may have</h2><details><summary>Do I have to decorate or clear the house first?</summary><p>No. Tell us what’s in the house and whether it’s safe to see it. If we can buy it, we’ll agree in writing what needs clearing and what can stay.</p></details><details><summary>Can you consider a derelict house?</summary><p>Yes, case by case. Missing services, condition and safe access all matter. Tell us what you know without putting yourself at risk.</p></details><details><summary>What if a survey found a structural issue?</summary><p>Share the wording from the report rather than trying to describe it from memory. See our <a href="/selling-house-poor-condition-options/">guide to selling with structural concerns</a> if a survey or lender has raised a problem.</p></details><details><summary>How will you assess my property?</summary><p>We’ll look at the property, condition and any relevant legal details. If we can buy it, we’ll explain the offer and its conditions in writing. There is no obligation to accept.</p></details><details><summary>Are there fees or any obligation?</summary><p>There is no charge to ask for an offer and no obligation to accept it. We charge no estate agent fees. We can cover legal fees if you use our panel solicitor; you can choose your own solicitor and pay their fees instead.</p></details><details><summary>Can the offer change?</summary><p>We base our offer on the property and the information available. It may change if legal checks reveal a material problem or the property differs from its description. We explain the offer and conditions in writing, and you can ask your solicitor to review them.</p></details></section>
   <div class="related-links condition-links" aria-labelledby="auction-related-title">
-   <h3 id="auction-related-title">Further reading</h3>
+   <h3 id="auction-related-title">Other selling questions</h3>
    <ul><li><a href="/selling-house-poor-condition-options/">If there’s a structural or mortgage problem</a></li><li><a href="/sell-empty-house/">If you’re also paying to keep an empty property</a></li></ul>
   </div>
   <section class="auction-band auction-callback" id="seller-callback" aria-labelledby="callback-title">
    <h2 id="callback-title">Find out what the house might be worth as it stands</h2>
    <p>Tell us which jobs you think it needs and when you’d like to sell. You don’t need to start the work first. We’ll review the property, and if we can buy it, we’ll put the offer, conditions and proposed completion date in writing.</p>
-   <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required><button class="btn-primary" type="submit">Continue to callback form</button></form>
+   <form class="sl-form" id="heroPostcode" action="/get-offer/" method="get"><label for="heroPostcodeInput">Property postcode</label><input type="text" name="postcode" id="heroPostcodeInput" placeholder="Your property postcode" aria-label="Your property postcode" autocomplete="postal-code" required><button class="btn-primary" type="submit">Get a cash offer</button></form>
    <p class="sl-note">There’s no charge to enquire and no obligation to accept an offer.</p>
   </section>
  </div>
@@ -408,7 +413,7 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
 
 <footer class="sypb-site-footer">
   <div class="footer-logo"><img src="/images/logo-dark.png" alt="South Yorkshire Property Buyers" style="height:40px;width:auto;display:block;margin:0 auto 0.5rem;" decoding="async" loading="lazy" width="400" height="200"></div>
-  <p class="footer-cta"><a href="/get-offer/">Request a callback</a></p>
+  <p class="footer-cta"><a href="/get-offer/">Get a cash offer</a></p>
   <p class="footer-phone"><a href="tel:+447445629113" data-track="phone-tap" aria-label="Call South Yorkshire Property Buyers now" title="Call us now"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></p>
   <div class="footer-social">
     <a href="https://www.facebook.com/profile.php?id=61584749047268" target="_blank" rel="noopener noreferrer" aria-label="South Yorkshire Property Buyers on Facebook">
@@ -442,7 +447,7 @@ nav:has(.quick-mobile-enquiry) .nav-phone,nav:has(.quick-mobile-enquiry) .hambur
     <a href="/contact/">Contact</a> &nbsp;&middot;&nbsp;
     <a href="/blog/">Blog</a> &nbsp;&middot;&nbsp;
     <a href="/guides/">Guides</a> &nbsp;&middot;&nbsp;
-    <a href="/get-offer/">Request a callback</a>
+    <a href="/get-offer/">Get a cash offer</a>
   </p>
   <p class="footer-legal" style="margin-top:1rem;">South Yorkshire Property Buyers &nbsp;&middot;&nbsp; 30 Carlton Road, Worksop, Nottinghamshire, S80 1PH &nbsp;&middot;&nbsp; <a href="tel:+447445629113">07445 629113</a> &nbsp;&middot;&nbsp; <a href="mailto:hello@southyorkshirepropertybuyers.com">hello@southyorkshirepropertybuyers.com</a></p>
   <p class="footer-legal" style="margin-top:0.5rem;">South Yorkshire Property Buyers is a trading name of <strong>Bullseye Properties Ltd</strong>, registered in England and Wales (no. 14869608). Registered office: 30 Carlton Road, Worksop, S80 1PH.</p>

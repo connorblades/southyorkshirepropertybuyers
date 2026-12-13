@@ -53,7 +53,7 @@
            no payload, so there is nothing here that can drift from the main form. */
         '<form class="lead-pop-form" action="/get-offer/" method="get">' +
           '<input type="text" name="postcode" id="leadPopPostcode" placeholder="Enter your postcode" aria-label="Property postcode" required autocomplete="postal-code" spellcheck="false">' +
-          '<button type="submit" class="lead-pop-submit">Continue to callback form &rarr;</button>' +
+          '<button type="submit" class="lead-pop-submit">Get a cash offer</button>' +
         '</form>' +
         '<p class="lead-pop-alt">Would you rather talk now? <a href="tel:+447445629113" data-track="phone-tap">07445 629113</a></p>' +
       '</div>';
