@@ -123,3 +123,14 @@
   from {box-shadow:0 0 0 .42rem var(--green-subtle,rgba(28,107,64,.12));}
   to {box-shadow:0 0 0 0 transparent;}
 }
+@media (min-width:681px) and (max-width:899px) {
+ .seller-editorial .page-body .seller-path ol::before,.seller-editorial .page-body .decision-path ol::before {left:1.1rem;}
+ .seller-editorial .page-body :is(.path-item,.decision-step) { grid-template-columns:2.2rem minmax(0,1fr);gap:.75rem; }
+ .seller-editorial .page-body .path-item:nth-child(n) .path-card,.seller-editorial .page-body .decision-step:nth-child(n) .decision-card {grid-column:2;}
+ .seller-editorial .page-body :is(.path-number,.decision-number) {grid-column:1;width:2.05rem;height:2.05rem;}
+ .seller-editorial .page-body .path-item:nth-child(n) .path-photo,.seller-editorial .page-body .decision-step:nth-child(n) .decision-photo {grid-row:2;grid-column:2;}
+}
+@media (max-width:600px) {
+ html:has(link[href^="/css/paid-page-polish.css"]) #sypbHelperLaunch {position:relative;display:grid;place-items:center;width:2.75rem;height:2.75rem;min-width:0;padding:0;}
+ html:has(link[href^="/css/paid-page-polish.css"]) #sypbHelperLaunch .sypb-helper-label {position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
+}

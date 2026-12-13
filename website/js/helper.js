@@ -40,6 +40,7 @@
 
   /* The form lives on the page on most templates, and on /get-offer/ elsewhere */
   var formHref = document.getElementById('contact') ? '#contact' : '/get-offer/';
+  var actionLabel = document.querySelector('link[href^="/css/paid-page-polish.css"]') ? 'Get a cash offer' : 'Request a callback';
 
   /* The consent banner is fixed to the bottom of the screen and would sit on
      top of this, swallowing the tap. site.js toggles it with inline display,
@@ -67,7 +68,7 @@
       '<button class="sypb-helper-close" type="button" aria-label="Close">' + CLOSE + '</button>' +
       '<h2 id="sypbHelperTitle">Want to speak to someone?</h2>' +
       '<p>Tell us about the property and we\'ll ring you back, or call us now if that\'s easier.</p>' +
-      '<a class="sypb-helper-primary" href="' + formHref + '" data-helper="form">Request a callback</a>' +
+      '<a class="sypb-helper-primary" href="' + formHref + '" data-helper="form">' + actionLabel + '</a>' +
       '<a class="sypb-helper-secondary" href="tel:' + PHONE + '" data-track="phone-tap">Call ' + PHONE_LABEL + '</a>' +
     '</div>' +
     '<button class="sypb-helper-launch" id="sypbHelperLaunch" type="button" aria-expanded="false" aria-controls="sypbHelperPanel">' +
